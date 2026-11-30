@@ -64,12 +64,12 @@
       {
        "label": "Copyright",
        "value": "Automatic",
-       "note": "Arises on fixation; suit on a U.S. work needs registration (17 U.S.C. § 411(a))"
+       "note": "Arises on fixation; suit on a U.S. work needs registration or preregistration, or a refused application (17 U.S.C. § 411(a))"
       },
       {
        "label": "Patent",
        "value": "Granted",
-       "note": "Examined and granted; a right to exclude from grant until 20 years after filing (35 U.S.C. § 154(a))"
+       "note": "Examined and granted; a utility patent gives a right to exclude from grant until 20 years after filing (35 U.S.C. § 154(a))"
       },
       {
        "label": "Trade secret",
@@ -90,7 +90,7 @@
     },
     "points": [
      "**Copyright:** Protects the expression in code, not the function it performs. Copying or adapting that expression infringes (17 U.S.C. §§ 102(b), 106(1), (2)).",
-     "**Patent:** Stops anyone from making, using, offering to sell, selling or importing the patented invention without authority (35 U.S.C. § 271(a)).",
+     "**Patent:** Stops anyone from making, using, offering to sell or selling the patented invention within the United States, or importing it into the United States, without authority (35 U.S.C. § 271(a)). A US patent is territorial, so acts done only abroad fall outside that subsection (drafting inference).",
      "**Trade secret:** Stops misappropriation, not independent discovery. Reverse engineering is not an improper means (18 U.S.C. § 1839(6)(B)).",
      "**Trademark:** Protects the mark's role in identifying source. It stops uses likely to confuse, and false designations of origin (15 U.S.C. §§ 1114(1), 1125(a))."
     ]
@@ -110,7 +110,7 @@
       {
        "label": "Architecture and algorithms",
        "value": "Patent or trade secret",
-       "note": "A patent needs eligibility and novelty; publication destroys secrecy"
+       "note": "Copyright reaches only expressive structure, not the method; a patent needs eligibility and novelty, and publication ends secrecy"
       },
       {
        "label": "Interface and documentation",
@@ -131,7 +131,7 @@
     },
     "points": [
      "**Code:** Programs are sets of statements or instructions (17 U.S.C. § 101). Courts have held object code protected too (Apple Computer, Inc. v. Franklin Computer Corp., 714 F.2d 1240 (3d Cir. 1983)).",
-     "**Ideas and methods:** Architecture, algorithms and methods of operation are outside copyright (17 U.S.C. § 102(b)). Those layers need a patent, a trade secret or a contract.",
+     "**Ideas and methods:** Algorithms, methods of operation and the ideas behind a design are outside copyright (17 U.S.C. § 102(b)). A program's structure, sequence and organisation can be protected only so far as it is original expression, not dictated by efficiency, compatibility or the public domain (Computer Associates Int'l, Inc. v. Altai, Inc., 982 F.2d 693 (2d Cir. 1992)). The functional layers need a patent, a trade secret or a contract.",
      "**Data:** Copyright does little for raw data, so the contract and the bank's secrecy measures do most of the work (drafting inference).",
      "**Names:** A product name can earn trademark rights through [[use in commerce]], meaning bona fide use in the ordinary course of trade (15 U.S.C. § 1127), but a merely descriptive name may need proof that it identifies the source (drafting inference). Clear the name before launch (good practice)."
     ]
@@ -141,7 +141,7 @@
     "lede": "An [[open source licence]] is a licence of rights, not a transfer of them.",
     "points": [
      "**Copyright and patent:** Apache-2.0 grants a copyright licence to reproduce, adapt and distribute the work, and a patent licence from each contributor (Apache-2.0 s.2, s.3).",
-     "**Trademark:** The same licence grants no right to use the licensor's trade names or marks, beyond reasonable and customary use to describe the origin of the work (Apache-2.0 s.6).",
+     "**Trademark:** The same licence grants no right to use the licensor's trade names or marks, beyond reasonable and customary use to describe the origin of the work and to reproduce the content of the NOTICE file (Apache-2.0 s.6).",
      "**Conditions:** The grant is subject to the licence's terms and conditions, so the licensee must meet them to rely on it (Apache-2.0 s.2).",
      "**Permission, not title:** The bank as licensee receives permission on stated terms. It does not become the owner of the code (drafting inference)."
     ]
@@ -166,12 +166,12 @@
       {
        "label": "Patent",
        "value": "20 years from filing",
-       "note": "35 U.S.C. § 154(a)(2)"
+       "note": "Utility patent (35 U.S.C. § 154(a)(2)); a design patent runs 15 years from grant (§ 173; reported; check)"
       },
       {
        "label": "Trade secret",
        "value": "While secrecy lasts",
-       "note": "Lost once the information is generally known (18 U.S.C. § 1839(3)(B))"
+       "note": "Lost once it is generally known or readily ascertainable through proper means, or secrecy measures stop being reasonable (18 U.S.C. § 1839(3))"
       },
       {
        "label": "Trademark",
@@ -182,8 +182,8 @@
     },
     "points": [
      "**Copyright:** For an individual author, protection lasts for life plus 70 years (17 U.S.C. § 302(a)). A work made for hire lasts 95 years from publication or 120 from creation, whichever ends first (§ 302(c)).",
-     "**Patent:** The term ends 20 years from the US filing date, subject to fees and adjustments (35 U.S.C. § 154(a)(2)). Years left at grant depend on how long examination takes.",
-     "**Trade secret:** There is no fixed term. Protection lasts only while the information is not generally known and is kept secret (18 U.S.C. § 1839(3)).",
+     "**Patent:** A utility patent's term ends 20 years from the US filing date or, if the application claims the benefit of an earlier US or international application under § 120, 121, 365(c) or 386(c), from the earliest such filing date. Priority from a provisional or foreign application under § 119 does not count (35 U.S.C. § 154(a)(2)-(3)). The term is subject to fees and adjustments, so years left at grant depend on how long examination takes. A design patent, which can cover a screen icon, lasts 15 years from grant (35 U.S.C. § 173; reported; check).",
+     "**Trade secret:** There is no fixed term. Protection lasts only while the information is neither generally known nor readily ascertainable through proper means, and the owner keeps taking reasonable measures to keep it secret (18 U.S.C. § 1839(3)(A), (B)).",
      "**Trademark:** Rights last while the mark is used in commerce and is not abandoned (15 U.S.C. § 1127)."
     ]
    },
@@ -193,8 +193,8 @@
     "points": [
      "**Federal claims:** No state court may hear a claim under the patent or copyright Acts; trademark claims can be heard in federal courts under 28 U.S.C. § 1338(a), and state courts may hear them too (drafting inference).",
      "**Patent appeals:** The [[Federal Circuit]] has exclusive jurisdiction over appeals in patent cases from district courts (28 U.S.C. § 1295(a)(1)). Copyright and trademark appeals go to the regional circuit, unless the action also arises under the patent laws or has a compulsory patent counterclaim (drafting inference).",
-     "**Trade secrets:** The DTSA gives the owner a federal civil action (18 U.S.C. § 1836(b)(1)). State claims under California's version run alongside it (Cal. Civ. Code § 3426.1).",
-     "**Employment:** State law can limit what staff must assign. California voids an assignment clause for an invention made entirely on the employee's own time without the employer's equipment, supplies, facilities or trade secret information, with exceptions (Cal. Lab. Code § 2870(a), (b))."
+     "**Trade secrets:** The DTSA gives the owner a federal civil action (18 U.S.C. § 1836(b)(1)). State claims under the California Uniform Trade Secrets Act run alongside it. That Act defines its terms in Cal. Civ. Code § 3426.1, and provides for injunctions and damages in §§ 3426.2 and 3426.3 (reported; check).",
+     "**Employment:** State law can limit what staff must assign. In California, an assignment clause does not apply to an invention made entirely on the employee's own time without the employer's equipment, supplies, facilities or trade secret information, with exceptions, and a clause that tries to reach one is against public policy and unenforceable (Cal. Lab. Code § 2870(a), (b))."
     ]
    },
    {
@@ -207,7 +207,7 @@
       {
        "label": "Owned",
        "value": "Title with the bank",
-       "note": "In-house code, models, rules and names, once staff and contractor terms are right"
+       "note": "In-house code, models, rules and names, once staff and contractor terms assign the copyright and the inventions"
       },
       {
        "label": "Licensed in",
@@ -222,7 +222,7 @@
      ]
     },
     "points": [
-     "**Owned:** The bank owns code its employees wrote within the scope of employment, because it is treated as the author (17 U.S.C. § 201(b)). Contractor code is usually outside that rule, so the bank needs a written assignment (drafting inference).",
+     "**Owned:** The bank owns the copyright in code its employees wrote within the scope of employment, because it is treated as the author unless the parties agreed otherwise in a signed writing (17 U.S.C. § 201(b)). Contractor code is usually outside that rule, so the bank needs a written assignment (drafting inference). Patent law has no such rule: an invention in the bank's code or models belongs first to the employee who made it until it is assigned in writing (35 U.S.C. § 261; Stanford v. Roche, 563 U.S. 776 (2011)), so staff terms need a present assignment of inventions too.",
      "**Licensed in:** The bank holds permission, not title. The licence sets the scope and conditions of use (Apache-2.0 s.2).",
      "**Licensed out:** Each SDK or API the bank publishes needs a licence that states what others may do with it. Any open source code it releases carries its own licence terms.",
      "**Register:** Keep one register of owned, in-licensed and out-licensed assets, with the right, the owner and the governing contract for each (good practice)."
@@ -313,7 +313,7 @@
     "instrument": "Patent Act (35 U.S.C.)",
     "ref": "§ 154",
     "title": "Contents and term of patent; provisional rights",
-    "summary": "Grants the right to exclude others from making, using, offering for sale, selling or importing the invention in the United States. The term ends 20 years from the US filing date, subject to fees and to adjustments for certain delays.",
+    "summary": "Grants the right to exclude others from making, using, offering for sale, selling or importing the invention in the United States. The term ends 20 years from the US filing date, or from the earliest US or international application the patent claims the benefit of, subject to fees and to adjustments for certain delays. Priority claims under § 119 do not count.",
     "counselNote": "The term runs from filing, not grant, so the protection left when a patent issues depends on how long examination takes.",
     "confidence": "high",
     "cap": "35-USC",
@@ -409,7 +409,7 @@
     "instrument": "California Labor Code",
     "ref": "§ 2870",
     "title": "Employee inventions: employment agreements",
-    "summary": "Makes an assignment clause unenforceable for an invention the employee made entirely on their own time, without the employer's equipment, supplies, facilities or trade secret information. Exceptions cover inventions related to the employer's business or research, or resulting from work for the employer. Clauses reaching further are void.",
+    "summary": "An assignment clause in an employment agreement does not apply to an invention the employee developed entirely on their own time, without the employer's equipment, supplies, facilities or trade secret information. Exceptions cover inventions related to the employer's business or research, or resulting from work for the employer. To the extent a clause requires assignment of an excluded invention, it is against public policy and unenforceable.",
     "counselNote": "Invention assignment terms for California staff need to follow these carve-outs, and the notice duty in the same chapter applies to each agreement.",
     "confidence": "high",
     "cap": "CA-LAB",
@@ -465,7 +465,7 @@
    "**Publishing a secret:** Open sourcing or publishing code ends its trade secret status, and a licence cannot restore it (drafting inference).",
    "**Treating an in-licence as ownership:** An in-licence gives permission on stated terms, not title. Treat licensed code as a dependency to be managed, not as an asset the bank owns (Apache-2.0 s.2).",
    "**Launching an uncleared name:** A project name used in commerce without clearance can infringe a registered mark (15 U.S.C. § 1114(1)) and an unregistered one (15 U.S.C. § 1125(a)).",
-   "**Ignoring state law:** Employment and contract terms follow state law, and California can void an invention assignment clause that goes further than § 2870 allows (Cal. Lab. Code § 2870(b))."
+   "**Ignoring state law:** Employment and contract terms follow state law, and California makes an invention assignment clause unenforceable so far as it goes further than § 2870 allows (Cal. Lab. Code § 2870(b))."
   ],
   "elsewhere": [
    {
@@ -13723,7 +13723,7 @@
      "title": "Clear and register the project name and set a trademark policy",
      "detail": [
       "**Clear the name before launch:** Use in commerce of a name likely to cause confusion can infringe a registered mark (15 U.S.C. § 1114(1)), and unregistered names are protected against false designation of origin (15 U.S.C. § 1125(a)).",
-      "**Write a trademark policy:** Say who may use the name and logo and for what. Apache-2.0 s.6 grants no mark rights beyond describing the origin of the work, so the policy has to carry the rest (good practice).",
+      "**Write a trademark policy:** Say who may use the name and logo and for what. Apache-2.0 s.6 grants no mark rights beyond describing the origin of the work and reproducing the NOTICE file, so the policy has to carry the rest (good practice).",
       "**Keep control of licensed marks:** Licensing a mark without quality control can abandon it, and forks have renamed themselves, as OpenSearch, OpenTofu and Valkey did (reported; check)."
      ],
      "owner": [
@@ -13777,7 +13777,7 @@
      "title": "Control use of the bank's own names and logos",
      "detail": [
       "**Keep brand use under the brand policy:** Contributors must not use the bank's logo or marks on repositories, packages or talks without approval. Factual attribution of the bank as the source is the only use the policy should allow (good practice).",
-      "**Do not rely on the licence for the brand:** Apache-2.0 s.6 gives no permission to use the licensor's trade names or marks beyond describing the origin of the work. The bank's protection rests on its own marks and the Lanham Act (drafting inference).",
+      "**Do not rely on the licence for the brand:** Apache-2.0 s.6 gives no permission to use the licensor's trade names or marks beyond describing the origin of the work and reproducing the NOTICE file. The bank's protection rests on its own marks and the Lanham Act (drafting inference).",
       "**Watch for false endorsement:** A project presented as the bank's, or as approved by it, can give rise to a claim for likely confusion as to affiliation, origin, sponsorship or approval (15 U.S.C. § 1125(a)(1)(A))."
      ],
      "owner": [

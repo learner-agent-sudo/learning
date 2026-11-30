@@ -15,7 +15,7 @@
      "core": true,
      "pin": {
       "stage": "map",
-      "quote": "Architecture, algorithms and methods of operation are outside copyright"
+      "quote": "Algorithms, methods of operation and the ideas behind a design are outside copyright"
      }
     },
     {
@@ -133,7 +133,7 @@
      "core": true,
      "pin": {
       "stage": "map",
-      "quote": "The bank owns code its employees wrote within the scope of employment, because it is treated as the author"
+      "quote": "The bank owns the copyright in code its employees wrote within the scope of employment, because it is treated as the author"
      }
     },
     {
@@ -175,6 +175,25 @@
        "pin": {
         "stage": "map",
         "quote": "covers the vendors who supply or support software across the relationship's life cycle. It does not single out open source as such."
+       }
+      }
+     ]
+    },
+    {
+     "ask": "Does the same rule give the bank the inventions in that code?",
+     "lines": [
+      {
+       "beat": "rule",
+       "pin": {
+        "stage": "map",
+        "quote": "Patent law has no such rule: an invention in the bank's code or models belongs first to the employee who made it until it is assigned in writing"
+       }
+      },
+      {
+       "beat": "bank",
+       "pin": {
+        "stage": "map",
+        "quote": "so staff terms need a present assignment of inventions too."
        }
       }
      ]
