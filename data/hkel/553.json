@@ -2,7 +2,7 @@
  "cap": "553",
  "title": "Electronic Transactions Ordinance",
  "longTitle": "An Ordinance to facilitate the use of electronic transactions for commercial and other purposes, to provide for matters arising from and related to such use, to enable the Postmaster General to provide the services of a certification authority and to provide for connected purposes.",
- "versionDate": "2025-05-22",
+ "versionDate": "2026-11-16",
  "hkelUrl": "https://www.elegislation.gov.hk/hk/cap553",
  "indexOnly": false,
  "parts": [
@@ -597,7 +597,7 @@
    "num": "Schedule 1",
    "heading": "Matters Excluded from Application of Sections 5, 5A, 6, 7, 8 and 17 of this Ordinance under Section 3 of this Ordinance",
    "status": "in-effect",
-   "text": "1. The creation, execution, variation, revocation, revival or rectification of a will, codicil or any other testamentary document.\n2. The creation, execution, variation or revocation of a trust (other than resulting, implied or constructive trusts).\n3. The creation, execution, variation or revocation of a power of attorney.\n4. The making, execution or making and execution of any instrument which is required to be stamped or endorsed under the Stamp Duty Ordinance (Cap. 117) other than a contract note to which an agreement under section 5A of that Ordinance relates.\n5. Government conditions of grant and Government leases.\n6. Any deed, conveyance or other document or instrument in writing, judgments, and lis pendens referred to in the Land Registration Ordinance (Cap. 128) by which any parcels of ground tenements or premises in Hong Kong may be affected.\n7. Any assignment, mortgage or legal charge within the meaning of the Conveyancing and Property Ordinance (Cap. 219) or any other contract relating to or effecting the disposition of immovable property or an interest in immovable property.\n8. A document effecting a floating charge referred to in section 2A of the Land Registration Ordinance (Cap. 128).\n9. Oaths and affidavits.\n10. Statutory declarations.\n11. Judgments (in addition to those referred to in section 6) or orders of court.\n12. A warrant issued by a court or a magistrate.\n13. Negotiable instruments (but excluding cheques that bear the words “not negotiable”).",
+   "text": "1. The creation, execution, variation, revocation, revival or rectification of a will, codicil or any other testamentary document.\n2. The creation, execution, variation or revocation of a trust (other than resulting, implied or constructive trusts).\n3. The creation, execution, variation or revocation of a power of attorney.\n4. The making, execution or making and execution of any instrument which is required to be stamped or endorsed under the Stamp Duty Ordinance (Cap. 117), other than—\n  (a) a contract note to which an agreement under section 5A of that Ordinance relates;\n  (b) a contract note that is stamped under section 5AA(2) of that Ordinance; and\n  (c) a contract note that is regarded as having been executed under section 19(1H) of that Ordinance.\n5. Government conditions of grant and Government leases.\n6. Any deed, conveyance or other document or instrument in writing, judgments, and lis pendens referred to in the Land Registration Ordinance (Cap. 128) by which any parcels of ground tenements or premises in Hong Kong may be affected.\n7. Any assignment, mortgage or legal charge within the meaning of the Conveyancing and Property Ordinance (Cap. 219) or any other contract relating to or effecting the disposition of immovable property or an interest in immovable property.\n8. A document effecting a floating charge referred to in section 2A of the Land Registration Ordinance (Cap. 128).\n9. Oaths and affidavits.\n10. Statutory declarations.\n11. Judgments (in addition to those referred to in section 6) or orders of court.\n12. A warrant issued by a court or a magistrate.\n13. Negotiable instruments (but excluding cheques that bear the words “not negotiable”).",
    "items": [
     {
      "id": "s1",
@@ -625,7 +625,7 @@
      "num": "4",
      "heading": "",
      "status": "in-effect",
-     "text": "The making, execution or making and execution of any instrument which is required to be stamped or endorsed under the Stamp Duty Ordinance (Cap. 117) other than a contract note to which an agreement under section 5A of that Ordinance relates."
+     "text": "The making, execution or making and execution of any instrument which is required to be stamped or endorsed under the Stamp Duty Ordinance (Cap. 117), other than—\n  (a) a contract note to which an agreement under section 5A of that Ordinance relates;\n  (b) a contract note that is stamped under section 5AA(2) of that Ordinance; and\n  (c) a contract note that is regarded as having been executed under section 19(1H) of that Ordinance."
     },
     {
      "id": "s5",
