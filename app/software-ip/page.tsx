@@ -76,6 +76,7 @@ export default function SoftwareIpPage() {
               progress={{ done: ticked, total: CHECK_TOTAL, label: 'Checklist done' }}
               aboutHref="/software-ip/about/"
               deskHref="/software-ip/desk/"
+              art={{ src: '/figures/software-ip/learning-hub', width: 2000, height: 1125 }}
             />
 
             <StageStrip {...railProps} />

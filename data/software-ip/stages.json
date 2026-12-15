@@ -57,6 +57,13 @@
    {
     "heading": "Four rights, four different triggers",
     "lede": "Each right arises in its own way and fails in its own way, so one right rarely covers a product on its own.",
+    "figure": {
+     "src": "/figures/software-ip/four-pillars",
+     "alt": "Infographic of the four pillars of software intellectual property. Copyright: expressive code and creative work, automatic on fixation, the author's life plus 70 years. Software patents: functional inventions and methods, granted after application and examination, 20 years from filing. Trademarks: brand and project names, arising from use in commerce, lasting while used and renewed. Trade secrets: confidential information kept secret by reasonable measures, lasting while secret.",
+     "caption": "The four rights side by side. Three points are simpler in the picture than in law: a work made for hire lasts 95 years from publication or 120 from creation, whichever ends first (17 U.S.C. § 302(c)); a claim to an algorithm or other abstract idea as such fails eligibility (Alice Corp. v. CLS Bank International, 573 U.S. 208 (2014)); and a trade secret is lost when it becomes generally known or readily ascertainable, or secrecy measures lapse, not because someone else reaches it independently (18 U.S.C. § 1839(3), (6)(B)).",
+     "width": 2000,
+     "height": 1125
+    },
     "visual": {
      "type": "compare",
      "caption": "How each right arises, what it lasts for and what it does not reach.",
@@ -231,6 +238,13 @@
    {
     "heading": "How this volume is organised",
     "lede": "The volume runs from the rights in code, through open source licences, to day-to-day practice.",
+    "figure": {
+     "src": "/figures/software-ip/learning-modules",
+     "alt": "Six learning modules: introduction to software IP; copyright and code authorship; open source licences; software patents; trademarks and project identity; trade secrets and governance.",
+     "caption": "Six themes for a first pass, and where each sits in this volume: 01 is this stage; 02, copyright and ownership (Stages 2 and 3); 03, open source licences (Stages 7 to 10), with contributor agreements in Stage 12; 04, patents (Stage 4); 05, trademarks (Stage 6); 06, trade secrets (Stage 5), with SBOMs and licence audits in Stage 11.",
+     "width": 2000,
+     "height": 1125
+    },
     "visual": {
      "type": "steps",
      "caption": "Three phases. The rest of the volume follows this order.",
@@ -4085,6 +4099,13 @@
    {
     "heading": "Licence families, from permissive to network copyleft",
     "lede": "The families differ mainly in what they require when code is passed on or run as a service.",
+    "figure": {
+     "src": "/figures/software-ip/licensing-spectrum",
+     "alt": "The licensing spectrum from least to most restrictive: public domain (SQLite, Unlicense, CC0); permissive licences that require attribution (MIT, Apache 2.0, BSD); weak or file-level copyleft (LGPL v3, MPL 2.0, EPL); strong copyleft (GPL v2 and v3, AGPL v3); proprietary or closed (commercial EULA, NDA, SaaS).",
+     "caption": "The families from least to most restrictive. The picture compresses three points: copyleft duties start only when the bank conveys the code, not when it runs or changes it in house (GPL-3.0 s.2), and AGPL-3.0 adds modified versions that users reach over a network (s.13); a separate program merely aggregated with GPL code on the same medium is not covered (GPL-3.0 s.5); and a proprietary licence still permits use, and often copies, on its own terms (drafting inference). Source-available licences such as SSPL and BUSL sit outside the open source families (Stage 10).",
+     "width": 2000,
+     "height": 1125
+    },
     "visual": {
      "type": "layers",
      "caption": "Each layer adds a condition. Lower layers can reach more of the bank's own code.",
@@ -8604,6 +8625,13 @@
    {
     "heading": "Programme office and intake",
     "lede": "The programme office turns the policy into a queue that engineers will actually use.",
+    "figure": {
+     "src": "/figures/software-ip/compliance-lifecycle",
+     "alt": "Open source compliance lifecycle in five steps: intake and scan; licence audit; policy and risk check; remediation; attribution and release. A bar beneath calls for scanning in the CI/CD pipeline.",
+     "caption": "The same cycle as the steps below, from the first scan to release, with scanning built into the build pipeline. Source has to be offered only when the bank conveys copyleft code, or when remote users reach a modified AGPL-3.0 program (GPL-3.0 s.6; AGPL-3.0 s.13). Contributor agreements belong to outside contributions (Stage 12).",
+     "width": 2000,
+     "height": 1125
+    },
     "visual": {
      "type": "steps",
      "caption": "Intake to release. Each step leaves a record that the next step relies on (good practice).",
@@ -11720,6 +11748,13 @@
    {
     "heading": "Pick a licence on purpose",
     "lede": "The licence sets what outsiders may do and what they must keep.",
+    "figure": {
+     "src": "/figures/software-ip/choose-a-licence",
+     "alt": "Decision tree for choosing an open source licence. No attribution needed leads to CC0 or the Unlicense. Permissive with a patent grant leads to Apache 2.0, without one to MIT or BSD. Copyleft for a library that allows proprietary linking leads to LGPL v3 or MPL 2.0, otherwise GPL v3. Copyleft for an application leads to AGPL v3 where network use matters, otherwise GPL v3.",
+     "caption": "A developer's decision tree. For a bank release, counsel adds two points: CC0 waives no patent rights, while Apache-2.0 grants an express patent licence (CC0-1.0 s.4(a); Apache-2.0 s.3); and the copyleft duties shown arise only when the code is conveyed, or for AGPL-3.0 when a modified version serves remote users (GPL-3.0 s.2; AGPL-3.0 s.13).",
+     "width": 2000,
+     "height": 1125
+    },
     "visual": {
      "type": "compare",
      "caption": "How five common licences differ at release. Read the trigger, not only the name.",
