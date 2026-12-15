@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { ThemeToggle } from '../ThemeToggle';
+import { figureSrc, figureSrcSet } from '@/lib/figures';
 
 interface Stat {
   value: string | number;
@@ -19,11 +20,14 @@ interface Props {
   deskHref?: string;
   controls?: React.ReactNode;
   progress?: { done: number; total: number; label: string };
+  // A decorative banner (same path scheme as a Figure). On wide screens it takes
+  // the watermark's place; on tablets it sits under the standfirst.
+  art?: { src: string; width: number; height: number };
 }
 
 const NAV_LINK = 'inline-flex min-h-10 items-center gap-1.5 text-muted transition-colors hover:text-ink';
 
-export function ModuleMasthead({ kicker, title, standfirst, watermark, stats, aboutHref, deskHref, controls, progress }: Props) {
+export function ModuleMasthead({ kicker, title, standfirst, watermark, stats, aboutHref, deskHref, controls, progress, art }: Props) {
   const pct = progress && progress.total > 0 ? Math.round((progress.done / progress.total) * 100) : 0;
   return (
     <header className="border-b border-line pb-5 pt-2 sm:pb-9 sm:pt-4">
@@ -53,14 +57,19 @@ export function ModuleMasthead({ kicker, title, standfirst, watermark, stats, ab
           <p className="kicker text-module">{kicker}</p>
           <h1 className="mt-2 font-serif text-[2.2rem] font-semibold leading-[1.05] tracking-tight sm:text-5xl">{title}</h1>
           <div className="mt-3 hidden max-w-2xl font-serif text-lg leading-snug text-ink/75 sm:block sm:text-xl">{standfirst}</div>
+          {art && <MastheadArt art={art} className="mt-5 hidden max-w-xl sm:block lg:hidden" />}
         </div>
         {/* Its own column, so it can never run behind the title. */}
-        <span
-          aria-hidden
-          className="numeral-outline pointer-events-none -mt-2 hidden select-none whitespace-nowrap font-serif text-[8rem] font-medium leading-none text-module/25 xl:block"
-        >
-          {watermark}
-        </span>
+        {art ? (
+          <MastheadArt art={art} className="hidden w-[22rem] shrink-0 lg:block xl:w-[27rem]" />
+        ) : (
+          <span
+            aria-hidden
+            className="numeral-outline pointer-events-none -mt-2 hidden select-none whitespace-nowrap font-serif text-[8rem] font-medium leading-none text-module/25 xl:block"
+          >
+            {watermark}
+          </span>
+        )}
       </div>
 
       {/* Phones: one compact line instead of the stat block. */}
@@ -102,5 +111,21 @@ export function ModuleMasthead({ kicker, title, standfirst, watermark, stats, ab
         {controls && <div className="flex flex-wrap items-center gap-3">{controls}</div>}
       </div>
     </header>
+  );
+}
+
+function MastheadArt({ art, className }: { art: NonNullable<Props['art']>; className: string }) {
+  return (
+    <img
+      src={figureSrc(art.src, 800)}
+      srcSet={figureSrcSet(art.src)}
+      sizes="(min-width: 1280px) 432px, (min-width: 1024px) 352px, 576px"
+      width={art.width}
+      height={art.height}
+      alt=""
+      aria-hidden
+      decoding="async"
+      className={`h-auto animate-rise rounded-xl border border-line shadow-[0_12px_32px_-16px_rgb(0_0_0/0.45)] ${className}`}
+    />
   );
 }

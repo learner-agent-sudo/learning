@@ -1,6 +1,7 @@
 import { sectionId } from '@/lib/outline';
 import { CornerDownRight } from 'lucide-react';
 import { RichText } from '../RichText';
+import { Figure, type FigureData } from './Figure';
 import { SectionVisual, type SectionVisualData } from './SectionVisual';
 
 export interface PointSection {
@@ -10,6 +11,8 @@ export interface PointSection {
   points: string[];
   // The section's conclusion or the action it calls for, shown after the bullets.
   takeaway?: string;
+  // An illustration, shown above the section's visual.
+  figure?: FigureData;
   visual?: SectionVisualData;
 }
 
@@ -79,6 +82,7 @@ export function SectionedPoints({
                 <RichText text={s.lede} />
               </p>
             )}
+            {s.figure && <Figure figure={s.figure} />}
             {s.visual && <SectionVisual visual={s.visual} />}
             <BulletList items={s.points} className="mt-3" />
             {s.takeaway && (
