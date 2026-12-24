@@ -1,12 +1,13 @@
 'use client';
 
-// The reading record: which steps of a stage the reader has marked as read,
+// The reading record: which topics of a chapter the reader has marked as read,
 // kept in this browser. A step's text is hashed when it is read, sentence by
 // sentence, so a later correction shows as "changed" with the new sentences
 // picked out. Nothing leaves the browser.
 
 import { useCallback, useEffect, useLayoutEffect, useState } from 'react';
 import { pointLines, sentences } from './points';
+import { currentHash, currentParts } from './reworded';
 import { dayNumber, dayToDate, loadSeen, seenKey } from './seen';
 import type { Step, StepRef } from './stepBuild';
 import { hashText, plainText } from './text';
@@ -48,7 +49,7 @@ export function loadSteps(module: string): StepRecord {
   if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
     for (const [id, e] of Object.entries(raw as Record<string, unknown>)) {
       if (id.length > 200 || !Array.isArray(e) || !isHash(e[0]) || !isDay(e[1])) continue;
-      out[id] = { hash: e[0], day: e[1], parts: typeof e[2] === 'string' && /^([0-9a-f]{6})*$/.test(e[2]) ? e[2] : undefined };
+      out[id] = { hash: currentHash(e[0]), day: e[1], parts: typeof e[2] === 'string' && /^([0-9a-f]{6})*$/.test(e[2]) ? currentParts(e[2]) : undefined };
     }
     return out;
   }

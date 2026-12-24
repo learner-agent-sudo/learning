@@ -635,7 +635,7 @@
       "**Audit every use of 'bank'** across group entity names, domains, app-store listings and social media handles. Obtain the MA's consent or rename where needed.",
       "**Clear deposit marketing** against s.92 and the Code of Banking Practice, including co-branded, affiliate and influencer content.",
       "**Keep the commitments made at authorization** (business plan, exit plan, ownership structure) current, and engage the HKMA before any material change.",
-      "**Before any stablecoin, tokenised deposit or digital-asset design is fixed**, analyse it against Cap. 656, the SFC regime and Cap. 155, and engage the HKMA early. The Digital assets, wallets & P2P stage has a card for each activity.",
+      "**Before any stablecoin, tokenised deposit or digital-asset design is fixed**, analyse it against Cap. 656, the SFC regime and Cap. 155, and engage the HKMA early. The Digital assets, wallets & P2P chapter has a card for each activity.",
       "**Track the Banking Legislation (Miscellaneous Amendments) Bill 2026** to enactment and diarise its commencement dates."
     ],
     "itAngle": [
@@ -4649,7 +4649,7 @@
           ],
           "drafting": [
             "**Continuity during exit:** the vendor keeps providing the service on existing terms through a defined transition period.",
-            "**Resolution and s.52:** add that the vendor may not terminate or suspend merely because the MA exercises powers under the Banking Ordinance, in particular s.52 (inference from Digital Bank Guideline para 23, under which the MA must be satisfied that those powers 'will not be hindered by the outsourcing arrangements'). Separately, as counsel's drafting not drawn from para 23, add that the vendor may not terminate or suspend merely because the bank enters recovery or resolution, and that the contract can transfer to a successor (see Stage 10)."
+            "**Resolution and s.52:** add that the vendor may not terminate or suspend merely because the MA exercises powers under the Banking Ordinance, in particular s.52 (inference from Digital Bank Guideline para 23, under which the MA must be satisfied that those powers 'will not be hindered by the outsourcing arrangements'). Separately, as counsel's drafting not drawn from para 23, add that the vendor may not terminate or suspend merely because the bank enters recovery or resolution, and that the contract can transfer to a successor (see Chapter 10)."
           ],
           "cloud": "Check exit is practical: data export formats, egress costs and timing, and deletion certificates at the end.",
           "playbook": {
@@ -7182,7 +7182,7 @@
       },
       {
         "heading": "Financial crime: VASP customers, VA transfers and scams",
-        "lede": "Digital assets reach the bank through customers, counterparties and payment flows. The AML framework in the earlier AML and fraud stage still applies; this section adds the VA-specific points.",
+        "lede": "Digital assets reach the bank through customers, counterparties and payment flows. The AML framework in the earlier AML and fraud chapter still applies; this section adds the VA-specific points.",
         "visual": {
           "type": "hub",
           "caption": "These need data fields and tooling in the payments stack.",
@@ -7586,7 +7586,7 @@
       "**Group ecosystems:** A group may run its own exchange, wallet or token. Treat each group entity as a third party, avoid implied bank backing, and check conflicts and name-use rules.",
       "**Limited capital headroom:** Group 2 crypto exposures are costly, and a young bank may lack the buffer. Test the business case against the exposure limit before design work.",
       "**Deposit confusion:** Customers may assume wallet, token or yield balances are deposits protected by the DPS. Disclosure must say plainly what is and is not protected.",
-      "**Remote onboarding:** Wallet and VASP-linked customers are exposed to impersonation and mule risks. Align onboarding controls with the AML and fraud stage and current HKMA remote onboarding expectations."
+      "**Remote onboarding:** Wallet and VASP-linked customers are exposed to impersonation and mule risks. Align onboarding controls with the AML and fraud chapter and current HKMA remote onboarding expectations."
     ],
     "pitfalls": [
       "**Calling a token a deposit or stablecoin loosely:** Labels in marketing can create offences or false protection expectations. Use the legal character of the product in all customer materials.",

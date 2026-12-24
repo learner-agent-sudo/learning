@@ -102,7 +102,7 @@
      "**FCAC:** Supervises compliance with the consumer provisions, including Bank Act Part XII.2. Penalties for violations can reach $10 million (FCAC Act s.19(2)).",
      "**FINTRAC:** Administers the PCMLTFA for banks as reporting entities (PCMLTFA s.5(a)).",
      "**CDIC:** Insures deposits and acts as the resolution authority for its member institutions (CDIC Act s.7(a), (d)).",
-     "**Privacy and payments:** The Privacy Commissioner oversees PIPEDA for commercial personal information. The Bank of Canada oversees payment activity and registers non-bank payment providers under the RPAA (banks' own retail payments are excluded, s.9(a)). It is also to administer the consumer-driven banking framework under the Consumer-Driven Banking Act (S.C. 2026, c. 3). Most of it depends on an order, so check commencement.. The Competition Bureau and CRTC sit outside this stage. Payments Canada membership is mandatory for all banks."
+     "**Privacy and payments:** The Privacy Commissioner oversees PIPEDA for commercial personal information. The Bank of Canada oversees payment activity and registers non-bank payment providers under the RPAA (banks' own retail payments are excluded, s.9(a)). It is also to administer the consumer-driven banking framework under the Consumer-Driven Banking Act (S.C. 2026, c. 3). Most of it depends on an order, so check commencement.. The Competition Bureau and CRTC sit outside this chapter. Payments Canada membership is mandatory for all banks."
     ]
    },
    {
@@ -156,7 +156,7 @@
     "lede": "The Bank Act is organized in Parts. A few carry most of the supervisory and consumer weight.",
     "visual": {
      "type": "stack",
-     "caption": "Four Parts matter most to this volume. Each maps to a different team and regulator.",
+     "caption": "Four Parts matter most to this course. Each maps to a different team and regulator.",
      "items": [
       {
        "label": "Part XII.2",
@@ -305,7 +305,7 @@
     "ref": "s.7(a), (d)",
     "title": "Objects",
     "summary": "Sets CDIC's objects. These include insuring deposits against loss and acting as the resolution authority for its members.",
-    "counselNote": "CDIC's role as resolution authority is why vendor contracts must survive a bank's failure. See the resolution stage.",
+    "counselNote": "CDIC's role as resolution authority is why vendor contracts must survive a bank's failure. See the resolution chapter.",
     "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3/",
     "cap": "C-3",
     "section": "7",
@@ -348,7 +348,7 @@
    "**Map the regulators:** List each regulator, its statute or guideline, and the legal force of each. Start with the bank's own product lines.",
    "**Tag obligations by force:** Mark acts, regulations, OSFI expectations and voluntary commitments separately, so the team knows what is binding.",
    "**Test each business line against s.409:** Confirm each service, including partner-delivered products, falls within the business of banking.",
-   "**Rate vendors by risk and criticality:** Use the bank's own method to identify high-risk or critical arrangements under B-10. Stage 5 covers the contract terms.",
+   "**Rate vendors by risk and criticality:** Use the bank's own method to identify high-risk or critical arrangements under B-10. Chapter 5 covers the contract terms.",
    "**Track Part XII.2 duties for intermediaries:** Confirm that agents and partners selling products meet the consumer provisions, and that customers can use the bank's complaint procedures (s.627.15).",
    "**Add the provincial overlay:** For each product, check Quebec privacy rules and provincial consumer law (reported; check).",
    "**Set one supervisor contact protocol:** Name a point of contact for OSFI, FCAC, FINTRAC and CDIC, so requests reach the right people.",
@@ -500,7 +500,7 @@
      "**Schedule II:** Lists each [[Schedule II bank]] that is a subsidiary of a foreign bank (s.14(1)(b)). Schedules change when a bank is incorporated, renamed, moved or changes foreign ownership (s.14(2)).",
      "**Schedule III:** Lists each [[Authorized foreign bank]] and whether it is under the [[Section 524(2) restrictions]] (s.14.1). A foreign bank needs a Minister's order before it can operate here (s.524(1)).",
      "**Not a bank:** A Schedule III branch is not a “bank” under s.2, but the consumer rules reach it through the defined term “institution” (s.627.01(1)). Read each rule for the term it uses.",
-     "**Other charters:** Trust and loan companies and federal credit unions sit under other Acts. This stage does not cover them."
+     "**Other charters:** Trust and loan companies and federal credit unions sit under other Acts. This chapter does not cover them."
     ],
     "takeaway": "Confirm the schedule and the defined term before applying any Bank Act rule to a counterparty."
    },
@@ -575,8 +575,8 @@
      ]
     },
     "points": [
-     "**Payment providers:** The RPAA does not apply to a bank for its own retail payment activities (s.9(a)). A fintech payment partner that performs those activities is in scope and needs its own registration and duties (see stage 6).",
-     "**Intermediaries:** The bank must not arrange with representatives, agents or intermediaries to sell or further the sale of its products unless (a) they comply with the consumer provisions as if they were an institution, (b) customers can use the bank's complaint procedures, (c) their employees can use the whistleblowing channels, and (d) they observe s.979.4 as if they were a bank (s.627.15). See stage 8 for partner structures.",
+     "**Payment providers:** The RPAA does not apply to a bank for its own retail payment activities (s.9(a)). A fintech payment partner that performs those activities is in scope and needs its own registration and duties (see chapter 6).",
+     "**Intermediaries:** The bank must not arrange with representatives, agents or intermediaries to sell or further the sale of its products unless (a) they comply with the consumer provisions as if they were an institution, (b) customers can use the bank's complaint procedures, (c) their employees can use the whistleblowing channels, and (d) they observe s.979.4 as if they were a bank (s.627.15). See chapter 8 for partner structures.",
      "**Consumer-driven banking:** A 2026 Act (S.C. 2026, c. 3) replaces the 2024 Act. The Bank of Canada administers it and accredits third-party service providers. Most of its provisions take effect on a day fixed by order of the Governor in Council; confirm the commencement status before relying on it.",
      "**Status claims:** A partner's “bank-like” description is not evidence of its status. Check the Schedule, the partner's registration and the bank's written confirmation."
     ],
@@ -733,7 +733,7 @@
     "ref": "s.9(a), (b), (j)",
     "title": "Payment service providers",
     "summary": "Excludes from the Act a payment service provider that performs retail payment activities if it is a bank, an authorized foreign bank, or one of several other listed institutions. Any other payment service provider is in scope for the Act's registration and duties.",
-    "counselNote": "A bank's own payment products sit outside the RPAA. A fintech payment partner usually does not, so it needs its own registration and duties. See stage 6 for incident duties.",
+    "counselNote": "A bank's own payment products sit outside the RPAA. A fintech payment partner usually does not, so it needs its own registration and duties. See chapter 6 for incident duties.",
     "confidence": "high",
     "cap": "R-7.36",
     "section": "9",
@@ -748,19 +748,19 @@
    "**Check insurance offers:** Test any embedded insurance against s.416(2) and the insurance regulations.",
    "**Document payment partners:** Record each partner's RPAA status under s.9 and its registration.",
    "**Track the 2026 Acts:** Note the commencement status of the consumer-driven banking Act.",
-   "**Keep the charter file current:** Record the schedule, letters patent and any change of ownership in the regulatory map (see stage 3)."
+   "**Keep the charter file current:** Record the schedule, letters patent and any change of ownership in the regulatory map (see chapter 3)."
   ],
   "itAngle": [
    "**Name and domain register:** Keep a register of names, domains and app-store listings containing “bank”, “banker” or “banking”, with an owner and a clearance date.",
    "**Product tagging:** Tag each product and feature with the Bank Act power or restriction it relies on, so a change triggers legal review.",
    "**Copy controls:** Put regulated wording, such as deposit and insurance statements, behind approval workflows and feature flags, so it can be changed quickly.",
-   "**Partner systems:** Where a partner's interface moves customer money or data, the bank's controls and records (see stage 7) must reach that interface."
+   "**Partner systems:** Where a partner's interface moves customer money or data, the bank's controls and records (see chapter 7) must reach that interface."
   ],
   "virtualBankNotes": [
    "**No licence step:** A digital bank still needs a Bank Act charter, a schedule and OSFI supervision. The app is not a separate licence.",
    "**Every screen counts:** App store listings, emails and card designs are uses of the name, so s.983 applies to them.",
-   "**Deposit route first:** A digital bank that takes Canadian deposits needs a s.413 route from day one. See stage 9 for deposit insurance wording.",
-   "**Partner-led brands:** Where a partner sells the bank's product under its own brand, the partner is an intermediary under s.627.15. See stage 8. OSFI expects the bank to treat the arrangement as a third-party arrangement under Guideline B-10 (Third-Party Risk Management), scaled to its risk and criticality. Whether the partner is an intermediary under s.627.15 depends on the contract and its role, so confirm that first."
+   "**Deposit route first:** A digital bank that takes Canadian deposits needs a s.413 route from day one. See chapter 9 for deposit insurance wording.",
+   "**Partner-led brands:** Where a partner sells the bank's product under its own brand, the partner is an intermediary under s.627.15. See chapter 8. OSFI expects the bank to treat the arrangement as a third-party arrangement under Guideline B-10 (Third-Party Risk Management), scaled to its risk and criticality. Whether the partner is an intermediary under s.627.15 depends on the contract and its role, so confirm that first."
   ],
   "pitfalls": [
    "**Assuming neobank means bank:** Most are not banks. Check the schedule and the partner's own registration, not its marketing.",
@@ -942,7 +942,7 @@
      "**Third parties:** The plan must describe the proposed high-risk or critical third-party arrangements, how they will be managed, and copies of the contracts. It must also describe integration with third-party systems (the guide predates OSFI Guideline B-10, Third-Party Risk Management, and uses older terms).",
      "**IT and risk policies:** The bank also needs an IT policy, a governance structure, an end-user computing policy and operational risk policies covering outsourcing, continuity, records and security.",
      "**Records access:** The business continuity plan must let the bank reach the records it needs to run operations, meet its obligations and answer OSFI.",
-     "**Current standard:** OSFI expects arrangements made on or after 1 May 2024 to meet B-10. See stage 5 for the vendor contract toolkit.",
+     "**Current standard:** OSFI expects arrangements made on or after 1 May 2024 to meet B-10. See chapter 5 for the vendor contract toolkit.",
      "**Integrity and security:** OSFI assesses applicants for national security or international-relations concerns, and the plan should show integrity and security policies for the bank and its third parties (Integrity and Security Guideline, 31 January 2024; reported; check the current framework text)."
     ],
     "takeaway": "Draft the vendor section of the plan from the actual contracts, so the description and the contracts match."
@@ -1096,7 +1096,7 @@
     "ref": "s.12(a) to (c)",
     "title": "Duty to insure",
     "summary": "CDIC must insure each deposit with a member institution, except deposits not payable in Canada, deposits on which the Crown would be a preferred claimant, and the part of any one deposit above $100,000.",
-    "counselNote": "The $100,000 limit is set per deposit by the statute. CDIC's category rules then shape what a customer is covered for, so product and disclosure teams should check deposit marketing against them (see stage 11).",
+    "counselNote": "The $100,000 limit is set per deposit by the statute. CDIC's category rules then shape what a customer is covered for, so product and disclosure teams should check deposit marketing against them (see chapter 11).",
     "confidence": "high",
     "cap": "C-3",
     "section": "12",
@@ -1155,7 +1155,7 @@
    "**No branches:** Canada has no separate virtual bank licence. A digital bank goes through the same letters patent and order as any other bank, and the application describes its operating model.",
    "**Stack in the application:** The operating model, cloud provider and core platform form part of the application. The applicant commits to give OSFI adequate advance notice of material changes to the business plan (guide).",
    "**Signage without premises:** CDIC's digital symbol rules apply to the app and website. A staffed call centre that opens accounts is a place of business under CDIC's bulletin, so it needs the entrance and membership signs (reported; check the CDIC bulletin).",
-   "**Not every app is a bank:** Many apps marketed as banks are not banks. A licensed bank goes through this charter route, while non-bank apps partner with one (see stage 8)."
+   "**Not every app is a bank:** Many apps marketed as banks are not banks. A licensed bank goes through this charter route, while non-bank apps partner with one (see chapter 8)."
   ],
   "pitfalls": [
    "**Launching early:** Running public launch activity or taking customers before the order. No business may be carried on until the order is made (s.48(1)).",
@@ -1553,7 +1553,7 @@
   ],
   "itAngle": [
    "**Beneficial ownership data:** The holdings register must roll up controlled entities and voting classes to apply the s.8 and s.2.2 tests. Errors here are governance errors.",
-   "**Background-check records:** Background checks involve criminal-record and, for higher-risk roles, credit information (Integrity Guideline P6; E-17). Limit access and align retention with the privacy controls in stage 7.",
+   "**Background-check records:** Background checks involve criminal-record and, for higher-risk roles, credit information (Integrity Guideline P6; E-17). Limit access and align retention with the privacy controls in chapter 7.",
    "**Board dashboards:** Vendor concentration, critical arrangement status and incident data need a board-ready view that draws on the third-party register.",
    "**Intragroup services:** Shared platforms bought from affiliates are related-party contracts. Map each service to s.495 and keep the evidence of market terms with the service catalogue."
   ],
@@ -1683,7 +1683,7 @@
      "**Definition:** Any business or strategic arrangement with an entity or individual, by contract or otherwise, is a [[third-party arrangement]]. Outsourcing is only one kind.",
      "**Illustrative inclusions:** Outsourced activities, independent consultants, mortgage, insurance and deposit brokers, utilities, financial market infrastructures, and cloud and other technology providers.",
      "**Group services:** Services from a parent, affiliate or subsidiary, or through a joint venture or partnership, are expressly included. The text sets no separate regime for group providers, so check how OSFI would read a group arrangement.",
-     "**Exclusions:** Arrangements with customers, such as depositors and borrowers, and employment contracts. A partner that sells the bank's products is a third-party arrangement; see stage 8.",
+     "**Exclusions:** Arrangements with customers, such as depositors and borrowers, and employment contracts. A partner that sells the bank's products is a third-party arrangement; see chapter 8.",
      "**No written contract, still in scope:** Lacking a contract does not remove the arrangement or its risk. B-10 section 3.2 deals with these cases."
     ],
     "takeaway": "Build the inventory from the definition, not from the contracts the bank happens to hold."
@@ -1759,7 +1759,7 @@
      "**Records (s.643(2)(a)):** OSFI's right of access reaches records held by or on behalf of the bank, so records a provider holds for the bank fall within it. The bank's records must generally be kept at its head office or another place in Canada (s.239(1)), with limited exceptions in s.239(3) and (3.1).",
      "**Continuity (2.3.4.1):** The provider should set out its continuity measures, test its business continuity and disaster recovery plans regularly, share the results and fix material gaps. The bank plans for severe but plausible disruption.",
      "**[[Exit plans|exit plan]] (2.3.5.1):** For high-risk and critical arrangements, set triggers and two playbooks, one for a stressed exit after provider failure and one for a planned exit. Check the notice and post-termination service terms in the contract.",
-     "**Resolution (CDIC Act s.39.15):** Once the Governor in Council makes an order under s.39.13(1), no one may terminate, amend or accelerate the bank's agreement only because of its insolvency, the order or a related change of control, a pre-order default (a monetary one only if remedied within 60 days), or a transfer to a bridge institution or third party. Contrary terms have no effect (see stage 14)."
+     "**Resolution (CDIC Act s.39.15):** Once the Governor in Council makes an order under s.39.13(1), no one may terminate, amend or accelerate the bank's agreement only because of its insolvency, the order or a related change of control, a pre-order default (a monetary one only if remedied within 60 days), or a transfer to a bridge institution or third party. Contrary terms have no effect (see chapter 14)."
     ],
     "takeaway": "Exit and resolution terms matter most when the bank is weakest, so draft them at signing."
    },
@@ -1933,7 +1933,7 @@
    "**Check records access:** Confirm the bank and OSFI can reach records a provider holds, in time and in usable form, and that Canadian copies are kept where the statute requires.",
    "**Confirm audit and continuity rights:** Include evaluation rights for the bank and OSFI, and obtain the provider's business continuity and disaster recovery test results.",
    "**Write exit plans:** Set triggers and both playbooks for critical arrangements, and check the notice and post-termination service terms.",
-   "**Agree incident notice terms:** Require timely notice of provider and subcontractor incidents that the bank needs for its own reporting to OSFI (stage 6)."
+   "**Agree incident notice terms:** Require timely notice of provider and subcontractor incidents that the bank needs for its own reporting to OSFI (chapter 6)."
   ],
   "itAngle": [
    "**Cloud as a critical arrangement:** B-10 section 4 applies to cloud. Expect cloud-specific requirements for data protection, key management and container management (4.3), and consider portability when entering a cloud arrangement (4.4).",
@@ -1997,7 +1997,7 @@
   ],
   "vendorKit": {
    "intro": [
-    "**Taking on a new IT vendor?** Start with the New IT vendor tab: a step-by-step checklist from intake to exit, filtered to the deal, that links back to these clauses and to the addendum builder.",
+    "**Taking on a new IT vendor:** Start with the New IT vendor tab: a step-by-step checklist from intake to exit, filtered to the deal, that links back to these clauses and to the addendum builder.",
     "**Why vendors matter here:** a digital bank delivers its services mainly through electronic channels, so many of its critical operations depend on vendors' people, code or cloud.",
     "**Accountability stays with the bank:** the board and senior management remain accountable for risks from every third-party arrangement (OSFI Guideline B-10, Principle 1). Accountability for security cannot be contracted out (Integrity and Security Guideline).",
     "**Kinds of rule:** statutes and regulations come first: Bank Act records and OSFI access (ss.238-245, s.643), related-party contracts (Part XI), agents (Part XII.2), PIPEDA, the PCMLTFR, and the CDIC Act and its by-laws. OSFI guidelines B-10, B-13, E-21 and Integrity and Security set the expectations OSFI supervises against. They are not law. Agency guidance from the Privacy Commissioner and FINTRAC adds more.",
@@ -8243,7 +8243,7 @@
      "detail": [
       "**Foreign-interference factors:** OSFI expects equivalent and proportionate protection from third parties, and due diligence that covers where the vendor operates, where it is headquartered, its connections to foreign governments and its ownership, for the vendor and its subcontractors (Principle 9).",
       "**Background checks:** OSFI expects risk-based background checks on staff and contractors, including people supplied through another entity (Principle 6). Ask the vendor to confirm its checks in writing (good practice).",
-      "**Sanctions:** run a sanctions and watch-list check on the vendor and its owners, as set out in stage 10 (good practice; the regime itself is covered there)."
+      "**Sanctions:** run a sanctions and watch-list check on the vendor and its owners, as set out in chapter 10 (good practice; the regime itself is covered there)."
      ],
      "owner": [
       "Third-party risk",
@@ -9116,7 +9116,7 @@
       "**Report and notify:** a breach of security safeguards that creates a real risk of significant harm must be reported to the Privacy Commissioner, and affected individuals notified (PIPEDA s.10.1(1), (3)). The report is due as soon as feasible after the bank determines the breach occurred (s.10.1(2)).",
       "**Keep a record:** every breach of security safeguards involving personal information under the bank's control must be recorded for 24 months after the bank determines it occurred (PIPEDA s.10.3; Breach of Security Safeguards Regulations s.6).",
       "**Quebec:** a confidentiality incident with a risk of serious injury must be notified promptly to the Commission d'accès à l'information and the persons concerned, and every incident goes in a register (P-39.1 ss.3.5-3.8).",
-      "**Vendor clock:** OSFI's Advisory expects a reportable technology or cyber incident to be reported within 24 hours, so the vendor's notice should come earlier still (drafting inference) (see the incident clocks in stage 6)."
+      "**Vendor clock:** OSFI's Advisory expects a reportable technology or cyber incident to be reported within 24 hours, so the vendor's notice should come earlier still (drafting inference) (see the incident clocks in chapter 6)."
      ],
      "owner": [
       "Privacy office",
@@ -10279,7 +10279,7 @@
      "detail": [
       "**The clock is the bank's:** OSFI's Advisory expects a reportable technology or cyber incident to be reported in writing within 24 hours, or sooner if possible. A disaster declared by a third-party vendor that affects the bank is one of the criteria.",
       "**Vendor notice:** OSFI expects contracts to let the bank meet the Advisory, including prompt notice of incidents at the vendor or its subcontractors, with the information the Advisory needs (B-10 2.4.2.2). Put the notice time and content in the agreement (drafting inference).",
-      "**Test it:** run a test notice through the path before go-live (good practice). Confirm who calls OSFI, who signs the written report and who sends the daily updates and the post-incident report. The incident clocks on stage 6 carry the timing detail."
+      "**Test it:** run a test notice through the path before go-live (good practice). Confirm who calls OSFI, who signs the written report and who sends the daily updates and the post-incident report. The incident clocks on chapter 6 carry the timing detail."
      ],
      "owner": [
       "Information security",
@@ -12665,7 +12665,7 @@
      "**Not covered:** mutual funds, stocks, bonds, ETFs and crypto-assets, including stablecoins, are outside coverage.",
      "**Data by-law:** SOR-2010-292 s.2 requires the bank to produce depositor data, identify insurance categories and stop withdrawals within six hours of CDIC's instruction. The bank must also keep policies to ensure these capabilities.",
      "**Disclosure:** SOR-96-542 s.6 governs brochure delivery at account opening. Location and display must not suggest that the bank is a member when it is not, or that an ineligible deposit is insured.",
-     "**Resolution:** Once a CDIC order is made, s.39.15(1)(e) stops anyone ending or amending a member's agreement merely because of insolvency, the order, a change of control, a pre-order non-monetary default or an assignment to a bridge or third party (see stage 14), so vendor termination-on-resolution clauses may not bite."
+     "**Resolution:** Once a CDIC order is made, s.39.15(1)(e) stops anyone ending or amending a member's agreement merely because of insolvency, the order, a change of control, a pre-order non-monetary default or an assignment to a bridge or third party (see chapter 14), so vendor termination-on-resolution clauses may not bite."
     ]
    },
    {
@@ -13096,7 +13096,7 @@
      "**Cumulative cap:** For one notice, the greater of $20 million and 3% of gross global revenue for an entity (s.73.1(3)(b)). Affiliated entities use the group's revenue (s.73.1(4)).",
      "**Designation:** The regulations decide which provisions are penalised (s.73.1(1)(a)). Check the amounts in those regulations before relying on them.",
      "**Accountability:** Responsibility for the program sits with an appointed person (s.156(1)(a)). Regulators look at governance as well as at controls.",
-     "**Comparison:** The HKMA can reprimand, order remedial action and impose penalties under the AMLO (reported; check the section number). In Canada the penalty regime sits in the PCMLTFA, with FINTRAC as the penalty authority. For OSFI's and FCAC's own powers, see stage 13.",
+     "**Comparison:** The HKMA can reprimand, order remedial action and impose penalties under the AMLO (reported; check the section number). In Canada the penalty regime sits in the PCMLTFA, with FINTRAC as the penalty authority. For OSFI's and FCAC's own powers, see chapter 13.",
      "**Hong Kong comparison:** Hong Kong's statutory customer due diligence duties sit in AMLO Schedule 2, supported by the HKMA AML/CFT Guideline, which is a statutory guideline (reported; check the section numbers). Canada's equivalent is the PCMLTFA and PCMLTFR, with FINTRAC guidance such as Guide 11 setting out how the Regulations are read."
     ],
     "takeaway": "Penalty exposure is per violation, so a board should see the count of control failures, not just the total."
@@ -13504,7 +13504,7 @@
      "**Call centres:** Partners must give customers access to the bank's complaint procedures, or the bank cannot use them to sell (s.627.15(b)). Script the hand-off and record the complaint under s.627.44.",
      "**Whistleblowing:** Part XVI.1 protects staff who report wrongdoing. Wrongdoing includes breach of a voluntary code or public commitment the bank has adopted (s.979.1).",
      "**Quebec customers:** Quebec's Charter of the French Language sets language rules for consumer contracts and documents (reported; check the current text of the Charter before launch in Quebec).",
-     "**Customer data:** Customer information shared with partners must also meet the privacy rules covered in stage 7 (data)."
+     "**Customer data:** Customer information shared with partners must also meet the privacy rules covered in chapter 7 (data)."
     ],
     "takeaway": "Put consumer, complaint and whistleblowing terms into every partner agreement, as s.627.15 requires."
    }
@@ -13564,7 +13564,7 @@
     "ref": "s.627.14",
     "title": "Advertisements",
     "summary": "Any advertisement in Canada made by an institution must be accurate, clear and not misleading.",
-    "counselNote": "Apply the test to app store listings, social posts and partner landing pages the bank publishes. Deposit insurance claims are a separate regime (see stage 9).",
+    "counselNote": "Apply the test to app store listings, social posts and partner landing pages the bank publishes. Deposit insurance claims are a separate regime (see chapter 9).",
     "confidence": "high",
     "cap": "B-1.01",
     "section": "627.14",
@@ -13612,7 +13612,7 @@
     "ref": "s.627.44",
     "title": "Record of complaint",
     "summary": "The bank must keep a record of each complaint for at least seven years. The record includes the original written complaint or a recording, the complainant's name and contact details, the date received, a description of the complaint, and the actions taken.",
-    "counselNote": "Set the retention period in the records schedule (see stage 7). The duty is the bank's, so a vendor or call centre that keeps the record must meet it.",
+    "counselNote": "Set the retention period in the records schedule (see chapter 7). The duty is the bank's, so a vendor or call centre that keeps the record must meet it.",
     "confidence": "high",
     "cap": "B-1.01",
     "section": "627.44",
@@ -14031,7 +14031,7 @@
      "**A federal bank:** whether the Charter binds a federal bank is unsettled. The federal Use of French in Federally Regulated Private Businesses Act would give consumers in Quebec a right to be served in French (s.7), but it was passed in 2023 and is not in force (proposal; check).",
      "**Consumer rules:** Quebec's Consumer Protection Act bars false or misleading representations and omitting important facts (ss.219, 228), requires advertised prices to include all charges (s.224) and allows punitive damages (s.272); a 2026 amendment reportedly added s.272.1 on charging more than advertised (reported; check).",
      "**Children:** commercial advertising directed at children under 13 is banned (s.248, with criteria in ss.249-250), a rule the Supreme Court upheld in Irwin Toy, [1989] 1 SCR 927 (reported; check). Youth account promotions need a careful audience check.",
-     "**Prospecting and profiling:** Quebec's private-sector privacy Act has its own rules for using personal information for prospecting and for technology that locates or profiles people (ss.22, 8.1) (reported; check). Stage 7 covers the privacy framework."
+     "**Prospecting and profiling:** Quebec's private-sector privacy Act has its own rules for using personal information for prospecting and for technology that locates or profiles people (ss.22, 8.1) (reported; check). Chapter 7 covers the privacy framework."
     ],
     "takeaway": "Have counsel review the French version as a legal document, and apply Quebec's consumer rules to any piece that reaches Quebec."
    },
@@ -14039,7 +14039,7 @@
     "heading": "Partners, influencers and the approval process",
     "lede": "The bank answers for material its partners and creators make, so the approval process is a legal control.",
     "points": [
-     "**Partners:** the bank may work with agents and intermediaries that sell or further the sale of its products only if they comply with the consumer provisions as if they were the bank, customers can use its complaint procedures, and the whistleblowing rules apply (Bank Act s.627.15(a)-(d)). Stage 5 has the partner clauses.",
+     "**Partners:** the bank may work with agents and intermediaries that sell or further the sale of its products only if they comply with the consumer provisions as if they were the bank, customers can use its complaint procedures, and the whistleblowing rules apply (Bank Act s.627.15(a)-(d)). Chapter 5 has the partner clauses.",
      "**Influencers:** the Competition Bureau and Ad Standards expect any [[material connection]], free products included, to be disclosed clearly in the content, and AI-generated influencers too (reported; check). An undisclosed connection can make a post misleading (Competition Act s.74.01(1)(a)).",
      "**Names and faces:** using a person's name, image or voice in an ad without consent risks claims under the Civil Code of Québec (art. 36), British Columbia's Privacy Act (s.3) and the common law of misappropriation of personality (reported; check).",
      "**Comparisons:** naming a competitor is not in itself unlawful; the risk is a false or misleading statement about it (Trademarks Act s.7(a)) or use of its registered mark that depreciates its goodwill (s.22(1); Veuve Clicquot, 2006 SCC 23; Energizer v. Gillette, 2023 FC 804) (reported; check).",
@@ -14176,7 +14176,7 @@
     "ref": "s.627.15",
     "title": "Arrangements with affiliates, etc.",
     "summary": "The bank must not arrange or cooperate with representatives, agents or intermediaries to sell or further the sale of its products unless they comply with the consumer provisions as if they were an institution, customers can use the bank's complaint procedures, and the whistleblowing rules apply.",
-    "counselNote": "Partners that sell the bank's products must comply with the consumer provisions as if they were the bank, to the extent those provisions apply to their activities. The partner clauses on stage 5's Vendors tab put this into the contract.",
+    "counselNote": "Partners that sell the bank's products must comply with the consumer provisions as if they were the bank, to the extent those provisions apply to their activities. The partner clauses on chapter 5's Vendors tab put this into the contract.",
     "confidence": "high",
     "cap": "B-1.01",
     "section": "627.15",
@@ -14466,7 +14466,7 @@
    "**Fix the CDIC wording:** keep the prescribed membership phrases, the sign and badge placements and the trade-name list current (SOR/96-542 ss.4, 5, 7, 10).",
    "**Keep a claims register:** each claim with its proof, test or source and date, reviewed before reuse (Competition Act s.74.01(1)(b)).",
    "**Audit consent data:** check CASL consent records, implied-consent expiry and suppression lists before each campaign (CASL ss.10, 11, 13).",
-   "**Control partners:** require approval, take-down and record-keeping in every marketing, co-brand and influencer agreement (Bank Act s.627.15; stage 5 clauses).",
+   "**Control partners:** require approval, take-down and record-keeping in every marketing, co-brand and influencer agreement (Bank Act s.627.15; chapter 5 clauses).",
    "**Plan for Quebec:** French versions reviewed by counsel, and Quebec's consumer rules applied to any piece that reaches Quebec (reported; check).",
    "**Schedule offer notices:** set the s.627.61 notices and s.627.42 consents in the offer record before launch.",
    "**Keep the evidence:** archive every version that ran, with dates and approvals, ready for an FCAC examination."
@@ -16745,7 +16745,7 @@
      "detail": [
       "**Binds the partner:** the ban on misleading deposit-insurance representations applies to any person (SOR/96-542 s.2), so a fintech showing the bank's deposits is bound directly.",
       "**CDIC's guidance:** say funds are 'eligible for CDIC protection', not 'insured' or 'guaranteed'; do not imply the fintech is a member; client money is protected only if held in trust at a member for the clients (reported; check).",
-      "**Contract:** the partner agreement should give the bank approval of all CDIC wording (stage 5, Vendors tab)."
+      "**Contract:** the partner agreement should give the bank approval of all CDIC wording (chapter 5, Vendors tab)."
      ],
      "owner": [
       "Partner manager",
@@ -17062,7 +17062,7 @@
      "detail": [
       "**Valid consent:** consent counts only if the person would understand the nature, purpose and consequences of the use (PIPEDA s.6.1), for purposes identified at or before collection (Sch. 1, cl. 4.2) that a reasonable person would find appropriate (s.5(3); cl. 4.3).",
       "**OPC positions:** opt-out consent for online behavioural advertising only for non-sensitive information with easy opt-out; Bell had to get express consent for its targeting programme (reported; check). Financial data is often sensitive (drafting inference).",
-      "**Insurance:** the bank must not give an insurance company, agent or broker any information about a customer in Canada (SOR/92-330 s.8(1)), save with procedures and the insurer's undertaking under s.8(2). Stage 7 covers privacy."
+      "**Insurance:** the bank must not give an insurance company, agent or broker any information about a customer in Canada (SOR/92-330 s.8(1)), save with procedures and the insurer's undertaking under s.8(2). Chapter 7 covers privacy."
      ],
      "owner": [
       "Privacy office",
@@ -17622,7 +17622,7 @@
      "detail": [
       "**Bank's duty:** the bank may use partners to sell or further the sale of its products only if they comply with the consumer provisions as if they were the bank, with access to its complaint procedures and whistleblowing rules (Bank Act s.627.15(a)-(d)).",
       "**Liability:** permitting a representation, or supplying material to a distributor, makes the bank the representer (Competition Act ss.52(1.2), 74.03(3)); aiding a CASL breach is prohibited and the bank answers for its agents (CASL ss.9, 32).",
-      "**Contract:** approval, takedown and record rights; the marketing-partner clauses are on stage 5's Vendors tab."
+      "**Contract:** approval, takedown and record rights; the marketing-partner clauses are on chapter 5's Vendors tab."
      ],
      "owner": [
       "Partner manager",
@@ -17921,7 +17921,7 @@
      "detail": [
       "**Definition:** a complaint includes dissatisfaction about the manner in which a product is offered (Bank Act s.627.01), so a complaint about an ad goes into the complaint process (s.627.43) and is recorded and kept for at least seven years (s.627.44).",
       "**Other routes:** Ad Standards takes consumer complaints and its Council decides them (reported; check); the Competition Bureau and FCAC also receive complaints.",
-      "**Feedback:** send complaint trends back to the reviewers (good practice). Stage 11 covers complaint handling."
+      "**Feedback:** send complaint trends back to the reviewers (good practice). Chapter 11 covers complaint handling."
      ],
      "owner": [
       "Complaints",
@@ -18114,7 +18114,7 @@
     ]
    },
    "documentsNote": [
-    "**Partners' material is the bank's file too:** where a partner, agency or influencer makes or runs the piece, the partner agreement should require the same file and give the bank approval, take-down and audit rights. The marketing-partner clauses are on stage 5's Vendors tab."
+    "**Partners' material is the bank's file too:** where a partner, agency or influencer makes or runs the piece, the partner agreement should require the same file and give the bank approval, take-down and audit rights. The marketing-partner clauses are on chapter 5's Vendors tab."
    ],
    "exportNote": "Canadian banking study notes. Not legal advice and not regulator text",
    "caveat": "Study material, not legal advice. Statute text is from the Justice Laws Website and is not the official version; regulator guidance, Quebec law, voluntary codes and cases are summarised in our own words from reports of them. Points marked \"reported; check\" rest on those reports: confirm them against the current text before relying on them. Model wording is a template, not prescribed text, unless a step says otherwise.",
@@ -18603,7 +18603,7 @@
       {
        "label": "Stage 1",
        "value": "ORR 5",
-       "note": "Warning signs about viability, integrity or security (see stage 13)"
+       "note": "Warning signs about viability, integrity or security (see chapter 13)"
       },
       {
        "label": "Stage 2",
@@ -18627,7 +18627,7 @@
      "**Stage changes:** OSFI sends a formal letter to the chief executive and the board on any stage change. Banks at stage 1 or higher pay an assessment surcharge.",
      "**Stage 4 powers:** the guide lists taking control, requesting a winding-up order, reporting to CDIC and triggering conversion of non-viability contingent capital.",
      "**Integrity and security:** both OSFI's framework and the guide treat integrity and security as ratable risks. A vendor breach or a foreign-interference concern can move a bank up the ratings.",
-     "**Confidentiality:** the bank must keep its ratings and stage confidential. Do not share them with vendors, who are not on the list of permitted recipients (see stage 13, supervision). (Supervisory Information (Banks) Regulations, SOR-2001-59, ss.1 to 3.)"
+     "**Confidentiality:** the bank must keep its ratings and stage confidential. Do not share them with vendors, who are not on the list of permitted recipients (see chapter 13, supervision). (Supervisory Information (Banks) Regulations, SOR-2001-59, ss.1 to 3.)"
     ],
     "takeaway": "By stage 3 or 4 the options are narrow, so vendor exit and continuity terms must be settled while the bank is still at stage 0."
    },
@@ -18847,7 +18847,7 @@
     "ref": "B-10 Annex 2, item 12",
     "title": "Provisions for third-party agreements: default and termination",
     "summary": "For high-risk and critical arrangements, the agreement should cover default, termination, cure, return of data and records in a usable format, and survival. It should not inhibit OSFI, a resolution authority or a compensation scheme in stress or resolution, and should stay enforceable in resolution where payments are not in default.",
-    "counselNote": "This is the drafting anchor for the vendor clauses in stage 5. OSFI expects it, but it is a guideline, not law.",
+    "counselNote": "This is the drafting anchor for the vendor clauses in chapter 5. OSFI expects it, but it is a guideline, not law.",
     "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline",
     "confidence": "high"
    },

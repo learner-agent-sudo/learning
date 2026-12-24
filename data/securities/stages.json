@@ -551,7 +551,7 @@
      "**Test:** s.115(1)(b) asks whether those services, if provided in Hong Kong, would be a regulated activity. If so, the offshore provision is treated as carrying on that activity in Hong Kong (s.115(1)(i)).",
      "**Holding out and functions:** the marketing is treated as holding out (s.115(1)(ii)), and s.115(2) applies the same approach to regulated functions marketed to the public.",
      "**Actively markets:** the phrase is the trigger. Whether a given campaign counts is a fact-specific question, to be assessed with reference to SFC guidance.",
-     "**Offers to the public:** s.103 separately restricts certain advertisements and invitations about investments. It is covered in the offers stage and is flagged here only as a boundary."
+     "**Offers to the public:** s.103 separately restricts certain advertisements and invitations about investments. It is covered in the offers chapter and is flagged here only as a boundary."
     ],
     "visual": {
      "type": "flow",
@@ -586,7 +586,7 @@
      "**Virtual assets:** Part 5B of the Anti-Money Laundering and Counter-Terrorist Financing Ordinance (AMLO, Cap. 615) licenses [[virtual asset trading platforms|virtual asset trading platform]] for non-security tokens, from 1 June 2023. Section 53ZRB defines when a person provides a VA service, and s.53ZRD requires a licence to carry on that business.",
      "**Dual status:** a token that is a security falls under the SFO. A platform dealing in both kinds of token may need licences under both ordinances. Confirm the SFC's current position before relying on a single-licence route.",
      "**Stablecoins:** the Stablecoins Ordinance (Cap. 656) commenced on 1 August 2025 and is administered by the HKMA, outside the SFO. Check the status of any licence a product relies on.",
-     "**Other regimes:** insurance (Insurance Ordinance, Cap. 41), money lending (Money Lenders Ordinance, Cap. 163) and stored value facilities (Payment Systems and Stored Value Facilities Ordinance, Cap. 584, under the HKMA) have their own regimes outside this stage.",
+     "**Other regimes:** insurance (Insurance Ordinance, Cap. 41), money lending (Money Lenders Ordinance, Cap. 163) and stored value facilities (Payment Systems and Stored Value Facilities Ordinance, Cap. 584, under the HKMA) have their own regimes outside this chapter.",
      "**Bank position:** an authorized institution is registered under s.119 for the regulated activities it carries on, rather than licensed as a corporation (s.114(2)(b))."
     ],
     "takeaway": "Map each product against all of these regimes, not just the SFO, before choosing the licence or registration route."
@@ -646,7 +646,7 @@
     "instrument": "Securities and Futures Ordinance (Cap. 571)",
     "ref": "s.103",
     "title": "Offence to issue advertisements, invitations or documents relating to investments in certain cases",
-    "summary": "Creates an offence for issuing advertisements, invitations or documents about investments in specified circumstances. It is covered in the offers stage and is cited here only to mark the boundary with s.115.",
+    "summary": "Creates an offence for issuing advertisements, invitations or documents about investments in specified circumstances. It is covered in the offers chapter and is cited here only to mark the boundary with s.115.",
     "counselNote": "Offer and marketing material for investment products carries a separate offence risk from the business prohibition. Route such material through legal review.",
     "confidence": "medium",
     "cap": "571",
@@ -695,7 +695,7 @@
     "ref": "s.53ZRD",
     "title": "Licence required for carrying on VA service business",
     "summary": "Prohibits a person from carrying on a business of providing a VA service, or holding out as doing so, unless licensed. It also bars performing a regulated function for such a business. A breach without reasonable excuse is an offence, with a fine of HK$5 million and 7 years' imprisonment on indictment, plus HK$100,000 a day for a continuing offence.",
-    "counselNote": "This applies to the bank only if it or a group entity offers virtual asset trading in Hong Kong. Coordinate with the virtual assets stage before any such product.",
+    "counselNote": "This applies to the bank only if it or a group entity offers virtual asset trading in Hong Kong. Coordinate with the virtual assets chapter before any such product.",
     "confidence": "high",
     "cap": "615",
     "section": "53ZRD",
@@ -938,7 +938,7 @@
      "**SFC:** Registration conditions, the Code of Conduct and other codes and guidelines, policy on virtual assets, and investigation under Part VIII (s.182) and discipline under s.196.",
      "**Discipline:** The SFC may revoke or suspend registration (s.196(1)(i)), reprimand, or impose a pecuniary penalty of up to the greater of HK$10 million or three times the profit gained or loss avoided (s.196(2)). It must consult the MA first (s.198(2)).",
      "**Recommendations:** The SFC may recommend that the MA remove a relevant individual from the register or withdraw EO consent (s.196(7)). The MA then acts under BO s.58A(1) or s.71C(4).",
-     "**Shared oversight:** Under the HKMA-SFC MoU announced on 13 December 2002, the two regulators share responsibility for registered institutions and consult each other before disciplinary steps (see the stage The regulatory map)."
+     "**Shared oversight:** Under the HKMA-SFC MoU announced on 13 December 2002, the two regulators share responsibility for registered institutions and consult each other before disciplinary steps (see the chapter The regulatory map)."
     ],
     "takeaway": "Expect one issue to reach both regulators, and keep a single factual account for each of them."
    },
@@ -963,7 +963,7 @@
      "**Discretionary portfolios and robo-advice:** Type 9 applies unless the portfolio management is wholly incidental to the bank's Type 1 or Type 2 business (Sch. 5, Pt 2, para (c)).",
      "**Virtual assets:** Dealing needs Type 1 and runs through an SFC-licensed platform on an omnibus account, under the HKMA-SFC joint circular of 22 December 2023, as supplemented on 30 September 2025.",
      "**Banking products:** Structured deposits are HKMA banking products and are excluded from deposit protection (Cap. 581, Sch. 1, para 1(aa)). Margin lending is banking business, not Type 8.",
-     "**Insurance and MPF:** Insurance-linked products follow the Insurance Authority's regime, and since 23 September 2019 the HKMA has exercised the IA's inspection and investigation powers over a bank's insurance business. MPF sales need registration with the MPFA, with the HKMA as frontline regulator for banks (see the stage Wealth management: funds, advice & portfolios)."
+     "**Insurance and MPF:** Insurance-linked products follow the Insurance Authority's regime, and since 23 September 2019 the HKMA has exercised the IA's inspection and investigation powers over a bank's insurance business. MPF sales need registration with the MPFA, with the HKMA as frontline regulator for banks (see the chapter Wealth management: funds, advice & portfolios)."
     ],
     "takeaway": "Build the product list first, then identify the regulator for each product.",
     "visual": {
@@ -1367,7 +1367,7 @@
      "**Share-backed lending:** Securities margin financing is Type 8, which cannot be registered for an authorized financial institution (s.119(1)). Lending against shares is banking business, and the HKMA governs its credit terms.",
      "**IPO subscription:** Applications run through the Fast Interface for New Issuance from 22 November 2023. Check the current HKEX operating dates before design.",
      "**Leveraged and inverse products:** These exchange-traded products are derivative products, so the Code's derivative requirements apply: assess the client's knowledge of derivatives and explain the risks (paras 5.1A and 5.3), in the purchase path.",
-     "**Staff dealing:** Staff accounts in shares the bank deals in need pre-clearance and monitoring. See the stage Market misconduct & insider dealing."
+     "**Staff dealing:** Staff accounts in shares the bank deals in need pre-clearance and monitoring. See the chapter Market misconduct & insider dealing."
     ],
     "takeaway": "Treat each add-on as a separate product decision with its own licence check, conduct design and surveillance."
    }
@@ -1716,7 +1716,7 @@
       "**Records:** Keep records for at least seven years, and order particulars for at least two (Cap. 571O, s.10). Reconcile differences monthly with custodians and banks (Cap. 571O, s.3(1)(a)(v)).",
       "**Contract notes:** Provide each contract note by the end of the second business day after the trade (Cap. 571Q, s.5(1)(b)).",
       "**Discipline:** The SFC may impose a penalty of up to the greater of HK$10 million or three times the profit gained or loss avoided (SFO s.196(2)). Treat a serious securities breach as a registration risk, not only a fine.",
-      "**Complaints and the FDRC:** Handle complaints under the Code. If internal handling does not resolve a complaint, tell the client about the right to refer it to the Financial Dispute Resolution Centre (Code of Conduct para 12.3(c)). The scheme offers mediation, then arbitration, for monetary disputes (see stage 16).",
+      "**Complaints and the FDRC:** Handle complaints under the Code. If internal handling does not resolve a complaint, tell the client about the right to refer it to the Financial Dispute Resolution Centre (Code of Conduct para 12.3(c)). The scheme offers mediation, then arbitration, for monetary disputes (see chapter 16).",
       "**Self-reporting breaches:** If the bank becomes aware that it does not comply with certain client securities requirements (Cap. 571H s.12, covering ss.4(4), 5, 9B, 10(1) and 10A(1)) or with Part 2 of the record-keeping rules (Cap. 571O s.11), it must notify the SFC in writing within one business day."
      ],
      "takeaway": "Build the records and notices into the app's data design from the first order."
@@ -1807,7 +1807,7 @@
        "label": "SFC Code of Conduct for Persons Licensed by or Registered with the SFC",
        "ref": "client agreement, best execution and suitability paragraphs (numbers not confirmed)",
        "strength": "sfc-guidance",
-       "note": "Published under SFO s.169. Paragraph numbers (3.2, 5.1, 5.2, 6.2(i) and 6.5) are taken from this volume's Conduct stage; check them against the current Code. Check the current Code.",
+       "note": "Published under SFO s.169. Paragraph numbers (3.2, 5.1, 5.2, 6.2(i) and 6.5) are taken from this course's Conduct chapter; check them against the current Code. Check the current Code.",
        "url": "https://sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Codes/Code-of-Conduct-for-Persons-Licensed"
       },
       {
@@ -2091,7 +2091,7 @@
        "label": "HKMA Supervisory Policy Manual, SA-2 Outsourcing",
        "ref": "SA-2 (revision not confirmed)",
        "strength": "hkma-guidance",
-       "note": "Taken from this volume's earlier stages. The current revision was not confirmed. Check the HKMA's Banking Regulatory Document Repository."
+       "note": "Taken from this course's earlier chapters. The current revision was not confirmed. Check the HKMA's Banking Regulatory Document Repository."
       }
      ]
     },
@@ -3082,7 +3082,7 @@
     "points": [
      "**[[Cross-Boundary WMC]]:** The implementation arrangements were promulgated on 10 September 2021. Eligible residents of the Greater Bay Area can invest in eligible wealth products distributed by eligible banks in Hong Kong.",
      "**Eligibility:** Participation depends on the HKMA's list of eligible banks, which the HKMA updates. The bank must check its status on that list before offering the scheme.",
-     "**Non-residents:** Marketing to people outside Hong Kong can amount to active marketing in Hong Kong, so check the territorial scope of Type 1 before any cross-border campaign (see the stage Regulated activities & the perimeter).",
+     "**Non-residents:** Marketing to people outside Hong Kong can amount to active marketing in Hong Kong, so check the territorial scope of Type 1 before any cross-border campaign (see the chapter Regulated activities & the perimeter).",
      "**Geographic controls:** The app should not decide eligibility alone. Use location and residence checks that match the scheme's terms and the bank's own product approvals."
     ],
     "takeaway": "Confirm the scheme eligibility and the perimeter position before any cross-boundary product goes live."
@@ -3542,7 +3542,7 @@
        "label": "Code of Conduct for Persons Licensed by or Registered with the SFC",
        "ref": "paras 5.2 and 5.5; monetary benefits disclosure (paragraph not confirmed)",
        "strength": "sfc-guidance",
-       "note": "Published under SFO s.169. Paragraph numbers 5.2 and 5.5 are taken from this volume's Conduct stage. The December 2025 edition appeared in search results but was not read, so check the current paragraph numbers.",
+       "note": "Published under SFO s.169. Paragraph numbers 5.2 and 5.5 are taken from this course's Conduct chapter. The December 2025 edition appeared in search results but was not read, so check the current paragraph numbers.",
        "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-of-conduct-for-persons-licensed-by-or-registered-with-the-securities-and-futures-commission/Code_of_conduct-Dec-2025_Eng-Final-with-Bookmark_Jan-2026.pdf"
       },
       {
@@ -3556,7 +3556,7 @@
        "label": "HKMA circular: Investor Protection Measures in respect of Investment, Insurance and Mandatory Provident Fund Products",
        "ref": "25 September 2019",
        "strength": "hkma-guidance",
-       "note": "Summarised from this volume's earlier stages; the full text was not read. Check the current text and any later FAQs.",
+       "note": "Summarised from this course's earlier chapters; the full text was not read. Check the current text and any later FAQs.",
        "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20190925-4-EN/20190925-4-EN.pdf"
       }
      ]
@@ -3647,7 +3647,7 @@
        "label": "Code of Conduct for Persons Licensed by or Registered with the SFC",
        "ref": "paras 5.2, 15, 15.3A",
        "strength": "sfc-guidance",
-       "note": "Published under SFO s.169. Paragraph wording is taken from this volume's Conduct stage. The current edition was not read, so confirm the wording before relying on it.",
+       "note": "Published under SFO s.169. Paragraph wording is taken from this course's Conduct chapter. The current edition was not read, so confirm the wording before relying on it.",
        "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-of-conduct-for-persons-licensed-by-or-registered-with-the-securities-and-futures-commission/Code_of_conduct-Dec-2025_Eng-Final-with-Bookmark_Jan-2026.pdf"
       },
       {
@@ -3725,7 +3725,7 @@
        "label": "Code of Conduct for Persons Licensed by or Registered with the SFC",
        "ref": "paras 5.2 and 5.5; monetary benefits disclosure (paragraph not confirmed)",
        "strength": "sfc-guidance",
-       "note": "Published under SFO s.169. Paragraphs 5.2 and 5.5 are taken from this volume's Conduct stage. Check the current edition.",
+       "note": "Published under SFO s.169. Paragraphs 5.2 and 5.5 are taken from this course's Conduct chapter. Check the current edition.",
        "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-of-conduct-for-persons-licensed-by-or-registered-with-the-securities-and-futures-commission/Code_of_conduct-Dec-2025_Eng-Final-with-Bookmark_Jan-2026.pdf"
       },
       {
@@ -3739,7 +3739,7 @@
        "label": "HKMA circular: Streamlining of Audio-recording Requirements for Sale of Investment and Insurance Products",
        "ref": "20 December 2024",
        "strength": "hkma-guidance",
-       "note": "Summarised from this volume's earlier stages and a search result; the full text was not read here.",
+       "note": "Summarised from this course's earlier chapters and a search result; the full text was not read here.",
        "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20241223-6-EN/20241223-6-EN.pdf"
       }
      ]
@@ -3916,7 +3916,7 @@
        "label": "Code of Conduct for Persons Licensed by or Registered with the SFC",
        "ref": "para 5.2",
        "strength": "sfc-guidance",
-       "note": "Published under SFO s.169. Paragraph taken from this volume's Conduct stage. Check the current edition.",
+       "note": "Published under SFO s.169. Paragraph taken from this course's Conduct chapter. Check the current edition.",
        "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-of-conduct-for-persons-licensed-by-or-registered-with-the-securities-and-futures-commission/Code_of_conduct-Dec-2025_Eng-Final-with-Bookmark_Jan-2026.pdf"
       },
       {
@@ -3973,7 +3973,7 @@
        "label": "SFC Guidelines on Online Distribution and Advisory Platforms (robo-advice chapter)",
        "ref": "Chapter 4 (Robo-Advice); July 2019 edition",
        "strength": "sfc-guidance",
-       "note": "The chapter was not read in full. Points come from secondary summaries and search snippets, so check the SFC text. Effective 6 July 2019 (deferred from 6 April 2019), as this volume's Conduct stage states.",
+       "note": "The chapter was not read in full. Points come from secondary summaries and search snippets, so check the SFC text. Effective 6 July 2019 (deferred from 6 April 2019), as this course's Conduct chapter states.",
        "url": "https://www.sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Guidelines/Guidelines-on-Online-Distribution-and-Advisory-Platforms"
       },
       {
@@ -3992,7 +3992,7 @@
        "label": "Code of Conduct for Persons Licensed by or Registered with the SFC",
        "ref": "para 5.2",
        "strength": "sfc-guidance",
-       "note": "Published under SFO s.169. Paragraph taken from this volume's Conduct stage. Check the current edition.",
+       "note": "Published under SFO s.169. Paragraph taken from this course's Conduct chapter. Check the current edition.",
        "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-of-conduct-for-persons-licensed-by-or-registered-with-the-securities-and-futures-commission/Code_of_conduct-Dec-2025_Eng-Final-with-Bookmark_Jan-2026.pdf"
       },
       {
@@ -4274,7 +4274,7 @@
      "route": "Register under Cap. 485 as a principal intermediary (s.34T), or as a subsidiary intermediary attached to a principal intermediary (s.34U). Confirm with the MPFA and the HKMA which frontline regulator supervises the bank's MPF conduct before launch.",
      "require": [
       "**Registration:** Only a registered intermediary may carry on regulated MPF activities. A principal intermediary registers under s.34T. A subsidiary intermediary registers under s.34U and must be attached to a principal intermediary.",
-      "**Frontline regulator:** The HKMA, IA and SFC act as frontline regulators for intermediaries whose core business is banking, insurance or securities (as this volume's wealth stage says; check). Confirm in writing which regulator covers the bank's MPF conduct.",
+      "**Frontline regulator:** The HKMA, IA and SFC act as frontline regulators for intermediaries whose core business is banking, insurance or securities (as this course's wealth chapter says; check). Confirm in writing which regulator covers the bank's MPF conduct.",
       "**Statutory conduct rules:** Sales, marketing and advice by registered intermediaries are subject to statutory conduct requirements in Cap. 485 Pt 4A. The app's MPF marketing and advice flow must meet them.",
       "**Conduct guidelines:** The MPFA issues guidelines on conduct requirements for registered intermediaries under s.6H (reported). The current edition was not read. The 2005 MPFA Code for MPF Intermediaries is an older text and should not be cited as current.",
       "**Disclosure:** Reported MPFA changes in October 2023 raised disclosure requirements to address conflicts of interest. Check the current disclosure text before the app shows any MPF remuneration.",
@@ -4561,7 +4561,7 @@
     "points": [
      "**VA definition:** AMLO s.53ZRA defines a VA as a cryptographically secured digital representation of value that meets its tests, and it excludes securities and futures contracts (s.53ZRA(2)(a)(iii)).",
      "**Securities:** A token that is a security stays under the SFO, so the securities conduct rules apply instead of the VA rules.",
-     "**SFC:** Licenses platforms that operate a VA exchange under AMLO Part 5B, and sets the conditions for registered intermediaries' VA activities with the HKMA (see the stage Licensing & registration).",
+     "**SFC:** Licenses platforms that operate a VA exchange under AMLO Part 5B, and sets the conditions for registered intermediaries' VA activities with the HKMA (see the chapter Licensing & registration).",
      "**HKMA:** Supervises the bank as an authorized institution, sets custody expectations for AIs and licenses stablecoin issuers under Cap. 656.",
      "**Tokenised deposits:** A token that is a deposit under Cap. 155 s.2(1) is excluded from the stablecoin definition (Cap. 656 s.3(2)(e)), so the deposit test decides its character, not the technology."
     ],
@@ -4639,7 +4639,7 @@
     },
     "points": [
      "**Spot VA ETFs:** SFC-authorized ETFs listed in Hong Kong are securities, so distributing them is a Type 1 activity. Check each product's complex status against the SFC criteria before sale.",
-     "**Complex products:** The joint circular treats most VA-related products as likely to be [[complex products|Complex product]], so the complex-product requirements apply and retail sale is limited (see the stage Conduct: KYC, suitability & complex products).",
+     "**Complex products:** The joint circular treats most VA-related products as likely to be [[complex products|Complex product]], so the complex-product requirements apply and retail sale is limited (see the chapter Conduct: KYC, suitability & complex products).",
      "**Derivatives:** Under the joint circular, VA derivative products may be offered to retail investors only if they are traded on a specified exchange. Others are for professional investors only.",
      "**VA funds:** SFC-authorized funds with VA exposure follow the SFC circular on such funds (issued 22 December 2023, revised 7 April 2025 and updated 27 May 2026). They may invest only in VAs tradable on SFC-licensed platforms, and the fund manager carries those duties.",
      "**Staking:** The supplement of 30 September 2025 allows staking on conditions, so any staking feature needs its own review before launch."
@@ -6654,7 +6654,7 @@
     "lede": "A bank that distributes products carries the product due diligence and conduct duties itself.",
     "points": [
      "**Product due diligence:** Before offering a product, the bank should assess its structure, risks, costs and target investors, and record the review. The SFC Code of Conduct and SFC circulars set the expectations.",
-     "**Suitability and complex products:** Suitability and complex product rules apply to distribution and are covered in the stage Conduct: KYC, suitability & complex products.",
+     "**Suitability and complex products:** Suitability and complex product rules apply to distribution and are covered in the chapter Conduct: KYC, suitability & complex products.",
      "**Private banking:** An offer restricted to professional investors can rely on the Seventeenth Schedule (para 1), but the bank needs a documented client classification before each offer.",
      "**Apps and social media:** Promotional content on apps and social media is an advertisement for s.103 purposes, even when the message is short, because the test is whether it invites the public to act.",
      "**Placing and underwriting:** Bookbuilding and placing activities fall under paragraph 21 of the Code of Conduct, which took effect on 5 August 2022 and adds duties for the Overall Coordinator in share offerings."
@@ -7034,7 +7034,7 @@
      "**Trading platforms:** Providing virtual asset services in Hong Kong as a business requires a licence under Part 5B of the AMLO (s.53ZRD).",
      "**Intermediaries:** The HKMA and SFC joint circular of 22 December 2023, supplemented on 30 September 2025 to allow staking on conditions, sets terms for intermediaries' virtual asset activities. Only Type 1 licensees or registrants may offer dealing, and then only through or with an SFC-licensed platform, for example via an [[omnibus account]].",
      "**Tokenisation:** The SFC circular of 2 November 2023 on intermediaries' [[tokenised securities]] activities still applies. On 20 April 2026 the SFC updated its 2 November 2023 circular on tokenising SFC-authorised products and issued a circular on secondary trading of tokenised products on licensed VA trading platforms.",
-     "**Stablecoins:** Stablecoin issuers are licensed by the HKMA under the Stablecoins Ordinance (Cap. 656), in force since 1 August 2025, a separate regime to cross-refer to the digital assets stage.",
+     "**Stablecoins:** Stablecoin issuers are licensed by the HKMA under the Stablecoins Ordinance (Cap. 656), in force since 1 August 2025, a separate regime to cross-refer to the digital assets chapter.",
      "**Proposed:** Consultation conclusions published on 24 December 2025 propose new AMLO licensing regimes for VA dealing and VA custody. The authorities said they would introduce an amending bill in 2026, so check whether it has been introduced or passed."
     ],
     "takeaway": "Decide, activity by activity, which licence applies today, and treat the dealing and custody regime as a pending obligation, not a current one."
@@ -7168,7 +7168,7 @@
     "ref": "s.8(1), (2)",
     "title": "Offence related to carrying on regulated stablecoin activity",
     "summary": "Section 8 prohibits carrying on a regulated stablecoin activity, or holding oneself out as doing so, unless the person is licensed or exempted. Licences are granted under section 15. Contravention is an offence with fines and imprisonment on conviction.",
-    "counselNote": "Stablecoin activity sits in the HKMA regime, not the SFC regime. Cross-refer to the digital assets stage when a client product references a stablecoin.",
+    "counselNote": "Stablecoin activity sits in the HKMA regime, not the SFC regime. Cross-refer to the digital assets chapter when a client product references a stablecoin.",
     "confidence": "high",
     "cap": "656",
     "section": "8",

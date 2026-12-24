@@ -235,8 +235,8 @@
     ]
    },
    {
-    "heading": "How this volume is organised",
-    "lede": "The volume runs from the rights in code, through open source licences, to day-to-day practice.",
+    "heading": "How this course is organised",
+    "lede": "The course runs from the rights in code, through open source licences, to day-to-day practice.",
     "figure": {
      "src": "/figures/software-ip/learning-modules",
      "alt": "Six learning modules: introduction to software IP; copyright and code authorship; open source licences; software patents; trademarks and project identity; trade secrets and governance.",
@@ -245,29 +245,29 @@
     },
     "visual": {
      "type": "steps",
-     "caption": "Three phases. The rest of the volume follows this order.",
+     "caption": "Three phases. The rest of the course follows this order.",
      "items": [
       {
        "label": "Foundations",
-       "value": "Stages 1-6",
+       "value": "Chapters 1-6",
        "note": "Copyright, ownership, patents, trade secrets and trademarks"
       },
       {
        "label": "Open source licences",
-       "value": "Stages 7-10",
+       "value": "Chapters 7-10",
        "note": "How licences work, then permissive, copyleft and network licences"
       },
       {
        "label": "In practice",
-       "value": "Stages 11-16",
+       "value": "Chapters 11-16",
        "note": "Policy and SBOMs, releases, deals, AI-generated code, disputes and product counsel"
       }
      ]
     },
     "points": [
-     "**Scope:** The volume covers US law in full, and each stage has a Hong Kong law tab. EU, UK and Canadian points appear as short notes, so the rules below are US rules unless stated.",
+     "**Scope:** The course covers US law in full, and each chapter has a Hong Kong law tab. EU, UK and Canadian points appear as short notes, so the rules below are US rules unless stated.",
      "**Reading order:** Start with the rights in code and ownership, because most open source and deal questions depend on who owns the code first.",
-     "**Practice:** The later stages turn these rules into intake, release and diligence steps that the bank's teams can run."
+     "**Practice:** The later chapters turn these rules into intake, release and diligence steps that the bank's teams can run."
     ]
    }
   ],
@@ -7423,7 +7423,7 @@
      "**Conditions:** Jacobsen v. Katzer, 535 F.3d 1373 (Fed. Cir. 2008), held that attribution and change-notice terms were conditions of the licence. A user who broke them could face copyright infringement claims, not only contract claims.",
      "**Contract:** Artifex Software, Inc. v. Hancom, Inc. (N.D. Cal. 2017) refused to dismiss a claim that the GPL is an enforceable contract, on the facts pleaded. The case then settled.",
      "**Third-party beneficiary:** Software Freedom Conservancy v. Vizio, Inc. (Cal. Super. Ct., Orange County, filed October 2021) was brought by a TV buyer claiming, as a third-party beneficiary of the GPL, a right to source code. The court let that theory proceed (reported; check). No final judgment is confirmed as at November 2026 (reported; check).",
-     "**Compliance programmes:** OpenChain (ISO/IEC 5230:2020) sets out an open source licence compliance programme, and SPDX (ISO/IEC 5962:2021) provides the licence identifiers, such as GPL-3.0-only, used in this volume (good practice).",
+     "**Compliance programmes:** OpenChain (ISO/IEC 5230:2020) sets out an open source licence compliance programme, and SPDX (ISO/IEC 5962:2021) provides the licence identifiers, such as GPL-3.0-only, used in this course (good practice).",
      "**App stores:** VLC was removed from Apple's App Store in January 2011 after a contributor complained that the store's terms conflicted with the GPL (reported; check)."
     ],
     "takeaway": "Answer a compliance letter quickly, with the facts, the source offer and a fix plan."
@@ -8974,7 +8974,7 @@
   ],
   "hongKong": {
    "review": "draft",
-   "summary": "Hong Kong makes it a criminal offence to possess an infringing copy of a computer program, without the owner's licence, for use in a trade or business (Cap. 528 s.118(2A)-(2B)). Unlike the US treatment in this stage, which turns mainly on what the bank ships, this reaches unlicensed internal use, so the bank's own installed software is the main exposure (drafting inference). A copy made within the lawful-user rules is not an infringing copy at all, so it falls outside the offence (Cap. 528 ss.35(2), 60-61; drafting inference).",
+   "summary": "Hong Kong makes it a criminal offence to possess an infringing copy of a computer program, without the owner's licence, for use in a trade or business (Cap. 528 s.118(2A)-(2B)). Unlike the US treatment in this chapter, which turns mainly on what the bank ships, this reaches unlicensed internal use, so the bank's own installed software is the main exposure (drafting inference). A copy made within the lawful-user rules is not an infringing copy at all, so it falls outside the offence (Cap. 528 ss.35(2), 60-61; drafting inference).",
    "keyPoints": [
     "**Business use offence:** Possessing an infringing copy of a program, without the owner's licence, for the purpose of or in the course of a trade or business, with a view to its use in that business, is a criminal offence (Cap. 528 s.118(2A)-(2B)).",
     "**Penalty:** On indictment the fine is level 5 for each infringing copy, and the term of imprisonment is up to four years (Cap. 528 s.119(1)).",
@@ -9206,7 +9206,7 @@
    "intro": [
     "**What this is:** counsel's checklist for approving one open source component, or reviewing the components in a release: from the request, through the licence and what it asks for the bank's use, to security, export and the records. Each step says what to check, why, who owns it and what goes on the file, with the legal force of each source on its pill.",
     "**Start with the profile:** say what is coming in, its licence, how the bank will use it and the context. The list then shows only the steps that apply (a step shows when any option it depends on is picked; steps for every case always show). Ticks, open issues and notes stay in this browser and go into the downloads.",
-    "**Where the duties come from:** the licence binds whoever copies, changes or distributes the code under it, and most duties start only when the code leaves the bank or, for the AGPL, when a modified version serves users over a network. The Licence finder on stage 7 sets out what each common licence asks.",
+    "**Where the duties come from:** the licence binds whoever copies, changes or distributes the code under it, and most duties start only when the code leaves the bank or, for the AGPL, when a modified version serves users over a network. The Licence finder on chapter 7 sets out what each common licence asks.",
     "**Model wording:** some steps carry wording to adapt (contract clauses, notices, written offers). It is a template to fit to the facts, never the licence's own text."
    ],
    "profile": [
@@ -11819,7 +11819,7 @@
      "**Licence CLA:** A [[CLA|Contributor licence agreement (CLA)]] that only licenses rights leaves the contributor owning the code, so the bank holds a licence, not title (good practice).",
      "**Assignment CLA:** An assignment moves title, and it must be in a signed writing (17 U.S.C. § 204(a)). Use it only where the bank needs to own the project's code outright.",
      "**Corporate CLA:** Have the employer sign when its staff contribute, and check that the signer has authority to bind the company (good practice).",
-     "**Staff contributions:** Staff should contribute to outside projects only under written approval that names the code and the licence. The bank's title to staff code follows the ownership rules in the ownership stage (good practice)."
+     "**Staff contributions:** Staff should contribute to outside projects only under written approval that names the code and the licence. The bank's title to staff code follows the ownership rules in the ownership chapter (good practice)."
     ]
    },
    {
@@ -12070,7 +12070,7 @@
    "**Publishing first:** Pushing a repository public to test a feature before title and scan checks run. A public push cannot be fully recalled, and forks may keep copies (good practice).",
    "**Silent release:** Publishing code with no licence file, so users may read it but cannot copy or change it (17 U.S.C. § 106), beyond what the hosting site's terms let other users do there, such as forking on GitHub (GitHub Terms of Service, s.D.5).",
    "**Name and logo:** Using the bank's name or logo as the project name or in the repository. Apache-2.0 s.6 does not license those marks to forks or users.",
-   "**Licence mixing:** Combining Apache-2.0, GPL and MPL code in one release without checking which terms the combined work must carry (good practice; see the copyleft stage).",
+   "**Licence mixing:** Combining Apache-2.0, GPL and MPL code in one release without checking which terms the combined work must carry (good practice; see the copyleft chapter).",
    "**Stripping notices:** Removing copyright or licence headers to make code look clean. That can breach 17 U.S.C. § 1202(b) where the knowledge test is met, and it can break the licence's own conditions (Apache-2.0 s.4(c)).",
    "**Dual licence without title:** Selling a commercial licence for code that staff or contractors still own, or that carries another licensor's terms (drafting inference)."
   ],
@@ -12099,7 +12099,7 @@
   ],
   "hongKong": {
    "review": "draft",
-   "summary": "In Hong Kong the employer owns code that an employee writes in the course of employment, and the developer keeps copyright in commissioned code unless the contract expressly says otherwise (Cap. 528 ss.13, 14(1), 15(1)). Publishing code can also destroy patent novelty, and the six-month relief is narrow (Cap. 514 ss.9B, 11A). Two differences from the US rule in this stage stand out: a commissioner without the copyright still has an exclusive licence for all purposes both sides could reasonably have contemplated (Cap. 528 s.15(2)), and Hong Kong gives an employee an award for exploitation that neither side could reasonably have contemplated (Cap. 528 s.14(2); drafting inference).",
+   "summary": "In Hong Kong the employer owns code that an employee writes in the course of employment, and the developer keeps copyright in commissioned code unless the contract expressly says otherwise (Cap. 528 ss.13, 14(1), 15(1)). Publishing code can also destroy patent novelty, and the six-month relief is narrow (Cap. 514 ss.9B, 11A). Two differences from the US rule in this chapter stand out: a commissioner without the copyright still has an exclusive licence for all purposes both sides could reasonably have contemplated (Cap. 528 s.15(2)), and Hong Kong gives an employee an award for exploitation that neither side could reasonably have contemplated (Cap. 528 s.14(2); drafting inference).",
    "keyPoints": [
     "**Employee code:** The employer is the first owner of code an employee writes in the course of employment, subject to any agreement to the contrary and to an award for unexpected exploitation (Cap. 528 s.14(1)-(2)).",
     "**Commissioned code:** Unless the agreement expressly says who owns the copyright, the developer keeps it, and the bank gets only an exclusive licence for all purposes both sides could reasonably have contemplated (Cap. 528 s.15(1)-(2)).",
@@ -15182,7 +15182,7 @@
    "intro": [
     "**What this is:** counsel's checklist for software IP diligence when the bank buys a company or a code base, licenses software in, signs up to a SaaS service, has software built for it, or builds with a fintech partner.",
     "**Start with the profile:** say what the deal is, what the target or vendor has, and what the bank needs from it. The list then shows only the steps that apply. Ticks, open issues and notes stay in this browser and go into the downloads.",
-    "**What it protects:** the bank's right to use and own what it pays for, free of claims, open source surprises and vendor failure. The M&A volume covers the asset purchase agreement itself; the Canadian and Hong Kong volumes cover vendor contracts in those places.",
+    "**What it protects:** the bank's right to use and own what it pays for, free of claims, open source surprises and vendor failure. The M&A course covers the asset purchase agreement itself; the Canadian and Hong Kong courses cover vendor contracts in those places.",
     "**Model wording:** some steps carry wording to adapt (representations, indemnities, contract clauses). It is a template to fit to the deal."
    ],
    "profile": [
@@ -16736,7 +16736,7 @@
        "label": "Bankruptcy Code (11 U.S.C.)",
        "ref": "§ 365(n)",
        "strength": "statute",
-       "note": "Statute; no text held in the volume's extracts."
+       "note": "Statute; no text held in the course's extracts."
       },
       {
        "label": "Mission Product Holdings, Inc. v. Tempnology, LLC",
@@ -19058,7 +19058,7 @@
   "review": "draft",
   "oneLiner": "Product counsel at a bank spots IP questions while a feature is still an idea, settles the simple ones quickly, and brings in specialists for the rest.",
   "keyPoints": [
-   "Product counsel is the lawyer embedded with a bank's product managers, designers and engineers. This stage shows how to find IP questions from the first idea for a feature, through naming, design and build, to launch and after.",
+   "Product counsel is the lawyer embedded with a bank's product managers, designers and engineers. This chapter shows how to find IP questions from the first idea for a feature, through naming, design and build, to launch and after.",
    "**Triage early:** Run a short IP triage on each feature before design is fixed, covering the name, assets, code and services, data, AI, inventions, partners and claims (good practice). Send the hard points to specialists.",
    "**Clear the name first:** Search for conflicting marks before any announcement, and file an intent-to-use application if the launch date is set (15 U.S.C. § 1051(b)). Once the mark registers, the filing date gives nationwide priority (15 U.S.C. § 1057(c)).",
    "**Mark the product accurately:** Use ® only for a registered mark, and only in the form the statute allows (15 U.S.C. § 1111). Refer to a wallet, card scheme or partner's brand only as nominative fair use, and follow the partner's brand rules (New Kids on the Block v. News America Publishing, 971 F.2d 302 (9th Cir. 1992)).",
@@ -19083,7 +19083,7 @@
     {
      "label": "Build",
      "value": "Code, SDKs and data",
-     "note": "Open source goes to the stage 11 review. SDK, API and map terms set how the product may use and store data.",
+     "note": "Open source goes to the chapter 11 review. SDK, API and map terms set how the product may use and store data.",
      "rel": "code and SDKs added"
     },
     {
@@ -19194,7 +19194,7 @@
     "heading": "Third-party code, SDKs, APIs and data",
     "lede": "Open source, SDKs, APIs, scraped data and map data all arrive with terms attached. Product teams often pick them up during a sprint, so counsel needs to see each one before it reaches a build.",
     "points": [
-     "**Open source goes to the stage 11 review:** Any third-party code, including a sample app or a snippet copied from a forum, goes through the open source approval before it reaches a build. A permissive licence still carries notice duties, and copyleft or network copyleft code needs counsel's view before the design is fixed (good practice).",
+     "**Open source goes to the chapter 11 review:** Any third-party code, including a sample app or a snippet copied from a forum, goes through the open source approval before it reaches a build. A permissive licence still carries notice duties, and copyleft or network copyleft code needs counsel's view before the design is fixed (good practice).",
      "**SDK and API terms are contracts:** An SDK or API comes with terms that limit use, caching and the data it returns. Google Maps Platform, for example, bars caching of map content except as its service-specific terms allow (Google Maps Platform Terms of Service) (reported; check). Product should read the terms before the SDK ships, because the provider can change or end them (good practice).",
      "**Online terms bind only with notice and assent:** A website's or API's terms bind a user only if the notice is reasonably conspicuous and the user takes an action that shows assent. Terms behind a link were not enforced in Nguyen v. Barnes & Noble, 763 F.3d 1171 (9th Cir. 2014); a clear sign-up screen was enforced in Meyer v. Uber Technologies, 868 F.3d 66 (2d Cir. 2017); and Berman v. Freedom Financial Network, 30 F.4th 849 (9th Cir. 2022), refused terms where the notice was small and the button did not signal agreement (reported; check). Product should design sign-up flows with that test in mind (good practice).",
      "**Scraping and the CFAA:** Scraping public pages is not automatically lawful. Under the Computer Fraud and Abuse Act, exceeding authorised access means getting into areas that are off limits, not misusing data one is entitled to reach (Van Buren v. United States, 593 U.S. 374 (2021)) (reported; check). In hiQ Labs v. LinkedIn, 31 F.4th 1180 (9th Cir. 2022), the Ninth Circuit held that scraping public profiles was likely not access “without authorization”, but the district court later found that hiQ had breached LinkedIn's User Agreement, and the parties settled with a consent judgment and a permanent injunction; the settlement terms are not judicial findings (reported; check). Product should not plan a feature that collects a third party's data without counsel's review (good practice).",
@@ -19251,7 +19251,7 @@
     "heading": "Launch: notices, claims and terms",
     "lede": "Launch puts the bank's notices, marks and terms in front of customers. Product, design and marketing write much of that text, and counsel reviews the words before release because they decide what the bank can enforce.",
     "points": [
-     "**Open source notices screen:** Shipped open source needs the notices its licence requires, which often means the copyright lines and the licence text in the app or the product documentation. The notices screen is built from the open source review in stage 11 (good practice).",
+     "**Open source notices screen:** Shipped open source needs the notices its licence requires, which often means the copyright lines and the licence text in the app or the product documentation. The notices screen is built from the open source review in chapter 11 (good practice).",
      "**Copyright notice:** A copyright notice is optional, but if a proper notice appears on the published copies, an infringer cannot rely on innocent infringement to reduce actual or statutory damages (17 U.S.C. § 401(d)). The notice takes the form of the symbol, the year of first publication and the name of the owner (17 U.S.C. § 401(b)). Product should put it in the footer of the app or on the legal page (good practice).",
      "**Patent pending and marks:** Use “patent pending” only while an application is pending: marking it when no application is pending, to deceive the public, is false marking (35 U.S.C. § 292(a)). For an intent-to-use application, a mark is registered only once an amendment to allege use or a statement of use is accepted (15 U.S.C. § 1051(c), (d)), so the ® symbol waits until registration. The notice of registration is optional, but a registrant that does not give it recovers no profits or damages unless the defendant had actual notice (15 U.S.C. § 1111).",
      "**Customer terms by clickwrap:** Customer terms bind when the notice is conspicuous and the customer's click shows assent (Meyer v. Uber Technologies, 868 F.3d 66 (2d Cir. 2017)) (reported; check). Product should place the terms link beside the button the customer presses, and label that button so it means agreement (good practice).",
@@ -19479,7 +19479,7 @@
    "**Comparative claims:** Every launch claim that compares the bank's product with a rival, or states a quality or performance level, needs supporting evidence before it goes live (15 U.S.C. § 1125(a)(1)(B); Lexmark International v. Static Control Components, 572 U.S. 118 (2014)).",
    "**Screens and icons:** Ask early what in the design is worth protecting. Copyright covers the expression in an interface, not the method of operation (17 U.S.C. § 102(b); reported; check). Product-design trade dress needs secondary meaning and cannot be functional (Wal-Mart Stores v. Samara Brothers, 529 U.S. 205 (2000); TrafFix Devices v. Marketing Displays, 532 U.S. 23 (2001); reported; check). A design patent can cover an icon shown on a display screen (35 U.S.C. § 171; reported; check).",
    "**Fonts and images:** Confirm that each typeface, font file, icon set and stock image is licensed for the bank's use, including app bundles, web delivery and print. Font software cannot be sold by itself, and a modified font may not use a reserved font name without permission (OFL-1.1 conditions 1 and 3). Stock licences often limit the number or type of uses (good practice).",
-   "**Code, SDKs and APIs:** Send each open source component to the open source review (stage 11). Read each SDK and API term before the SDK ships, because those terms often limit caching and data use (Google Maps Platform terms on caching; reported; check).",
+   "**Code, SDKs and APIs:** Send each open source component to the open source review (chapter 11). Read each SDK and API term before the SDK ships, because those terms often limit caching and data use (Google Maps Platform terms on caching; reported; check).",
    "**Data sources:** Confirm that the bank holds a licence or contract for each data source, including public data gathered by scraping. Website terms bind a user only where notice is clear and assent is shown (Nguyen v. Barnes & Noble, 763 F.3d 1171 (9th Cir. 2014); reported; check). Scraping can also raise a CFAA question, which turns on access to areas that are off limits rather than on misuse of data the user can reach (Van Buren v. United States, 593 U.S. 374 (2021); reported; check).",
    "**Inventions:** Ask whether the feature uses a new method, model or system. If it does, the invention disclosure should be filed before any demo, beta, pilot or conference talk (35 U.S.C. § 102(b)(1)(A); good practice).",
    "**Notices:** Match every marking to the real position. Marking an article falsely can expose the bank to a fine that only the United States may sue for (35 U.S.C. § 292(a)). A registrant that omits the registration notice loses profits and damages in an infringement suit unless the defendant had actual notice (15 U.S.C. § 1111). A proper copyright notice means an infringer's plea of innocent infringement is given no weight in reducing damages (17 U.S.C. § 401(d)).",
@@ -19502,7 +19502,7 @@
   "productNotes": [
    "**Name and claims:** Ask what customers will call the feature, whether a partner's name or card scheme mark appears in it, and what the launch copy will say about rivals or performance. Those answers set the clearance and evidence work before any announcement (good practice; 15 U.S.C. § 1125(a)(1)(B)).",
    "**Design assets:** Ask who made each icon, illustration, font and image, under what licence or contract, and whether any new screen or icon is meant to be distinctive enough to protect. Ask before the design is handed to engineering (good practice).",
-   "**Code, SDKs, data and models:** Ask which libraries, SDKs, APIs, datasets and AI models the feature uses, and which of them the bank does not yet hold a licence for. Send open source to the stage 11 review, and SDK terms to counsel, before the build starts (good practice).",
+   "**Code, SDKs, data and models:** Ask which libraries, SDKs, APIs, datasets and AI models the feature uses, and which of them the bank does not yet hold a licence for. Send open source to the chapter 11 review, and SDK terms to counsel, before the build starts (good practice).",
    "**Inventions and disclosure:** Ask whether the feature has a new method or model, and when the team plans any demo, beta, pilot, conference talk or press release. A public disclosure can bar a patent abroad, where the US one-year grace period does not apply (35 U.S.C. § 102(b)(1)(A); EPC Art. 54; reported; check)."
   ],
   "pitfalls": [
@@ -19777,7 +19777,7 @@
    "intro": [
     "**What this is:** product counsel's checklist for one new feature or product, from the first brief to the weeks after launch: its name, its screens and assets, the code, services and data it is built from, any invention in it, and what ships with it. Each step says what to check, why, who owns it and what goes on the file, with the legal force of each source on its pill.",
     "**Start with the profile:** say what the feature involves. The list then shows only the steps that apply (a step shows when any option it depends on is picked; steps for every feature always show). Ticks, open issues and notes stay in this browser and go into the downloads.",
-    "**Where it fits:** the open source review on stage 11 covers one component in depth, the release checklist on stage 12 covers publishing code, and the diligence checklist on stage 13 covers buying software or a company. This list is the product-level pass that sends work to them.",
+    "**Where it fits:** the open source review on chapter 11 covers one component in depth, the release checklist on chapter 12 covers publishing code, and the diligence checklist on chapter 13 covers buying software or a company. This list is the product-level pass that sends work to them.",
     "**Model wording:** some steps carry wording to adapt (feedback terms, notices, contract clauses). It is a template to fit to the facts."
    ],
    "profile": [
@@ -20640,7 +20640,7 @@
      "when": [
       "oss"
      ],
-     "title": "Send open source through the stage 11 review before it is built in",
+     "title": "Send open source through the chapter 11 review before it is built in",
      "detail": [
       "**Route it:** Send each open source component to the open source office before any build uses it (good practice).",
       "**Trigger:** Most open source licence duties attach on distribution or conveying, so an internal-only feature may carry fewer duties than a shipped one (GPL-3.0 s.0).",
@@ -21681,7 +21681,7 @@
      "title": "Reopen the review when a dependency, licence, market or model changes",
      "detail": [
       "**Triggers:** Reopen the feature review when a new SDK, API or open source component is added, when an upstream licence changes, when the feature goes to a new market, or when the AI model is swapped (good practice).",
-      "**Route new components:** Send any new open source component through the open source review on stage 11 before it ships, and keep the approval with the release record (good practice).",
+      "**Route new components:** Send any new open source component through the open source review on chapter 11 before it ships, and keep the approval with the release record (good practice).",
       "**Keep a dated log:** Record each change and the outcome of its review, so the bank can show later who approved what and when (good practice)."
      ],
      "owner": [
@@ -21889,7 +21889,7 @@
      },
      {
       "label": "Open source review",
-      "note": "From the stage 11 checklist"
+      "note": "From the chapter 11 checklist"
      },
      {
       "label": "Launch sign-off",

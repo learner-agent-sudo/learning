@@ -134,8 +134,8 @@
      "**HKMA by delegation:** The IA has delegated its inspection and investigation powers over authorized institutions' insurance business to the Monetary Authority, a delegation in place since 23 September 2019 (s.4G; reported in IA and HKMA releases). The IA can still act itself (s.4G(5)). The delegated powers are those in ss.64ZZF(6) and 64ZZH(1).",
      "**Consultation:** The IA must consult the Monetary Authority before investigating a matter involving an authorized institution (s.64ZZH(2)). It must also consult before disciplinary action against one under s.81 (ss.82(4), 84(4)).",
      "**Customer information:** s.64ZZJ restricts what inspectors and investigators can require from an authorized institution about customers. The limits do not apply to the Monetary Authority or a specified authority.",
-     "**SFC:** The SFC's role over investment-linked products sold by banks needs checking. See stage 2 and stage 4.",
-     "**PCPD and MPFA:** Direct marketing is governed by the Personal Data (Privacy) Ordinance (Cap. 486), covered in stage 9. The MPFA oversees MPF intermediaries, which is outside this volume."
+     "**SFC:** The SFC's role over investment-linked products sold by banks needs checking. See chapter 2 and chapter 4.",
+     "**PCPD and MPFA:** Direct marketing is governed by the Personal Data (Privacy) Ordinance (Cap. 486), covered in chapter 9. The MPFA oversees MPF intermediaries, which is outside this course."
     ],
     "takeaway": "Expect shared oversight, so keep one set of records that serves the HKMA and the IA alike."
    },
@@ -391,7 +391,7 @@
    "**No general bank exemption:** s.78 exempts authorized insurers only, and s.78(2) does not extend that to their agents. A bank carrying on regulated activities is caught by s.64G unless it holds a licence, acts through a licensed intermediary, or falls within an exception in s.64G(3) or s.123 (for example, clerical duties under s.123(2)). Confirm each exception before launch.",
    "**HKMA by delegation:** The IA has delegated its inspection and investigation powers over the bank's insurance intermediary business to the [[Monetary Authority]] (s.4G), and can still act itself (s.4G(5)). The IA must consult the Monetary Authority before investigating or disciplining an authorized institution (s.64ZZH(2); ss.82(4), 84(4)).",
    "**Limits on customer data requests:** s.64ZZJ restricts what an IA inspector or investigator can demand from a bank about customers. The bank must not treat a bare IA request as a licence to hand over customer records.",
-   "**Winding-up protection:** s.76(1) stops the IA petitioning to wind up an intermediary that is an authorized institution. The bank's own insolvency is governed by the banking regime, which this stage does not cover."
+   "**Winding-up protection:** s.76(1) stops the IA petitioning to wind up an intermediary that is an authorized institution. The bank's own insolvency is governed by the banking regime, which this chapter does not cover."
   ],
   "pitfalls": [
    "**Assuming the HKMA alone regulates:** The IA still licenses, issues codes under s.95 and can discipline under s.81. Treating the HKMA as the only channel is a mistake.",
@@ -622,7 +622,7 @@
     "ref": "Sch. 1, Pt 2 and Pt 3",
     "title": "Classes of Insurance Business",
     "summary": "Lists long-term classes A to I (life and annuity, linked long term, permanent health, tontines, capital redemption, and retirement schemes) and general classes 1 to 17 (from accident and sickness through legal expenses).",
-    "counselNote": "**Class check:** Check each product's class against this list. Class C covers linked long-term business, which stage 8 treats in detail.",
+    "counselNote": "**Class check:** Check each product's class against this list. Class C covers linked long-term business, which chapter 8 treats in detail.",
     "url": "https://www.elegislation.gov.hk/hk/cap41",
     "cap": "41",
     "section": "Sch. 1",
@@ -742,10 +742,10 @@
    "**Geo-controls:** Restrict insurance pages to Hong Kong users where marketing from outside Hong Kong could be caught by s.64H."
   ],
   "bankNotes": [
-   "**Licence first:** The bank needs its own route into the regime, such as a licensed insurance agency appointed by an insurer or a licensed broker company, before any app screen invites a purchase. See stages 3 and 6.",
+   "**Licence first:** The bank needs its own route into the regime, such as a licensed insurance agency appointed by an insurer or a licensed broker company, before any app screen invites a purchase. See chapters 3 and 6.",
    "**Clerical exception is narrow:** Staff who only process forms or administer policies for an insurer may fall under s.123(2). Staff who explain, recommend or invite a purchase do not.",
    "**Overseas group insurers:** A group insurer based abroad cannot be sold through the app unless it is authorized in Hong Kong (s.6(1)), and s.64H applies to any marketing from outside Hong Kong.",
-   "**Authorized institution status:** The IA has delegated its inspection and investigation powers over authorized institutions' insurance business to the Monetary Authority, a delegation in place since 23 September 2019 (s.4G; reported in IA and HKMA releases), and the IA can still act itself (s.4G(5)). The IA must consult the Monetary Authority before investigating or disciplining a bank (ss.64ZZH(2), 82(4), 84(4)). Stage 6 covers the bank's own licensing."
+   "**Authorized institution status:** The IA has delegated its inspection and investigation powers over authorized institutions' insurance business to the Monetary Authority, a delegation in place since 23 September 2019 (s.4G; reported in IA and HKMA releases), and the IA can still act itself (s.4G(5)). The IA must consult the Monetary Authority before investigating or disciplining a bank (ss.64ZZH(2), 82(4), 84(4)). Chapter 6 covers the bank's own licensing."
   ],
   "pitfalls": [
    "**Referral model:** Receiving a fee for sending customers to an insurer, without a licence, can breach s.64N for the insurer and s.64G for the bank.",
@@ -937,7 +937,7 @@
      "**Software holds no licence:** A TR licence goes to an individual (s.64Y(1)). Any chat, video or human agent who advises, arranges or induces a purchase needs a TR licence, whatever the channel.",
      "**Scripts and algorithms are conduct:** The agency must maintain controls to secure compliance with the s.90 conduct duties by itself and its TRs (s.91(1)). The IA's codes of conduct under s.95 add practice standards for agents and brokers that apply to app journeys (effective 23 September 2019; check the current text). The RO must use best endeavours to ensure those controls exist and are observed (s.91(2)).",
      "**Best interests in the app:** Section 90(a) requires honest, fair action in the best interests of the policy holder or potential policy holder. A default product tile or a recommendation rule is tested against that duty.",
-     "**Remote sales:** Video and other non-face-to-face sales of long-term products are governed by IA and HKMA circulars. These are covered in the digital stage.",
+     "**Remote sales:** Video and other non-face-to-face sales of long-term products are governed by IA and HKMA circulars. These are covered in the digital chapter.",
      "**Bank controls are not enough:** A bank's existing customer identity and AML controls do not discharge the agency's own conduct and record duties. Map both sets separately."
     ],
     "takeaway": "Map every app step to a regulated activity and to the person or controlled process that performs it, before design freeze."
@@ -951,7 +951,7 @@
      "**Contract terms:** A term in an agency agreement that affects the intermediary's best-interests duty is void (s.68A). Drafting cannot move that duty.",
      "**Appointment count:** Test each new insurer against the Cap. 41K r.3 cap of 4 insurers and 2 long term insurers, using the rule 4 counting.",
      "**Commission and conflicts:** Section 90(f) requires the intermediary to use its best endeavours to avoid conflicts, and s.90(g) requires disclosure of any conflict that remains. Commission design for the app and staff needs that analysis.",
-     "**Data sharing:** Partner data flows and direct marketing consent sit under the Personal Data (Privacy) Ordinance (Cap. 486). Mentioned only; see the digital stage."
+     "**Data sharing:** Partner data flows and direct marketing consent sit under the Personal Data (Privacy) Ordinance (Cap. 486). Mentioned only; see the digital chapter."
     ],
     "takeaway": "Test every partner term against s.68 and s.68A before signing."
    },
@@ -1156,7 +1156,7 @@
   "itAngle": [
    "**Journey mapping:** Treat each app step as a regulated activity with a named owner, a record and a control. Logs of what the customer saw will matter in any complaint or inquiry.",
    "**Software holds no licence:** Licences attach to entities and individuals. Record which licensed person or process was responsible for each recommendation.",
-   "**Partner data flows:** Insurer feeds, consent records and direct marketing need the PDPO analysis in the digital stage.",
+   "**Partner data flows:** Insurer feeds, consent records and direct marketing need the PDPO analysis in the digital chapter.",
    "**Change control:** Scripts, rules and algorithms that affect best interests or needs analysis are conduct changes. Route them through compliance and the RO as good practice."
   ],
   "bankNotes": [
@@ -1220,7 +1220,7 @@
    },
    {
     "stage": "licensing",
-    "why": "The detail of entity, RO and TR applications that this stage summarises."
+    "why": "The detail of entity, RO and TR applications that this chapter summarises."
    },
    {
     "stage": "insurers",
@@ -1240,7 +1240,7 @@
     "This kit answers one question: can a digital bank offer or resell insurance in its app, and what must it obtain first? It covers the choice of distribution model, the licences and people, insurer partners, HKMA engagement, launch and duties after launch.",
     "A digital bank is an authorized institution under the Banking Ordinance (Cap. 155). That status does not allow it to sell insurance. Cap. 41 has no general exemption for banks, so the bank needs its own licence (as an agency or a broker company) and its staff need technical representative licences, unless a specific exception applies.",
     "Each activity card gives the route, the requirements, the gates Legal must clear and what to watch. Read the route line first, then the sources. Statute sections link to the official text, and every other source shows its legal force.",
-    "The kit does not cover product design, customer journeys in detail, or insurer-side rules. Those sit in the selling, digital and insurers stages."
+    "The kit does not cover product design, customer journeys in detail, or insurer-side rules. Those sit in the selling, digital and insurers chapters."
    ],
    "triage": {
     "type": "steps",
@@ -2707,7 +2707,7 @@
       },
       {
        "label": "Participating policies",
-       "note": "Bonus and illustration duties (stage 8)"
+       "note": "Bonus and illustration duties (chapter 8)"
       },
       {
        "label": "Investment-linked (Class C)",
@@ -2796,7 +2796,7 @@
     "heading": "Premium financing and tie-ins",
     "lede": "Loans linked to insurance are where bank and insurer duties most often overlap.",
     "points": [
-     "**Premium financing:** HKMA circular announced by press release on 1 April 2022 (see stage 8) sets standards for [[premium financing|Premium financing]] used to buy life policies, applying from 1 January 2023. Affordability should be tested, not assumed.",
+     "**Premium financing:** HKMA circular announced by press release on 1 April 2022 (see chapter 8) sets standards for [[premium financing|Premium financing]] used to buy life policies, applying from 1 January 2023. Affordability should be tested, not assumed.",
      "**Separation:** A reported HKMA circular of 19 November 2025 stresses separating financing from insurance applications and prohibits return-enhancing promotions. Confidence is low, so check the HKMA original.",
      "**Tied selling:** Check the current Code of Banking Practice text for tied-selling rules before designing any loan or insurance tie-in.",
      "**Mortgage-linked cover:** Fire and life cover tied to a mortgage needs review for tying and conduct rules. Agree the standard wording with counsel."
@@ -3084,8 +3084,8 @@
    "intro": [
     "This kit answers one question: how does a digital bank put insurance products on its app shelf and sell them to customers? It covers product due diligence, the sales journey for each product type, disclosures and documents, special customers, payments and premium financing, marketing, and after-sale servicing and complaints.",
     "A digital bank is an authorized institution under the Banking Ordinance (Cap. 155). That status does not let it sell insurance by itself. Inviting or inducing a purchase, and advising on one, are regulated activities under Cap. 41 Sch. 1A and s.64G. The IA has delegated its inspection and investigation powers over authorized institutions' insurance business to the Monetary Authority, a delegation in place since 23 September 2019 (s.4G; reported in IA and HKMA releases), and the IA can still act itself (s.4G(5)). The IA must consult the Monetary Authority before investigating or disciplining a bank (ss.64ZZH(2), 82(4), 84(4)). The bank needs an insurance agency licence (to act for appointed insurers under s.64G(3)(a)) or an insurance broker company licence (s.64ZA). Which one depends on the model, and each needs its own conditions. The bank as an authorized institution has no general exemption for these activities. The bank also needs staff who carry on regulated activities for it to hold the right individual licence. Staff acting for a licensed insurance agency need a technical representative (agent) licence (s.64G(3)(c)).",
-    "Each activity card in this stage gives the route, the requirements, the gates Legal must clear and what to watch. Read the route line first, then the sources. Statute sections link to the official text, and other sources show their legal force, such as statutory guideline, industry code or regulator guidance.",
-    "The kit does not cover the wording of individual policies, insurer-side product approval, or the tax rules for schemes such as the Voluntary Health Insurance Scheme and QDAP. Those sit in other stages or need separate tax advice."
+    "Each activity card in this chapter gives the route, the requirements, the gates Legal must clear and what to watch. Read the route line first, then the sources. Statute sections link to the official text, and other sources show their legal force, such as statutory guideline, industry code or regulator guidance.",
+    "The kit does not cover the wording of individual policies, insurer-side product approval, or the tax rules for schemes such as the Voluntary Health Insurance Scheme and QDAP. Those sit in other chapters or need separate tax advice."
    ],
    "triage": {
     "type": "steps",
@@ -4749,7 +4749,7 @@
    "**Evidence:** Keep proof of approvals and register checks in a form the IA can inspect on request."
   ],
   "bankNotes": [
-   "**Agency route:** To sell an insurer's product, the bank must be a licensed insurance agency appointed by that insurer (s.64N(1)(a)(i)), or a licensed broker company (s.64N(1)(a)(ii)). Stage 6 covers the bank's licensing.",
+   "**Agency route:** To sell an insurer's product, the bank must be a licensed insurance agency appointed by that insurer (s.64N(1)(a)(i)), or a licensed broker company (s.64N(1)(a)(ii)). Chapter 6 covers the bank's licensing.",
    "**Group insurers:** Where the bank group owns an insurer, Cap. 41K, r.5 may reduce the number of insurers counted against the four-insurer limit. Confirm the count for each line before adding a partner.",
    "**Acquiring an insurer:** A bank group that becomes a shareholder controller of an insurer, through a minority or majority stake, needs IA approval (s.13B). A 15% voting-power stake is enough to be a controller (s.9). A designated holding company brings Part XIA approvals.",
    "**Sister insurers:** Selling a group insurer's products creates conflicts that the conduct rules must address. Disclose the group link to customers and record why the product was chosen."
@@ -5167,7 +5167,7 @@
     "ref": "s.91(1)-(2)",
     "title": "Conduct requirements for licensed insurance agencies and their responsible officers",
     "summary": "The agency must maintain controls to secure compliance with the conduct requirements in s.90 by itself and its TR (agent)s, and use best endeavours to secure observance. Its responsible officer must give sufficient authority and resources, and use best endeavours to ensure those controls exist and are observed.",
-    "counselNote": "The conduct controls sit with the agency and the officer, not only the sales staff. Map each control in the conduct stage to a named owner.",
+    "counselNote": "The conduct controls sit with the agency and the officer, not only the sales staff. Map each control in the conduct chapter to a named owner.",
     "url": "https://www.elegislation.gov.hk/hk/cap41",
     "cap": "41",
     "section": "91",
@@ -5244,7 +5244,7 @@
   "related": [
    {
     "stage": "perimeter",
-    "why": "Explains which activities need a licence at all, which sets the scope of the licences in this stage."
+    "why": "Explains which activities need a licence at all, which sets the scope of the licences in this chapter."
    },
    {
     "stage": "insurers",
@@ -5352,7 +5352,7 @@
      ]
     },
     "points": [
-     "**Scope:** The duties apply when the intermediary carries on a regulated activity, so the bank's route and the product type both matter (see stage 2).",
+     "**Scope:** The duties apply when the intermediary carries on a regulated activity, so the bank's route and the product type both matter (see chapter 2).",
      "**Best interests:** Section 90(a) requires the intermediary to act in the best interests of the policy holder or potential policy holder. It is a statutory duty, not only a code principle.",
      "**Customer facts:** Section 90(d) requires regard to the customer's particular circumstances. Section 90(e) requires enough disclosure for the customer to be sufficiently informed for any material decision.",
      "**Competence:** Section 90(c) allows advice only on matters the intermediary is competent to advise on. This matters for any in-app guidance that goes beyond product facts.",
@@ -5367,7 +5367,7 @@
      "**Agencies (s.91):** A licensed insurance agency must establish and maintain proper controls, and use best endeavours to secure observance by its licensed technical representatives (agent).",
      "**Broker companies (s.92):** A licensed insurance broker company carries the same control duties for its licensed technical representatives (broker).",
      "**Responsible officer:** The responsible officer must use best endeavours to ensure the firm has those controls. The firm must give that officer sufficient authority, resources and support (s.91(1)(c)-(d), (2); s.92 is to the same effect).",
-     "**Route matters:** Which section applies depends on whether the bank sells through an agency or a broker company. Confirm the route in stage 3.",
+     "**Route matters:** Which section applies depends on whether the bank sells through an agency or a broker company. Confirm the route in chapter 3.",
      "**Management:** Under s.80(3)-(4), conduct by an agency can also count as misconduct by a responsible officer or a person concerned in its management, where it arose from their consent, connivance or neglect."
     ],
     "takeaway": "Put the controls in writing and name the responsible officer before the app goes live."
@@ -5406,7 +5406,7 @@
      "**Product scope:** An FNA is required before recommending a policy under GL30. An industry FNA initiative (2018) is reported to limit scope to Class A and C policies, with exclusions. Confirm the scope in GL30 itself.",
      "**What an FNA covers:** Reported inputs are the customer's needs, financial situation and ability to pay premiums. Check the steps in GL30 in the current text.",
      "**Competence:** Section 90(c) allows advice only on matters the intermediary is competent to advise on. This matters for any in-app guidance that goes beyond product facts.",
-     "**Investment-linked products:** Investment-linked products raise a separate risk-profiling and suitability question, covered in stage 8. Check the detailed rules before relying on them.",
+     "**Investment-linked products:** Investment-linked products raise a separate risk-profiling and suitability question, covered in chapter 8. Check the detailed rules before relying on them.",
      "**Records:** Keep the needs analysis with the application, so the bank can show what the customer said and why the product fitted."
     ],
     "takeaway": "Treat the FNA as a gate: no recommendation in the app until the record is complete."
@@ -5430,7 +5430,7 @@
     "points": [
      "**Baseline:** Sections 90(a) (fairly) and 90(b) (care and skill) apply to every customer, including elderly or vulnerable customers.",
      "**Open point:** Specific IA rules on elderly customers, pre-sale calls and post-sale calls should be checked in the current text. Do not assume a call requirement exists.",
-     "**Complaints:** Complaint handling under the codes and the Ordinance is covered in stage 12.",
+     "**Complaints:** Complaint handling under the codes and the Ordinance is covered in chapter 12.",
      "**Design choice:** Plain language, more time to decide, and an option to speak to a person reduce risk. Check the current text for any required standard."
     ],
     "takeaway": "Write a vulnerable-customer standard and test it in the journey before launch."
@@ -5467,7 +5467,7 @@
     "ref": "s.92",
     "title": "Conduct requirements for licensed insurance broker companies and their responsible officers",
     "summary": "Imposes the same control, best-endeavours and responsible-officer duties on a licensed insurance broker company, in respect of its licensed technical representatives (broker).",
-    "counselNote": "Relevant if the bank works with a broker company rather than an agency. Confirm the route in stage 3.",
+    "counselNote": "Relevant if the bank works with a broker company rather than an agency. Confirm the route in chapter 3.",
     "url": "https://www.elegislation.gov.hk/hk/cap41",
     "cap": "41",
     "section": "92",
@@ -5595,12 +5595,12 @@
    "**HKMA interest:** The HKMA expects banks to apply its investor-protection measures to insurance sales where relevant. This is reported guidance; confirm the HKMA source before relying on it.",
    "**Staff incentives:** Bank staff incentive schemes tied to insurance sales raise conflict and inducement questions under s.90(f)-(g) and the codes.",
    "**Premium financing:** Where the bank also lends for premium financing, HKMA circulars from 1 April 2022 address banks acting as both intermediary and financier (check the current text).",
-   "**Overlap with SFC:** Investment-linked sales overlap with SFC suitability expectations for investment products. Confirm the split with stage 8."
+   "**Overlap with SFC:** Investment-linked sales overlap with SFC suitability expectations for investment products. Confirm the split with chapter 8."
   ],
   "pitfalls": [
    "**Reading s.93 as a safe harbour:** Section 93(1) means a breach does not by itself create judicial liability. Section 93(2) preserves common-law liability, and misconduct under s.80 can still lead to IA discipline under s.81.",
    "**Quoting code wording from memory:** Quote only wording checked against the official edition, since the IA may amend codes under s.95(4).",
-   "**Ignoring remote selling:** Remote sales change how disclosure and cooling-off steps are shown. Check the remote-selling rules in stage 9.",
+   "**Ignoring remote selling:** Remote sales change how disclosure and cooling-off steps are shown. Check the remote-selling rules in chapter 9.",
    "**Using a gift or rebate as a sales hook:** Promotions can breach GL25. Route each offer through compliance before launch."
   ],
   "glossary": [
@@ -5801,7 +5801,7 @@
      "**Certification:** The IA certifies policies that meet its guideline GL19, which is reported as issued under s.133 of Cap. 41. Certification is not an endorsement and does not guarantee the customer's deduction.",
      "**Cap:** The IA's QDAP page gives an annual limit of HK$60,000. The page notes that this is shared with certain MPF voluntary contributions. Confirm the current figure before quoting it.",
      "**Timing:** Only premiums due and paid in a year of assessment count toward that year's deduction.",
-     "**VHIS:** Certified health plans are certified by the Health Bureau, not the IA. Stage 4 covers the sales rules for them."
+     "**VHIS:** Certified health plans are certified by the Health Bureau, not the IA. Chapter 4 covers the sales rules for them."
     ],
     "takeaway": "Build the QDAP journey around certification and the customer's own tax position."
    },
@@ -6260,7 +6260,7 @@
      "**Inspection powers:** An IA inspector may enter business premises, inspect and copy business records, and require answers about them (s.64ZZF(2), (3)). This applies to licensed insurance intermediaries.",
      "**Information systems:** Where a record required under s.64ZZF or s.64ZZH is recorded in a form that is not legible, the IA may require a legible reproduction, including one from an information system (s.64ZZS). App logs and databases are within reach.",
      "**What to keep:** Each journey version, the disclosures shown, consents, e-signature evidence and any calls or chats.",
-     "**Retention period:** AMLO Sch. 2, s.20 requires at least five years for CDD and transaction records of the agency's in-scope transactions (stage 10). Check whether the IA sets a general period for conduct records, and agree the bank's period with the insurer.",
+     "**Retention period:** AMLO Sch. 2, s.20 requires at least five years for CDD and transaction records of the agency's in-scope transactions (chapter 10). Check whether the IA sets a general period for conduct records, and agree the bank's period with the insurer.",
      "**Replay test:** Be able to reproduce the screen a customer saw on a given date. This is the practical test of s.64ZZS and of the ETO reliability test."
     ],
     "takeaway": "Build the evidence trail into the product, not into an after-the-fact file.",
@@ -7468,7 +7468,7 @@
      "**GL29:** IA guideline GL29 gives a cooling-off period of 21 calendar days for certain types of life insurance policies (its para 4.2 lists them; check the current text). Some product sources say 30 days, so check GL29 itself before quoting either figure.",
      "**Scope:** GL29 covers only the life policy types its para 4.2 lists (reported to exclude group policies). For general cover, check each policy's own cancellation terms before applying the period.",
      "**Voidable contracts:** Under s.64N(3)–(4), a policy holder may choose to enforce or void a contract made in breach of the intermediary rule, and recover premium if it is voided before expiry. This is a separate route from cooling-off.",
-     "**Sales practice:** A customer who did not understand the cancellation right is a conduct issue for the bank, to be handled under stage 7."
+     "**Sales practice:** A customer who did not understand the cancellation right is a conduct issue for the bank, to be handled under chapter 7."
     ],
     "takeaway": "Show the cancellation right and the refund route in the app at purchase and after issue, and make cancellation a single, logged step."
    },
@@ -7517,7 +7517,7 @@
      "**Agent liability:** Where one authorized insurer appoints the agent, the insurer is liable for the agent's acts in dealings about issue or related business, even outside authority (s.68(2)). It is not liable if the agent clearly disclosed the lack of authority before the client relied on the act (s.68(4C)). Where several insurers appoint the agent, s.68(3)–(4B) allocate liability by line of business and scope of authority.",
      "**Void contracts:** Where a policy is voided under s.64N(3)(b), the policy holder recovers the consideration paid (s.64N(4)). Refund exposure should be reflected in the agency terms.",
      "**Offence:** An authorized insurer that contravenes s.64N(1) or (2) commits an offence, with a maximum fine of HK$1m and two years' imprisonment on indictment (s.64N(5)(a)).",
-     "**Bank's own exposure:** The bank may face claims in its own right for poor advice or misrepresentation in the sale. This stage does not set out the general contract or tort principles, which need a case law check before advice is given.",
+     "**Bank's own exposure:** The bank may face claims in its own right for poor advice or misrepresentation in the sale. This chapter does not set out the general contract or tort principles, which need a case law check before advice is given.",
      "**Codes as evidence:** In proceedings under the Ordinance, a code is admissible, and the court must take account of relevant provisions (s.95(7)). Breach does not by itself create liability (s.95(5)), but it can count against fitness to stay licensed (s.95(6))."
     ],
     "takeaway": "Assume the insurer and the bank can both be exposed over one sale, and document each party's role in it."
@@ -7556,7 +7556,7 @@
     "ref": "s.64N(1)–(5)",
     "title": "Contracts of insurance made through persons other than licensed insurance intermediaries, etc.",
     "summary": "An authorized insurer must not contract through a person in Hong Kong unless that person is a licensed agency, a licensed individual agent appointed by the insurer, a licensed broker company, or a person doing only clerical work. A breach allows the policy holder to enforce or void the contract, and is an offence.",
-    "counselNote": "This is the main reason the bank's route into insurance must be correct before any complaint arises. Confirm in stages 3 and 4 which route the bank uses, and whether it is covered by the licensing position.",
+    "counselNote": "This is the main reason the bank's route into insurance must be correct before any complaint arises. Confirm in chapters 3 and 4 which route the bank uses, and whether it is covered by the licensing position.",
     "url": "https://www.elegislation.gov.hk/hk/cap41",
     "confidence": "high"
    },
@@ -7678,7 +7678,7 @@
    "**Bank owns the relationship:** Customers expect the bank to take their complaint, even where the insurer decides the claim. Route it quickly and tell the customer who makes the decision.",
    "**Agent position:** Where the bank is an appointed agent, s.68 makes the insurer answerable for the bank's dealings, which gives both parties a reason to align complaint handling.",
    "**Two complaint tracks (reported):** A regulatory complaint about the bank's conduct as an agency goes to the HKMA under the 2019 IA-HKMA memorandum. A money claim over the sale goes to the FDRC (reported from bank disclosures), and a personal policy-term or claims dispute to the ICB. Confirm the routing with both bodies.",
-   "**Partner terms:** Put complaint cooperation, data sharing and cost sharing into the agency or insurer agreement, and check the data terms against stage 9."
+   "**Partner terms:** Put complaint cooperation, data sharing and cost sharing into the agency or insurer agreement, and check the data terms against chapter 9."
   ],
   "pitfalls": [
    "**Quoting a stale ICB limit:** Sources differ on the figure, so publish only the current limit from the ICB.",

@@ -6,6 +6,7 @@
 // enough to skim; its text is hashed, so a unit that changes on the site counts
 // as unread again. Nothing leaves the browser except in the reader's own backup.
 
+import { currentHash } from './reworded';
 import { hashText, plainText } from './text';
 import { load, save } from './useStudyState';
 
@@ -78,7 +79,7 @@ export function loadSeen(module: string): SeenRecord {
       typeof k === 'string' && k.length < 200 && Array.isArray(e) && e.length === 2 &&
       typeof e[0] === 'string' && /^[0-9a-f]{8}$/.test(e[0]) && typeof e[1] === 'number' && Number.isFinite(e[1])
     ) {
-      out[k] = [e[0], e[1]];
+      out[k] = [currentHash(e[0]), e[1]];
     }
   }
   return out;

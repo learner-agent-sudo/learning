@@ -173,7 +173,7 @@ export const STAGES: Stage[] = [
         '**Legal workstream:** corporate, contracts, litigation, IP, employment, regulatory, real estate, environmental.',
         '**Other workstreams:** financial ([[Quality of Earnings|QoE]]), tax, commercial, technical/IT, HR, ESG.',
         '**Output:** DD reports with risk flags that flow into APA reps, indemnities, and closing conditions.',
-        '**On this site:** DD is a single stage; its workstreams may get their own stages later.',
+        '**On this site:** DD is a single chapter; its workstreams may get their own chapters later.',
       ],
     },
     documents: [
