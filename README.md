@@ -17,44 +17,44 @@ branch.
 | Canadian banking regulation — Bank Act (S.C. 1991, c. 46), OSFI | `/ca-banking/` | Live |
 | Open source & software IP — U.S. and Hong Kong law, with EU, UK and Canada notes | `/software-ip/` | Live |
 
-The home page (`app/page.tsx`) shows the topics as volumes on a shelf.
+The home page (`app/page.tsx`) shows where the reader is up to in each volume.
 
 ## Layout
 
-The learning modules share one layout (`components/ui/`): a masthead with
-counts and progress, a contents rail of numbered stages grouped by phase (a
-sticky strip of stage pills on phones), and a stage view with tabs. The rail
-is a tree: the open stage unfolds into its tabs, and the open tab into its
-sections (the numbered notes, or the parts of a tool such as the vendor kit),
-with the section being read highlighted; any stage or tab can be unfolded to
-jump straight to one of its sections. Each module's outline is built from its
-data (`lib/bankingOutline.ts`, `lib/securitiesOutline.ts`,
-`lib/insuranceOutline.ts`, `lib/caBankingOutline.ts`, `lib/softwareIpOutline.ts`,
-`lib/mnaOutline.ts`). Stage
-notes are bullet points: the short version first, then the detail under
-headings, with a bold lead-in on each bullet, a "bottom line" where a section
-has one, and small diagrams (layers, tiers, escalation steps, deadlines) drawn
-from the figures in the notes. Banking, securities and insurance stages also have concept maps: boxes
-joined by arrows that name the relationship, one under "How it fits together"
-and more beside the sections they illustrate. They are drawn in CSS
-(`components/ui/ConceptMap.tsx`), and screen readers get the same links as a
-list of sentences. Abbreviations (`data/abbreviations.json`) are explained
-where they appear: the first use in each bullet opens its full name on tap or
-hover, and each stage lists the ones it uses under its title, so stages can
-be read in any order. The selected stage and tab are kept in the URL
-hash, so `/hk-banking/#technology/checklist` links straight to a stage's
-checklist, and moving to the next stage keeps the tab. Visited stages,
-checklist ticks and the last stage read (for the home page's "continue" link)
-are remembered in the browser only. A light / system / dark switch sits in
-every masthead; colours are theme variables (`app/globals.css`), with a
-lighter twin for each module and stage colour in dark mode (`lib/theme.ts`).
+The site is designed for a phone first. The six volumes share one shell
+(`components/volume/`), and each volume has one colour (`lib/theme.ts`).
 
-On phones and tablets the stage strip and tab bar slide away while you read
-down and come back when you scroll up. A floating button, which comes and
-goes with them, shows which section of a long tab you are in and opens the
-same tree for the stage: its tabs, and the sections of each. Each tab ends with a link to the next one, and glossary
-definitions open as a sheet at the foot of the screen. The site can be added
-to a phone's home screen (`app/manifest.ts`), where it opens full screen.
+- **Home** (`components/hub/Home.tsx`): the stage to carry on with, steps that
+  changed since they were read, steps saved to revisit, and every volume with
+  a dot per stage, grouped as under way, not started or finished.
+- **The line** (`Line.tsx`): a volume opens on a line with a stop per stage.
+  Stages already read fold away; the next one is open, with its steps.
+- **A step** (`StepView.tsx`): one screen per step, with the count at the top
+  ("4 of 9") and "Got it, next" and "Revisit" at the foot. Each point is a
+  label and its first sentence, with the citation under it and the rest behind
+  a tap (`Points.tsx`, split by `lib/points.ts`; the wording is not changed, but an opening "s.90"
+  is written out as "Section 90").
+- **Side tabs**: Law, any tools, Checklist, Notes and Terms.
+
+**Reading record** (`lib/steps.ts`). Tapping "Got it" stores the step's id, the
+day, a hash of its text and a short hash per sentence, in this browser only
+(`learning:<module>:steps:v1`). When a step's text later changes, it is tagged
+"Changed since you read it" and the new sentences are highlighted. Yellow
+highlighting is used for nothing else. A step's id must therefore stay the same
+when its text is edited. `lib/stepBuild.ts` builds the steps with no browser
+code, so the home page carries only titles and hashes.
+
+**Addresses.** `/hk-banking/` is the line; `/hk-banking/#technology` opens a
+stage where the reader is up to; `/hk-banking/#technology/essentials/<step>` is
+one step; `/hk-banking/#technology/checklist` is a tab. Opening a stage adds
+one browser history entry, so Back returns to the line (`lib/useVolumeNav.ts`).
+
+Diagrams and concept maps are drawn in CSS from the figures in the notes
+(`SectionVisual.tsx`, `ConceptMap.tsx` in `components/ui/`); screen readers get
+the same links as sentences. Abbreviations (`data/abbreviations.json`) open
+their full name on tap. Light, system and dark modes use theme variables
+(`app/globals.css`). The site can be added to a phone's home screen
+(`app/manifest.ts`), where it opens full screen.
 
 ## M&A — interactive APA workflow
 
@@ -87,8 +87,7 @@ layout.
 ## HK banking regulation
 
 Eleven stages from the regulatory map to recovery and resolution, written for
-counsel at a Hong Kong digital bank. Each stage has an "In 30 seconds"
-summary and an in-depth note, the key statutory provisions and HKMA
+counsel at a Hong Kong digital bank. Each stage has a short version and an in-depth note, the key statutory provisions and HKMA
 guidance (statute cards carry the official text from Hong Kong
 e-Legislation), a counsel's checklist, notes on the IT angle, digital-bank
 specifics and pitfalls, and a glossary. Content lives in

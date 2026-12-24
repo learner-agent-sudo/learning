@@ -60,10 +60,10 @@ export default function HkBankingAboutPage() {
           marked <span className="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">verify</span>.
         </p>
         <p>
-          The stage notes are written as bullet points: a short &ldquo;In 30 seconds&rdquo; summary, then the detail
-          under headings. The bullets were converted from the original prose and checked against it so that every
-          reference, figure, date and qualification carried over unchanged. Bold lead-ins, the italic opening line
-          of a section and its &ldquo;bottom line&rdquo; were then added without changing any wording (a script
+          The stage notes are written as bullet points: a short version first, then the detail
+          under headings, one step to a screen. Each point shows its first sentence; the rest opens with a tap. The bullets were converted from the original prose and checked against it so that every
+          reference, figure, date and qualification carried over unchanged. Bold lead-ins, the opening line
+          of a section and its &ldquo;Remember&rdquo; line were then added without changing any wording (a script
           compares the text word for word). The small diagrams restate figures that appear in the notes beside
           them.
         </p>

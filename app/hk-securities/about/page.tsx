@@ -82,8 +82,7 @@ export default function HkSecuritiesAboutPage() {
           Dates of the virtual-asset circulars match the banking volume&apos;s Digital assets stage.
         </p>
         <p>
-          The notes follow the banking volume&apos;s format: bullet points with a short &ldquo;In 30 seconds&rdquo;
-          summary, small diagrams that restate figures in the notes, and a concept map per stage (boxes joined by arrows
+          The notes follow the banking volume&apos;s format: one step to a screen, the short version first, small diagrams that restate figures in the notes, and a concept map per stage (boxes joined by arrows
           that name the relationship). A map simplifies; the notes and the sources behind them govern. Dashed boxes mark
           something proposed or not binding.
         </p>

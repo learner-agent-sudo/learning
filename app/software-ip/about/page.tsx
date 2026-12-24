@@ -54,7 +54,7 @@ export default function SoftwareIpAboutPage() {
       <p>
         <strong>The Desk</strong> is interview practice: questions a panel might put to counsel at a digital bank or
         fintech, answered only in the site&apos;s own sentences and only from what you have read. This browser notes a
-        section once it has been on screen long enough to skim, and a provision once its card is open; a section whose
+        step once you tap &ldquo;Got it&rdquo; or it has been on screen long enough to skim, and a provision once its card is open; a section whose
         text changes counts as unread again. Nothing is scored, timed or due. Each answer line is a quote matched to
         exactly one sentence of a stage when the site is built, so the Desk cannot drift from the stages.
       </p>
@@ -114,7 +114,7 @@ export default function SoftwareIpAboutPage() {
         November 2026 from a second set of checked points. The Desk&apos;s questions were written on a stronger model;
         its answers are the stages&apos; own sentences, and nothing on the Desk is new legal text. Later in November
         2026 the whole volume, Hong Kong tabs included, was reviewed for accuracy on that stronger model, stage by
-        stage and then by theme, against the held statute and licence text; nearly 300 statements were corrected,
+        stage and then by theme, against the held statute and licence text; more than 500 statements were corrected,
         each correction was checked a second time, and points that could not be confirmed stay marked
         &ldquo;reported; check&rdquo;.
       </p>
