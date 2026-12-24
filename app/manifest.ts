@@ -9,14 +9,14 @@ export const dynamic = 'force-static';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Learning: M&A and HK financial regulation',
+    name: 'Learning portal',
     short_name: 'Learning',
-    description: 'Personal study site: M&A, privacy, and Hong Kong financial regulation.',
+    description: 'Courses in financial regulation, corporate and technology law.',
     start_url: `${base}/`,
     scope: `${base}/`,
     display: 'standalone',
-    background_color: '#eff2f6',
-    theme_color: '#eff2f6',
+    background_color: '#0f2340',
+    theme_color: '#0f2340',
     icons: [
       { src: `${base}/icons/icon-192.png`, sizes: '192x192', type: 'image/png' },
       { src: `${base}/icons/icon-512.png`, sizes: '512x512', type: 'image/png' },
