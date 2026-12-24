@@ -3,7 +3,6 @@ import extractsJson from '@/data/banking/statute-extracts.json';
 import type { PointSection } from '@/components/ui/Bullets';
 import type { SectionVisualData } from '@/components/ui/SectionVisual';
 import type { CapAnatomy, Provision, StatuteExtract } from './statute';
-import { TONES, type Tone } from './theme';
 
 export type { CapAnatomy, Provision, ProvisionKind, StatuteExtract } from './statute';
 
@@ -460,11 +459,11 @@ export function defineBankingTerm(term: string): string | undefined {
   return TERMS[term.toLowerCase()];
 }
 
-export const PHASES: Record<BankingPhase, { label: string; tone: Tone }> = {
-  orientation: { label: 'Orientation', tone: TONES.blue },
-  entry: { label: 'Getting licensed', tone: TONES.violet },
-  operate: { label: 'Running the bank', tone: TONES.green },
-  oversight: { label: 'Oversight & stress', tone: TONES.brick },
+export const PHASES: Record<BankingPhase, { label: string }> = {
+  orientation: { label: 'Orientation' },
+  entry: { label: 'Getting licensed' },
+  operate: { label: 'Running the bank' },
+  oversight: { label: 'Oversight & stress' },
 };
 
 // Tabs of a stage view, in order; the first is the default (no hash suffix).

@@ -69,7 +69,7 @@ export function CopyButton({ text, label }: { text: string; label: string }) {
     <button
       type="button"
       onClick={copy}
-      className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-line bg-panel px-3 text-xs font-medium text-ink transition-colors hover:border-ink/30"
+      className="inline-flex min-h-8 items-center gap-1.5 rounded-md border border-line bg-panel px-3 text-xs font-medium text-ink transition-colors hover:border-ink/30"
     >
       {done ? <Check className="h-3.5 w-3.5" aria-hidden /> : <Copy className="h-3.5 w-3.5" aria-hidden />}
       {done ? 'Copied' : label}

@@ -27,7 +27,7 @@ export function unitHref(u: SeenUnit): string {
 }
 
 const BTN =
-  'inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3.5 text-[15px] transition-colors focus-visible:outline-offset-1';
+  'inline-flex min-h-10 items-center gap-1.5 rounded-md border px-3.5 text-[15px] transition-colors focus-visible:outline-offset-1';
 const OFF = 'border-line bg-panel text-ink hover:border-ink/30';
 const ON = 'border-ink bg-ink text-paper';
 
@@ -42,7 +42,7 @@ function Source({ line }: { line: ResolvedLine }) {
   return (
     <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-[14px] text-muted">
       <span>
-        {String(line.stage.index).padStart(2, '0')} {line.stage.title} · {line.unit.label}
+        Chapter {line.stage.index}: {line.stage.title}, {line.unit.label}
         {line.stage.review === 'draft' && <span className="ml-1.5 text-amber-800 dark:text-amber-300">· fact-check pending</span>}
       </span>
       <Link href={unitHref(line.unit)} className="inline-flex min-h-8 items-center gap-0.5 underline-offset-4 hover:text-ink hover:underline">
@@ -90,7 +90,7 @@ function AlsoCovered({ lines, rec }: { lines: ResolvedLine[]; rec: SeenRecord })
         <span key={l.unit.id}>
           {i > 0 && '; '}
           <Link href={unitHref(l.unit)} className="underline underline-offset-2 hover:text-ink">
-            {String(l.stage.index).padStart(2, '0')} {l.stage.title}, {l.unit.label}
+            Chapter {l.stage.index}: {l.stage.title}, {l.unit.label}
           </Link>
         </span>
       ))}
@@ -139,7 +139,7 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
     });
 
   return (
-    <article id={q.id} className="scroll-mt-24 rounded-2xl bg-panel">
+    <article id={q.id} className="scroll-mt-24 rounded-2xl border border-line bg-paper">
       <h3>
         <button
           type="button"
@@ -147,14 +147,13 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
           aria-expanded={open}
           className="flex w-full items-start gap-3 px-4 py-3.5 text-left sm:px-5"
         >
-          <MessageSquareText className="mt-1 h-4 w-4 shrink-0 text-module" aria-hidden />
           <span className="min-w-0 flex-1">
-            <span className="block text-[18px] font-bold leading-snug">{q.ask}</span>
+            <span className="block text-[18px] font-semibold leading-snug">{q.ask}</span>
             {stageOf && (
               <span className="mt-1 block text-[14px] text-muted">
-                {String(stageOf.index).padStart(2, '0')} {stageOf.title}
-                {q.hk && ' · Hong Kong'}
-                {pinned && ' · pinned'}
+                Chapter {stageOf.index}: {stageOf.title}
+                {q.hk && ', Hong Kong'}
+                {pinned && ', pinned'}
               </span>
             )}
           </span>

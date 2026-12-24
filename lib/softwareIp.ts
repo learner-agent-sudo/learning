@@ -3,7 +3,6 @@ import extractsJson from '@/data/software-ip/statute-extracts.json';
 import type { PointSection } from '@/components/ui/Bullets';
 import type { BankingStage, ContractSource, StatuteCite, Strength } from './banking';
 import type { CapAnatomy, Provision, StatuteExtract } from './statute';
-import { TONES, type Tone } from './theme';
 
 export type SwPhase = 'foundations' | 'oss' | 'practice';
 
@@ -122,10 +121,10 @@ export function defineSwTerm(term: string): string | undefined {
   return TERMS[term.toLowerCase()];
 }
 
-export const SW_PHASES: Record<SwPhase, { label: string; tone: Tone }> = {
-  foundations: { label: 'Software IP', tone: TONES.blue },
-  oss: { label: 'Open source licences', tone: TONES.green },
-  practice: { label: 'In practice', tone: TONES.violet },
+export const SW_PHASES: Record<SwPhase, { label: string }> = {
+  foundations: { label: 'Software IP' },
+  oss: { label: 'Open source licences' },
+  practice: { label: 'In practice' },
 };
 
 // Tabs of a stage view, in order; the first is the default (no hash suffix).

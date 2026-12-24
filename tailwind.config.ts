@@ -1,7 +1,7 @@
 import type { Config } from 'tailwindcss';
 
-// Colours that change per module or per stage are CSS variables holding RGB
-// channels, so opacity modifiers (bg-module/10) still work.
+// Colours are CSS variables holding RGB channels, so opacity modifiers
+// (bg-module/10) still work.
 const channel = (name: string) => `rgb(var(${name}) / <alpha-value>)`;
 
 const config: Config = {
@@ -19,20 +19,20 @@ const config: Config = {
         paper: channel('--paper'),
         panel: channel('--panel'),
         line: channel('--line'),
-        // Unfilled stops, bars and segments.
+        // Control borders and unfilled bars.
         off: channel('--off'),
         accent: channel('--accent'),
-        // Text on a solid module/phase/accent fill.
+        // Text on a solid accent fill.
         onaccent: channel('--on-accent'),
         module: channel('--module'),
         phase: channel('--phase'),
-        vol: channel('--vol'),
       },
       fontFamily: {
-        // One family throughout; figures and references are not set apart.
-        sans: ['"IBM Plex Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        serif: ['"IBM Plex Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        mono: ['"IBM Plex Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        // Titles in the serif, everything read or pressed in the sans.
+        display: ['"Source Serif 4"', 'Georgia', 'serif'],
+        sans: ['"Source Sans 3"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        // References and figures are not set apart.
+        mono: ['"Source Sans 3"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       // Small text is a step larger than Tailwind's, for reading on a phone.
       fontSize: {
@@ -40,7 +40,8 @@ const config: Config = {
         sm: ['0.9375rem', { lineHeight: '1.4rem' }],
         base: ['1rem', { lineHeight: '1.5rem' }],
       },
-      borderRadius: { xl: '1rem' },
+      // Near-square corners throughout.
+      borderRadius: { sm: '2px', DEFAULT: '2px', md: '3px', lg: '3px', xl: '4px', '2xl': '4px' },
       boxShadow: {
         card: '0 0 #0000',
         lift: '0 2px 4px rgb(19 26 38 / 0.06), 0 12px 28px -8px rgb(19 26 38 / 0.24)',

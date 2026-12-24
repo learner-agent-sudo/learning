@@ -280,7 +280,7 @@ function ReviewBar({
                 />
                 <span
                   className={
-                    'inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
+                    'inline-flex min-h-11 items-center gap-1.5 rounded-md border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
                     (on ? STATUS[s].on : 'border-line bg-panel text-muted hover:text-ink')
                   }
                 >
@@ -339,7 +339,7 @@ function TermCard({
           <span className="mt-1.5 flex flex-wrap gap-1">
             {pb && (
               <span
-                className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[13px] font-medium ring-1 ${STANCE[pb.stance].chip}`}
+                className={`inline-flex items-center gap-1 rounded-md px-2 py-px text-[13px] font-medium ring-1 ${STANCE[pb.stance].chip}`}
                 title={stanceTitle(pb.stance)}
               >
                 <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${STANCE[pb.stance].dot}`} />
@@ -348,7 +348,7 @@ function TermCard({
             )}
             {term.home && homes && (
               <span
-                className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[13px] font-medium ring-1 ${HOME_TONE[term.home].chip}`}
+                className={`inline-flex items-center gap-1 rounded-md px-2 py-px text-[13px] font-medium ring-1 ${HOME_TONE[term.home].chip}`}
                 title={`Sits in: ${homes[term.home].label}`}
               >
                 <Layers className="h-2.5 w-2.5" aria-hidden />
@@ -356,7 +356,7 @@ function TermCard({
               </span>
             )}
             {term.appliesTo.map((a) => (
-              <span key={a} className="rounded-full bg-ink/[0.06] px-2 py-px text-[13px] font-normal text-muted">
+              <span key={a} className="rounded-md bg-ink/[0.06] px-2 py-px text-[13px] font-normal text-muted">
                 {applies[a] ?? a}
               </span>
             ))}
@@ -629,7 +629,7 @@ export function VendorKit({ kit, stageId }: { kit: Kit; stageId: string }) {
               <button
                 type="button"
                 onClick={exportCsv}
-                className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-md bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90"
               >
                 <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden /> Spreadsheet (.csv)
               </button>
@@ -637,7 +637,7 @@ export function VendorKit({ kit, stageId }: { kit: Kit; stageId: string }) {
                 <button
                   type="button"
                   onClick={exportMd}
-                  className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs font-medium text-ink hover:border-ink/30"
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-md border border-line bg-panel px-3.5 text-xs font-medium text-ink hover:border-ink/30"
                 >
                   <Download className="h-3.5 w-3.5" aria-hidden /> Playbook (.md)
                 </button>
@@ -646,7 +646,7 @@ export function VendorKit({ kit, stageId }: { kit: Kit; stageId: string }) {
                 <button
                   type="button"
                   onClick={clear}
-                  className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs text-ink hover:border-ink/30"
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-md border border-line bg-panel px-3.5 text-xs text-ink hover:border-ink/30"
                 >
                   <RotateCcw className="h-3.5 w-3.5" aria-hidden /> Clear review
                 </button>

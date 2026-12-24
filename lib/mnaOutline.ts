@@ -44,7 +44,7 @@ export const mnaVolumeStage = (s: Stage): VolumeStage => {
       plainStep(`${idBase}-practice`, "The practitioner's view", s.description.practitioner),
     ],
     tabs: [
-      { id: 'essentials', label: 'Read' },
+      { id: 'essentials', label: 'Topics' },
       { id: 'documents', label: 'Documents', count: s.documents.length },
       { id: 'clauses', label: 'Clauses', count: s.clauses.length },
       { id: 'glossary', label: 'Terms' },

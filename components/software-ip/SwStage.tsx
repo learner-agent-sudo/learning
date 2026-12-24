@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { Cpu, Globe2, Landmark, TriangleAlert, Users } from 'lucide-react';
 import { PLACES, SW_STRENGTH_TITLES, swExtract, USC17_ANATOMY, type SwStage as Stage } from '@/lib/softwareIp';
 import { SW_NOTE_CARDS as NOTE_CARDS, swIdBase, swOutline } from '@/lib/softwareIpOutline';
 import { loadSettings, markSeen, SEEN_EVENT } from '@/lib/seen';
@@ -92,13 +91,12 @@ function Elsewhere({ stage, idBase }: { stage: Stage; idBase: string }) {
   return (
     <section>
       <NoteHead
-        icon={Globe2}
         title={NOTE_CARDS.elsewhere.label}
         subtitle={`Where ${placeList(stage.elsewhere.map((e) => PLACES[e.place]))} part from US law`}
       />
       {stage.elsewhere.map((e) => (
         <div key={e.place} id={`${idBase}-${NOTE_CARDS.elsewhere.key}-${e.place.toLowerCase()}`} className="mt-5">
-          <h4 className="mb-2 text-[17px] font-semibold text-phase">{PLACES[e.place]}</h4>
+          <h4 className="mb-2 text-[18px] font-semibold">{PLACES[e.place]}</h4>
           <Points points={e.points} />
         </div>
       ))}
@@ -141,17 +139,16 @@ export function SwTabs({ stage, volumeStage, ctx }: { stage: Stage; volumeStage:
           }}
           notes={
             <>
-              <NoteCard id={`${idBase}-${N.eng.key}`} title={N.eng.label} subtitle="Where the law meets repositories, pipelines and app stores" icon={Cpu} items={stage.itAngle} />
-              <NoteCard id={`${idBase}-${N.bank.key}`} title={N.bank.label} subtitle="What the bank regulators and a bank's own risks add" icon={Landmark} items={stage.virtualBankNotes} />
+              <NoteCard id={`${idBase}-${N.eng.key}`} title={N.eng.label} subtitle="Where the law meets repositories, pipelines and app stores" items={stage.itAngle} />
+              <NoteCard id={`${idBase}-${N.bank.key}`} title={N.bank.label} subtitle="What the bank regulators and a bank's own risks add" items={stage.virtualBankNotes} />
               <NoteCard
                 id={`${idBase}-${N.product.key}`}
                 title={N.product.label}
                 subtitle="What to ask and tell product managers, designers and marketing"
-                icon={Users}
                 items={stage.productNotes ?? []}
               />
               <Elsewhere stage={stage} idBase={idBase} />
-              <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where banks and their counsel get caught" icon={TriangleAlert} items={stage.pitfalls} />
+              <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where banks and their counsel get caught" items={stage.pitfalls} />
             </>
           }
         />

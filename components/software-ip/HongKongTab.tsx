@@ -1,7 +1,6 @@
 'use client';
 
 import type { ReactNode } from 'react';
-import { Landmark } from 'lucide-react';
 import { swExtract, type HongKongBlock } from '@/lib/softwareIp';
 import { SW_HK } from '@/lib/softwareIpOutline';
 import { provisionUnitId } from '@/lib/swUnits';
@@ -54,7 +53,6 @@ export function HongKongTab({ stageId, idBase, hk, steps, askFor, onMark }: Prop
             id={`${idBase}-${SW_HK.bank.key}`}
             title={SW_HK.bank.label}
             subtitle="What the HKMA, the PCPD and a Hong Kong bank's own risks add"
-            icon={Landmark}
             items={hk.bankNotes}
           />
         </div>

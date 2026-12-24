@@ -1,6 +1,5 @@
 'use client';
 
-import { Cpu, Smartphone, TriangleAlert } from 'lucide-react';
 import { BANK_ACT_ANATOMY, CA_STRENGTH_TITLES, caExtract, type CaBankingStage as Stage } from '@/lib/caBanking';
 import { CA_NOTE_CARDS as N, caIdBase, caOutline } from '@/lib/caBankingOutline';
 import { ActAnatomy } from '../ui/ActAnatomy';
@@ -58,9 +57,9 @@ export function CaTabs({ stage, ctx }: { stage: Stage; ctx: TabContext }) {
           }}
           notes={
             <>
-              <NoteCard id={`${idBase}-${N.it.key}`} title={N.it.label} subtitle="Where law meets the stack" icon={Cpu} items={stage.itAngle} />
-              <NoteCard id={`${idBase}-${N.vb.key}`} title={N.vb.label} subtitle="What changes for a bank without branches" icon={Smartphone} items={stage.virtualBankNotes} />
-              <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where banks and their counsel get caught" icon={TriangleAlert} items={stage.pitfalls} />
+              <NoteCard id={`${idBase}-${N.it.key}`} title={N.it.label} subtitle="Where law meets the stack" items={stage.itAngle} />
+              <NoteCard id={`${idBase}-${N.vb.key}`} title={N.vb.label} subtitle="What changes for a bank without branches" items={stage.virtualBankNotes} />
+              <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where banks and their counsel get caught" items={stage.pitfalls} />
             </>
           }
         />

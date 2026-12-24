@@ -45,7 +45,7 @@ export function Figure({ figure }: { figure: FigureData }) {
         {/* Top right: the margin the illustrations leave clear of their content. */}
         <span
           aria-hidden
-          className="absolute right-2 top-2 inline-flex items-center gap-1.5 rounded-full bg-black/60 p-1.5 text-[14px] font-medium text-white/90 transition-colors group-hover:bg-black/80 group-hover:text-white sm:px-2.5 sm:py-1"
+          className="absolute right-2 top-2 inline-flex items-center gap-1.5 rounded-md bg-black/60 p-1.5 text-[14px] font-medium text-white/90 transition-colors group-hover:bg-black/80 group-hover:text-white sm:px-2.5 sm:py-1"
         >
           <Maximize2 className="h-3.5 w-3.5" />
           <span className="hidden sm:inline">Enlarge</span>
@@ -72,7 +72,7 @@ export function Figure({ figure }: { figure: FigureData }) {
             <button
               type="button"
               onClick={close}
-              className="inline-flex min-h-10 items-center gap-1.5 rounded-full px-3 text-sm text-white/85 hover:bg-white/10 hover:text-white"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-md px-3 text-sm text-white/85 hover:bg-white/10 hover:text-white"
             >
               <X className="h-4 w-4" aria-hidden />
               Close

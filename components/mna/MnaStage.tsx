@@ -22,12 +22,12 @@ export function MnaAfter({ stage, first, last }: { stage: Stage; first: boolean;
       {first && <AbbrKey stage={stage} />}
       {last && stage.clauses.length > 0 && (
         <section id={`${mnaIdBase(stage.id)}-know`}>
-          <SectionTitle>Clauses to know at this stage</SectionTitle>
+          <SectionTitle>Clauses to know</SectionTitle>
           <ul className="flex flex-wrap gap-2">
             {stage.clauses.map((c) => (
               <li key={c.id}>
                 {/* A hash link stays on this page; Back returns to this step. */}
-                <a href={`#${stage.id}/clauses/clause-${c.id}`} className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-panel px-3.5 text-[15px] font-medium">
+                <a href={`#${stage.id}/clauses/clause-${c.id}`} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-off px-3.5 text-[15px] font-medium hover:border-ink">
                   <Provenance real={c.provenance === 'cuad'} />
                   {c.category}
                   <ArrowRight className="h-4 w-4 text-muted" aria-hidden />
@@ -68,13 +68,13 @@ export function MnaTabs({ stage, ctx }: { stage: Stage; ctx: TabContext }) {
   return (
     <>
       {tab === 'documents' && (
-        <ul className="grid gap-3 sm:grid-cols-2">
+        <ul className="border-t border-ink">
           {stage.documents.map((d) => (
-            <li key={d.name} className="flex gap-3 rounded-2xl bg-panel px-4 py-3.5">
-              <FileText className="mt-1 h-4 w-4 shrink-0 text-phase" aria-hidden />
+            <li key={d.name} className="flex gap-3.5 border-b border-line py-4">
+              <FileText className="mt-0.5 h-5 w-5 shrink-0 text-muted" strokeWidth={1.75} aria-hidden />
               <div className="min-w-0">
-                <p className="font-semibold leading-snug">{d.name}</p>
-                {d.description && <p className="mt-0.5 text-[15px] text-muted">{d.description}</p>}
+                <p className="text-[17px] font-semibold leading-snug lg:text-[18px]">{d.name}</p>
+                {d.description && <p className="mt-1 max-w-[42rem] text-[16px] leading-normal text-muted">{d.description}</p>}
               </div>
             </li>
           ))}
@@ -87,7 +87,7 @@ export function MnaTabs({ stage, ctx }: { stage: Stage; ctx: TabContext }) {
             <button
               type="button"
               onClick={() => setExpand((e) => ({ open: !e.open, version: e.version + 1 }))}
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 border-line px-3.5 text-[15px] font-semibold"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-off px-3.5 text-[15px] font-semibold"
             >
               {expand.open ? <ChevronsDownUp className="h-4 w-4" aria-hidden /> : <ChevronsUpDown className="h-4 w-4" aria-hidden />}
               {expand.open ? 'Collapse all' : 'Expand all'}

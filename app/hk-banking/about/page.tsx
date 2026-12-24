@@ -1,22 +1,19 @@
 import { CAP155_ANATOMY } from '@/lib/banking';
 import { AboutShell } from '@/components/ui/AboutShell';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 
 export const metadata = {
-  title: 'About — HK Banking Regulation',
+  title: 'Sources and method: Hong Kong banking regulation',
 };
 
 export default function HkBankingAboutPage() {
   return (
     <AboutShell
-      backHref="/hk-banking/"
-      backLabel="Back to banking"
-      kicker="HK banking regulation"
-      title="Sources & method"
-      tone={TONES.forest}
+      course={COURSES.hkBanking}
+      title="Sources and method"
     >
         <p>
-          An eleven-stage path through Hong Kong banking regulation, written for an experienced lawyer with an IT
+          An eleven-chapter path through Hong Kong banking regulation, written for an experienced lawyer with an IT
           background who has just become counsel to a <strong>digital bank</strong> (a licensed bank serving
           customers mainly online; the HKMA called these &ldquo;virtual banks&rdquo; until 25 October 2024) and is
           new to the Banking Ordinance (Cap. 155).
@@ -40,7 +37,7 @@ export default function HkBankingAboutPage() {
             </a>{' '}
             and refreshed weekly. Intellectual property rights in the legislation belong to the Government of
             the HKSAR; it is reproduced here under the DATA.GOV.HK terms with attribution. The extracts are not
-            verified copies under the Legislation Publication Ordinance (Cap. 614) — use HKeL for the
+            verified copies under the Legislation Publication Ordinance (Cap. 614), so use HKeL for the
             authoritative text.
             {CAP155_ANATOMY && ` Banking Ordinance version shown: as at ${CAP155_ANATOMY.versionDate}.`}
           </li>
@@ -53,15 +50,15 @@ export default function HkBankingAboutPage() {
 
         <h2>Method</h2>
         <p>
-          Each stage was drafted from the statute and published regulatory material, then put through an
+          Each chapter was drafted from the statute and published regulatory material, then put through an
           independent adversarial fact-check of every section number, guideline code, date and threshold. Every
           statute citation is then matched automatically against the official text: a citation that does not
           resolve to a provision in force fails the build. References the fact-check could not fully confirm are
-          marked <span className="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">verify</span>.
+          marked <span className="rounded-md bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">verify</span>.
         </p>
         <p>
-          The stage notes are written as bullet points: a short version first, then the detail
-          under headings, one step to a screen. Each point shows its first sentence; the rest opens with a tap. The bullets were converted from the original prose and checked against it so that every
+          The chapter notes are written as bullet points: a short version first, then the detail
+          under headings, one topic to a screen. Each point shows its first sentence; the rest opens with a tap. The bullets were converted from the original prose and checked against it so that every
           reference, figure, date and qualification carried over unchanged. Bold lead-ins, the opening line
           of a section and its &ldquo;Remember&rdquo; line were then added without changing any wording (a script
           compares the text word for word). The small diagrams restate figures that appear in the notes beside
@@ -69,7 +66,7 @@ export default function HkBankingAboutPage() {
         </p>
         <p>
           The concept maps (boxes joined by arrows that name the relationship) were added in October 2026. Each restates,
-          in fewer words, what its stage&apos;s notes already say, and adds no new requirement or reference. An
+          in fewer words, what its chapter&apos;s notes already say, and adds no new requirement or reference. An
           independent check compared every box and arrow with the notes. Dashed boxes mark something proposed, reported
           or not binding. A map simplifies; the notes and the sources behind them govern.
         </p>
@@ -143,20 +140,20 @@ export default function HkBankingAboutPage() {
           site.
         </p>
         <p>
-          The <strong>Digital assets, wallets &amp; P2P</strong> stage (October 2026) was checked differently, because
+          The <strong>Digital assets, wallets &amp; P2P</strong> chapter (October 2026) was checked differently, because
           HKMA, SFC and government websites could not be opened directly while it was written. Statements about
           legislation were checked against the official text of the AMLO, the Stablecoins, Stored Value Facilities,
           Banking, Deposit Protection and Money Lenders Ordinances and the Banking (Capital) Rules, and the Gatecoin
           judgment against its published text. Circulars, consultation papers, press releases and their dates were
           checked through search results showing the official title, date and reference, cross-checked against
           practitioners&apos; summaries, in a second pass dedicated to the items the first check could not confirm.
-          Where a circular&apos;s own text could not be read, the stage says what it is reported to require and gives
+          Where a circular&apos;s own text could not be read, the chapter says what it is reported to require and gives
           no paragraph numbers. Its <strong>Activities</strong> tab takes 19 things a digital bank might want to do,
           from distributing crypto ETFs to funding money lenders, and gives for each the route, what the rules
           require, launch gates to tick and the sources with their legal force.
         </p>
         <p>
-          Four stages (Capital &amp; liquidity; AML, sanctions &amp; fraud; Customers &amp; conduct; Recovery &amp;
+          Four chapters (Capital &amp; liquidity; AML, sanctions &amp; fraud; Customers &amp; conduct; Recovery &amp;
           resolution) have not yet had the independent fact-check because the review run hit a usage limit. They
           carry a notice to that effect until it is done; their statute citations are already matched against the
           official text.

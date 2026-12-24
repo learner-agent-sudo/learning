@@ -190,7 +190,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
               <button
                 type="button"
                 onClick={() => download(`licence-notes-${l.id.toLowerCase()}.md`, notes(kit, l, state.uses), 'text/markdown;charset=utf-8')}
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs font-medium text-ink hover:border-ink/30"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-md border border-line bg-panel px-3.5 text-xs font-medium text-ink hover:border-ink/30"
               >
                 <Download className="h-3.5 w-3.5" aria-hidden /> Notes (.md)
               </button>
@@ -198,7 +198,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
                 <button
                   type="button"
                   onClick={() => update({ uses: [] })}
-                  className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs font-medium text-muted hover:text-ink"
+                  className="inline-flex min-h-11 items-center gap-1.5 rounded-md border border-line bg-panel px-3.5 text-xs font-medium text-muted hover:text-ink"
                 >
                   <RotateCcw className="h-3.5 w-3.5" aria-hidden /> Clear uses
                 </button>
@@ -243,7 +243,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
                   </p>
                   <p className="mt-1 flex flex-wrap gap-1">
                     {d.uses.map((u) => (
-                      <span key={u} className={`${PILL_BASE} ${state.uses.includes(u) ? 'bg-ink text-paper' : 'bg-ink/5 text-ink/60'}`}>
+                      <span key={u} className={`${PILL_BASE} ${state.uses.includes(u) ? 'bg-ink text-paper' : 'bg-ink/5 text-ink/75'}`}>
                         {useLabel(u)}
                       </span>
                     ))}

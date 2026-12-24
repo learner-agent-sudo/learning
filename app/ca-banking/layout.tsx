@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Canadian Banking Regulation — Learning',
+  title: 'Canadian banking regulation | Learning portal',
   description:
     'The Bank Act and OSFI rulebook, with the vendor and third-party contract kit, for counsel at a digital bank in Canada.',
 };

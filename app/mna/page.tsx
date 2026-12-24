@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { MNA_TABS, STAGES as DEAL_STAGES, type DealType } from '@/lib/workflow';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 import { mnaVolumeStage } from '@/lib/mnaOutline';
 import { MNA_ABBR } from '@/lib/abbreviations';
 import { AbbrProvider } from '@/components/AbbrContext';
@@ -27,16 +27,11 @@ export default function Page() {
   return (
     <AbbrProvider value={MNA_ABBR}>
       <Volume
-        module="mna"
-        title="Learning M&A"
-        name="M&A"
-        scope="U.S. private company. Asset Purchase Agreement."
+        course={COURSES.mna}
         standfirst="A deal from first strategy memo to post-closing true-up, with the documents, real contract clauses and jargon at each stage."
-        tone={TONES.navy}
         groups={GROUPS}
         stages={STAGES}
         tabIds={TABS}
-        aboutHref="/mna/about/"
         aboutLabel="Sources and disclaimer"
         controls={<DealTypeSelector dealType={dealType} onChange={setDealType} />}
         footer="Educational visualiser, not legal advice. SPA and merger paths are coming; APA is complete."

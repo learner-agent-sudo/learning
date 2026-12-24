@@ -9,8 +9,8 @@ interface Props {
 
 const OPTIONS: { value: DealType; label: string; disabled: boolean; tooltip: string }[] = [
   { value: 'apa', label: 'APA (Asset)', disabled: false, tooltip: 'Asset Purchase Agreement' },
-  { value: 'spa', label: 'SPA (Stock)', disabled: true, tooltip: 'Stock Purchase Agreement — coming soon' },
-  { value: 'merger', label: 'Merger', disabled: true, tooltip: 'Statutory merger — coming soon' },
+  { value: 'spa', label: 'SPA (Stock)', disabled: true, tooltip: 'Stock Purchase Agreement, coming soon' },
+  { value: 'merger', label: 'Merger', disabled: true, tooltip: 'Statutory merger, coming soon' },
 ];
 
 export function DealTypeSelector({ dealType, onChange }: Props) {
@@ -18,7 +18,7 @@ export function DealTypeSelector({ dealType, onChange }: Props) {
     <div
       role="radiogroup"
       aria-label="Deal type"
-      className="inline-flex rounded-full border border-line bg-panel p-1 text-sm"
+      className="inline-flex rounded-md border border-line bg-panel p-1 text-sm"
     >
       {OPTIONS.map((opt) => {
         const active = opt.value === dealType;
@@ -33,7 +33,7 @@ export function DealTypeSelector({ dealType, onChange }: Props) {
             title={opt.tooltip}
             onClick={() => !opt.disabled && onChange(opt.value)}
             className={
-              'min-h-9 rounded-full px-3.5 py-1.5 transition-colors focus-visible:outline-offset-[-2px] ' +
+              'min-h-9 rounded-md px-3.5 py-1.5 transition-colors focus-visible:outline-offset-[-2px] ' +
               (active
                 ? 'bg-module font-medium text-onaccent'
                 : opt.disabled

@@ -23,7 +23,7 @@ export function ViewTabs<V extends string>({ id, label, view, views, onView }: P
     document.getElementById(`${id}-tab-${next}`)?.focus();
   };
   return (
-    <div role="tablist" aria-label={label} className="mb-4 inline-flex rounded-full border border-line bg-paper p-0.5">
+    <div role="tablist" aria-label={label} className="mb-4 inline-flex rounded-md border border-line bg-paper p-0.5">
       {views.map((v) => {
         const on = v.id === view;
         return (
@@ -38,7 +38,7 @@ export function ViewTabs<V extends string>({ id, label, view, views, onView }: P
             onClick={() => onView(v.id)}
             onKeyDown={onKey}
             className={
-              'min-h-10 rounded-full px-3.5 text-xs font-medium sm:min-h-8 sm:px-3 transition-colors focus-visible:outline-offset-1 ' +
+              'min-h-10 rounded-md px-3.5 text-xs font-medium sm:min-h-8 sm:px-3 transition-colors focus-visible:outline-offset-1 ' +
               (on ? 'bg-ink text-paper' : 'text-muted hover:text-ink')
             }
           >

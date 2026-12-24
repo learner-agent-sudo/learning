@@ -2,7 +2,6 @@ import stagesJson from '@/data/ca-banking/stages.json';
 import extractsJson from '@/data/ca-banking/statute-extracts.json';
 import type { BankingStage, Strength } from './banking';
 import type { CapAnatomy, Provision, StatuteExtract } from './statute';
-import { TONES, type Tone } from './theme';
 
 export type CaPhase = 'orientation' | 'entry' | 'vendors' | 'operate' | 'oversight';
 
@@ -28,12 +27,12 @@ export function defineCaTerm(term: string): string | undefined {
   return TERMS[term.toLowerCase()];
 }
 
-export const CA_PHASES: Record<CaPhase, { label: string; tone: Tone }> = {
-  orientation: { label: 'Orientation', tone: TONES.blue },
-  entry: { label: 'Getting chartered', tone: TONES.violet },
-  vendors: { label: 'Vendors & third parties', tone: TONES.amber },
-  operate: { label: 'Running the bank', tone: TONES.green },
-  oversight: { label: 'Oversight & stress', tone: TONES.plum },
+export const CA_PHASES: Record<CaPhase, { label: string }> = {
+  orientation: { label: 'Orientation' },
+  entry: { label: 'Getting chartered' },
+  vendors: { label: 'Vendors & third parties' },
+  operate: { label: 'Running the bank' },
+  oversight: { label: 'Oversight & stress' },
 };
 
 // Tabs of a stage view, in order; the first is the default (no hash suffix).

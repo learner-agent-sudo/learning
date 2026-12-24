@@ -1,21 +1,18 @@
 import { AboutShell } from '@/components/ui/AboutShell';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 
 export const metadata = {
-  title: 'About — Learning M&A',
+  title: 'Sources and disclaimer: Mergers and acquisitions',
 };
 
 export default function AboutPage() {
   return (
     <AboutShell
-      backHref="/mna/"
-      backLabel="Back to the deal"
-      kicker="Learning M&A"
+      course={COURSES.mna}
       title="About this module"
-      tone={TONES.navy}
     >
         <p>
-          <strong>Learning M&amp;A</strong> is an interactive, browser-based
+          <strong>M&A</strong> is an interactive, browser-based
           walkthrough of a U.S. private-company{' '}
           <strong>Asset Purchase Agreement (APA)</strong> transaction, from
           strategy through post-closing. v1 covers the APA structure only;
@@ -30,7 +27,7 @@ export default function AboutPage() {
         </p>
         <ul>
           <li>
-            <strong>CUAD</strong> — the{' '}
+            <strong>CUAD:</strong> the{' '}
             <a
               className="text-accent hover:underline"
               href="https://www.atticusprojectai.org/cuad"
@@ -43,7 +40,7 @@ export default function AboutPage() {
             by lawyers across 41 clause categories.
           </li>
           <li>
-            <strong>Hand-authored</strong> — illustrative drafting for
+            <strong>Hand-authored:</strong> illustrative drafting for
             APA-specific provisions that CUAD under-represents (purchased
             assets, indemnification mechanics, MAC, working-capital
             adjustment, etc.).
@@ -54,7 +51,7 @@ export default function AboutPage() {
         <p>
           Clause excerpts shown on this site are illustrative, not legal
           advice. CUAD excerpts reflect the contracts that CUAD&apos;s
-          annotators happened to label — not necessarily best-in-class APA
+          annotators happened to label, not necessarily best-in-class APA
           drafting. Hand-authored examples are pedagogical and do not
           substitute for jurisdiction-specific drafting by counsel. Real
           transactions involve client-specific facts and licensed

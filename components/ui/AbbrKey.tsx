@@ -8,8 +8,8 @@ import { useAbbreviations } from '../AbbrContext';
 const PREVIEW = 4;
 
 /**
- * Collapsed list of the abbreviations a stage uses, for readers who land
- * mid-volume. Covers text the inline notes cannot reach, such as diagram
+ * Collapsed list of the abbreviations a chapter uses, for readers who land
+ * mid-course. Covers text the inline notes cannot reach, such as diagram
  * labels.
  */
 export function AbbrKey({ stage, className = '' }: { stage: unknown; className?: string }) {

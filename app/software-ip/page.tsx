@@ -2,7 +2,7 @@
 
 import { SW_PHASES, SW_STAGES, SW_TABS, USC17_ANATOMY, defineSwTerm } from '@/lib/softwareIp';
 import { markForDesk, SwAfter, SwBefore, SwTabs } from '@/components/software-ip/SwStage';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 import { swVolumeStage } from '@/lib/softwareIpOutline';
 import { SW_ABBR } from '@/lib/abbreviations';
 import { AbbrProvider } from '@/components/AbbrContext';
@@ -21,22 +21,17 @@ export default function SoftwareIpPage() {
     <GlossaryProvider value={defineSwTerm}>
       <AbbrProvider value={SW_ABBR}>
         <Volume
-          module="software-ip"
-          title="Open source and software IP"
-          name="Software IP"
-          scope="United States and Hong Kong. Copyright, patents, trade secrets, open source."
+          course={COURSES.softwareIp}
           standfirst={
             <>
               Who owns the bank&apos;s code, what an <em>open source licence</em> asks of it, and how to use, release, buy and defend
-              software, from the seat of counsel at a <em>bank or fintech</em>, with a <em>Hong Kong law</em> tab on every stage and
+              software, from the seat of counsel at a <em>bank or fintech</em>, with a <em>Hong Kong law</em> tab in every chapter and
               notes on the EU, the UK and Canada.
             </>
           }
-          tone={TONES.amber}
           groups={GROUPS}
           stages={STAGES}
           tabIds={TABS}
-          aboutHref="/software-ip/about/"
           desk={{ href: '/software-ip/desk/', label: 'The Desk: interview questions' }}
           art={{ src: '/figures/software-ip/learning-hub', width: 2000, height: 1125 }}
           footer={

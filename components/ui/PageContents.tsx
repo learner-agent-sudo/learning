@@ -16,7 +16,7 @@ interface Props {
 const TOP = 'stage-title';
 
 const BUTTON =
-  'fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-30 inline-flex min-h-11 items-center gap-2 rounded-full border border-line bg-panel/95 px-4 text-sm font-medium text-ink shadow-lift backdrop-blur transition-[opacity,transform] focus-visible:outline-offset-2';
+  'fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-30 inline-flex min-h-11 items-center gap-2 rounded-md border border-line bg-paper/95 px-4 text-sm font-medium text-ink shadow-lift backdrop-blur transition-[opacity,transform] focus-visible:outline-offset-2';
 
 /**
  * Floating "where am I" control for long tabs. With sections it shows the
@@ -86,11 +86,11 @@ export function PageContents({ sections }: Props) {
         aria-labelledby="page-contents-title"
         // A tap on the backdrop lands on the dialog itself and closes it.
         onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
-        className="fixed inset-x-0 bottom-0 top-auto m-0 mx-auto max-h-[75vh] w-full max-w-lg overflow-y-auto rounded-t-2xl bg-panel p-0 text-ink shadow-lift backdrop:bg-black/40 sm:bottom-6 sm:rounded-2xl"
+        className="fixed inset-x-0 bottom-0 top-auto m-0 mx-auto max-h-[75vh] w-full max-w-lg overflow-y-auto rounded-t-2xl bg-paper p-0 text-ink shadow-lift backdrop:bg-black/40 sm:bottom-6 sm:rounded-2xl"
       >
         <div className="px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3">
           <div className="flex items-center justify-between gap-3">
-            <h2 id="page-contents-title" className="px-2 text-[18px] font-bold">
+            <h2 id="page-contents-title" className="px-2 font-display text-[20px] font-semibold">
               On this page
             </h2>
             <button type="button" onClick={() => dialog.current?.close()} className="-mr-1 flex h-11 w-11 items-center justify-center rounded-full">
@@ -110,7 +110,7 @@ export function PageContents({ sections }: Props) {
                   type="button"
                   onClick={() => go(s.id)}
                   aria-current={i === current ? 'location' : undefined}
-                  className={`flex min-h-11 w-full items-center rounded-lg px-2 py-1.5 text-left leading-snug ${i === current ? 'tint font-bold' : ''}`}
+                  className={`flex min-h-11 w-full items-center rounded-lg px-2 py-1.5 text-left leading-snug ${i === current ? 'tint font-semibold' : ''}`}
                 >
                   {s.label}
                 </button>

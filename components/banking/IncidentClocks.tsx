@@ -183,7 +183,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
             <button
               type="button"
               onClick={() => download(`incident-call-sheet-${today()}.md`, callSheet(kit, answers, order), 'text/markdown;charset=utf-8')}
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-panel px-3 text-xs font-medium text-ink hover:border-ink/30"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-md border border-line bg-panel px-3 text-xs font-medium text-ink hover:border-ink/30"
             >
               <Download className="h-3.5 w-3.5" aria-hidden /> Call sheet (.md)
             </button>
@@ -201,7 +201,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
                 </h4>
                 <span className="flex gap-1.5">
                   {t.verify && (
-                    <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[13px] font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">
+                    <span className="rounded-md bg-amber-100 px-2 py-0.5 text-[13px] font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">
                       verify
                     </span>
                   )}

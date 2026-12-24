@@ -75,8 +75,8 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
   return (
     <>
       <div className="mb-4 flex items-center gap-4">
-        <div className="h-2 flex-1 overflow-hidden rounded-full bg-line">
-          <span className="block h-full rounded-full bg-phase transition-all duration-500" style={{ width: `${pct}%` }} />
+        <div className="h-[3px] flex-1 bg-line">
+          <span className="block h-full bg-phase transition-all duration-500" style={{ width: `${pct}%` }} />
         </div>
         <span className="font-mono text-xs text-muted">
           {done}/{items.length} done
@@ -96,21 +96,21 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
           <button
             type="button"
             onClick={exportMd}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 border-line px-3 text-[15px] font-medium text-ink"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-off px-3 text-[15px] font-medium text-ink"
           >
             <Download className="h-3.5 w-3.5" aria-hidden /> Markdown
           </button>
           <button
             type="button"
             onClick={exportCsv}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 border-line px-3 text-[15px] font-medium text-ink"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-off px-3 text-[15px] font-medium text-ink"
           >
             <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden /> Spreadsheet
           </button>
         </div>
       </div>
 
-      <ul className="space-y-2">
+      <ul className="border-t border-line">
         {shown.map(({ item, i }) => {
           const on = ticks[i] ?? false;
           const note = notes[i] ?? '';
@@ -119,15 +119,12 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
           return (
             <li
               key={`${i}-${item.slice(0, 24)}`}
-              className={
-                'rounded-2xl ' +
-                (on ? 'tint' : 'bg-panel')
-              }
+              className="border-b border-line"
             >
               <div className="flex items-start">
                 <label
                   className={
-                    'flex min-w-0 flex-1 cursor-pointer items-start gap-3.5 rounded-xl px-4 py-3 leading-normal has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-phase ' +
+                    'flex min-w-0 flex-1 cursor-pointer items-start gap-3.5 py-3.5 text-[17px] leading-normal has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-phase ' +
                     (on ? 'text-ink/70' : '')
                   }
                 >
@@ -135,8 +132,8 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
                   <span
                     aria-hidden
                     className={
-                      'mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border-[1.5px] transition-colors ' +
-                      (on ? 'border-phase bg-phase text-onaccent' : 'border-ink/60 bg-panel')
+                      'mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors ' +
+                      (on ? 'border-phase bg-phase text-onaccent' : 'border-muted bg-paper')
                     }
                   >
                     {on && <Check className="h-3.5 w-3.5" strokeWidth={3} />}
@@ -163,7 +160,7 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
                 )}
               </div>
               {notesKey && open && (
-                <div id={noteId} className="px-4 pb-3">
+                <div id={noteId} className="pb-4 pl-[2.125rem]">
                   <label className="block">
                     <span className="sr-only">Note on item {i + 1}</span>
                     <textarea
@@ -178,7 +175,7 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
                 </div>
               )}
               {notesKey && !open && note.trim() && (
-                <p id={noteId} className="whitespace-pre-wrap px-4 pb-3 pl-[3.25rem] text-[15px] leading-snug text-ink/70">
+                <p id={noteId} className="whitespace-pre-wrap pb-4 pl-[2.125rem] text-[15px] leading-snug text-ink/70">
                   {note}
                 </p>
               )}

@@ -2,53 +2,39 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Theme colours as RGB channels (see tailwind.config.ts). */
+/* Theme colours as RGB channels (see tailwind.config.ts). One accent for the
+   whole site; `module` and `phase` are its older names in the components. */
 :root {
   color-scheme: light;
-  --ink: 19 26 38;
-  --muted: 86 96 114;
-  --paper: 239 242 246;
-  --panel: 255 255 255;
-  --line: 217 223 231;
-  --off: 203 210 220;
-  --accent: 35 70 140;
+  --ink: 21 27 36;
+  --muted: 88 97 111;
+  --paper: 255 255 255;
+  --panel: 245 247 250;
+  --line: 221 226 233;
+  --off: 190 198 209;
+  --accent: 24 72 133;
   --on-accent: 255 255 255;
-  /* Defaults; volumes override these. */
-  --module: 35 70 140;
-  --phase: 35 70 140;
-  --vol: 35 70 140;
+  --module: var(--accent);
+  --phase: var(--accent);
+  --masthead: 15 35 64;
 }
 
 .dark {
   color-scheme: dark;
-  --ink: 238 241 245;
-  --muted: 169 179 194;
-  --paper: 16 21 30;
-  --panel: 27 35 48;
-  --line: 49 59 75;
-  --off: 65 76 94;
-  --accent: 147 180 238;
-  --on-accent: 23 17 12;
-  --module: 147 180 238;
-  --phase: 147 180 238;
-  --vol: 147 180 238;
-}
-
-/* Volume colours are set inline with a light value and a lighter `-d` twin
-   for dark mode; !important lets the stylesheet beat the inline light value. */
-.dark [style*='--module-d'] {
-  --module: var(--module-d) !important;
-}
-.dark [style*='--phase-d'] {
-  --phase: var(--phase-d) !important;
-}
-.dark [style*='--vol-d'] {
-  --vol: var(--vol-d) !important;
+  --ink: 233 237 243;
+  --muted: 163 173 188;
+  --paper: 17 21 28;
+  --panel: 26 32 42;
+  --line: 48 57 71;
+  --off: 82 94 113;
+  --accent: 150 188 240;
+  --on-accent: 13 24 42;
+  --masthead: 21 32 52;
 }
 
 html {
   -webkit-text-size-adjust: 100%;
-  /* Keep focused content clear of the bar at the top of a stage. */
+  /* Keep focused content clear of the bar at the top of a chapter. */
   scroll-padding-top: 4.75rem;
   scroll-padding-bottom: 6.5rem;
 }
@@ -64,6 +50,15 @@ body {
   @apply bg-paper font-sans text-ink antialiased;
   font-size: 16px;
   line-height: 1.5;
+  /* Source Sans is drawn small; this brings it to the size the layout expects. */
+  font-size-adjust: 0.515;
+}
+
+button,
+input,
+select,
+textarea {
+  font-size-adjust: inherit;
 }
 
 /* The page is built without knowing what this browser has read. When it has
@@ -85,24 +80,30 @@ html[data-wait] [data-boot] {
 }
 
 :focus-visible {
-  outline: 3px solid rgb(var(--module));
+  outline: 2px solid rgb(var(--module));
   outline-offset: 2px;
-  border-radius: 4px;
+  border-radius: 2px;
 }
 
 @layer components {
+  /* The band at the top of a page. Everything on it is white, focus ring included. */
+  .masthead {
+    --module: 255 255 255;
+    background: rgb(var(--masthead));
+    color: #fff;
+  }
   /* Small label above a title. */
   .kicker {
     @apply text-[15px] font-medium text-muted;
   }
-  /* A wash of the volume's colour over a card. */
+  /* A wash of the accent over a card. */
   .tint {
-    background: linear-gradient(rgb(var(--phase) / 0.12), rgb(var(--phase) / 0.12)) rgb(var(--panel));
+    background: linear-gradient(rgb(var(--phase) / 0.07), rgb(var(--phase) / 0.07)) rgb(var(--paper));
   }
   /* The highlighter: only ever for text that changed since it was read. */
   .changed {
-    background: #ffe27a;
-    color: #131a26;
+    background: #ffeba0;
+    color: #151b24;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
   }

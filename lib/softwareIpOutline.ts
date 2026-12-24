@@ -19,7 +19,7 @@ export const SW_NOTE_CARDS = {
 // The Hong Kong tab's blocks; sections are `${idBase}-hk-s1` and so on.
 export const SW_HK = {
   prefix: 'hk',
-  key: { key: 'hk-key', label: 'Hong Kong in 30 seconds' },
+  key: { key: 'hk-key', label: 'Hong Kong: the short version' },
   provisions: { key: 'hk-provisions', label: 'Hong Kong provisions' },
   bank: { key: 'hk-bank', label: 'For a Hong Kong bank' },
 } as const;

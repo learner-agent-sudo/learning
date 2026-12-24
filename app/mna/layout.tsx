@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Learning M&A — APA Workflow',
+  title: 'Mergers and acquisitions | Learning portal',
   description:
     'Interactive walkthrough of a U.S. private-company Asset Purchase Agreement.',
 };

@@ -2,7 +2,7 @@
 
 import { BANKING_STAGES, BANKING_TABS, CAP155_ANATOMY, PHASES, defineBankingTerm } from '@/lib/banking';
 import { BankingAfter, BankingBefore, BankingTabs } from '@/components/banking/BankingStage';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 import { bankingVolumeStage } from '@/lib/bankingOutline';
 import { REGULATION_ABBR } from '@/lib/abbreviations';
 import { AbbrProvider } from '@/components/AbbrContext';
@@ -21,21 +21,16 @@ export default function HkBankingPage() {
     <GlossaryProvider value={defineBankingTerm}>
       <AbbrProvider value={REGULATION_ABBR}>
         <Volume
-          module="hk-banking"
-          title="HK banking regulation"
-          name="HK banking"
-          scope="Hong Kong. Banking Ordinance (Cap. 155). HKMA."
+          course={COURSES.hkBanking}
           standfirst={
             <>
               The rulebook from the seat of counsel at a <em>digital bank</em>: what the law says, how the HKMA applies it, and what
               you do about it.
             </>
           }
-          tone={TONES.forest}
           groups={GROUPS}
           stages={STAGES}
           tabIds={TABS}
-          aboutHref="/hk-banking/about/"
           footer={
             <>
               Study material, not legal advice. &ldquo;Digital bank&rdquo; is the HKMA&apos;s term since 25 October 2024 for what

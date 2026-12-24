@@ -1,4 +1,3 @@
-import { Cpu, Landmark, TriangleAlert } from 'lucide-react';
 import { CAP41_ANATOMY, deeperLinks, insuranceExtract, type InsuranceStage as Stage } from '@/lib/insurance';
 import { INS_NOTE_CARDS, insIdBase, insuranceOutline } from '@/lib/insuranceOutline';
 import { ActivityKit } from '../banking/ActivityKit';
@@ -54,9 +53,9 @@ export function InsuranceTabs({ stage, ctx }: { stage: Stage; ctx: TabContext })
       }}
       notes={
         <>
-          <NoteCard id={`${idBase}-${N.it.key}`} title={N.it.label} subtitle="Where law meets the stack" icon={Cpu} items={stage.itAngle} />
-          <NoteCard id={`${idBase}-${N.bank.key}`} title={N.bank.label} subtitle="What changes when a bank is the intermediary" icon={Landmark} items={stage.bankNotes} />
-          <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where firms and their counsel get caught" icon={TriangleAlert} items={stage.pitfalls} />
+          <NoteCard id={`${idBase}-${N.it.key}`} title={N.it.label} subtitle="Where law meets the stack" items={stage.itAngle} />
+          <NoteCard id={`${idBase}-${N.bank.key}`} title={N.bank.label} subtitle="What changes when a bank is the intermediary" items={stage.bankNotes} />
+          <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where firms and their counsel get caught" items={stage.pitfalls} />
         </>
       }
     />

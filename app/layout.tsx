@@ -1,24 +1,25 @@
 import type { Metadata, Viewport } from 'next';
-import '@fontsource/ibm-plex-sans/400.css';
-import '@fontsource/ibm-plex-sans/400-italic.css';
-import '@fontsource/ibm-plex-sans/500.css';
-import '@fontsource/ibm-plex-sans/600.css';
-import '@fontsource/ibm-plex-sans/700.css';
+import '@fontsource/source-sans-3/400.css';
+import '@fontsource/source-sans-3/400-italic.css';
+import '@fontsource/source-sans-3/500.css';
+import '@fontsource/source-sans-3/600.css';
+import '@fontsource/source-sans-3/700.css';
+import '@fontsource/source-serif-4/400.css';
+import '@fontsource/source-serif-4/600.css';
 import './globals.css';
 import { THEME_SCRIPT } from '@/lib/themeScript';
 
 export const metadata: Metadata = {
-  title: 'Learning',
-  description:
-    'Personal study site: M&A, privacy, and Hong Kong financial regulation.',
+  title: 'Learning portal',
+  description: 'Courses in financial regulation, corporate and technology law.',
   // Added to an iPhone home screen, it opens full screen like an app.
-  appleWebApp: { capable: true, title: 'Learning', statusBarStyle: 'default' },
+  appleWebApp: { capable: true, title: 'Learning', statusBarStyle: 'black-translucent' },
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#eff2f6' },
-    { media: '(prefers-color-scheme: dark)', color: '#10151e' },
+    { media: '(prefers-color-scheme: light)', color: '#0f2340' },
+    { media: '(prefers-color-scheme: dark)', color: '#152034' },
   ],
 };
 

@@ -1,4 +1,3 @@
-import { Cpu, Landmark, TriangleAlert } from 'lucide-react';
 import { CAP571_ANATOMY, deeperLinks, sfoExtract, type SecuritiesStage as Stage } from '@/lib/securities';
 import { SEC_NOTE_CARDS, secIdBase, securitiesOutline } from '@/lib/securitiesOutline';
 import { ActivityKit } from '../banking/ActivityKit';
@@ -54,9 +53,9 @@ export function SecuritiesTabs({ stage, ctx }: { stage: Stage; ctx: TabContext }
       }}
       notes={
         <>
-          <NoteCard id={`${idBase}-${N.it.key}`} title={N.it.label} subtitle="Where law meets the stack" icon={Cpu} items={stage.itAngle} />
-          <NoteCard id={`${idBase}-${N.bank.key}`} title={N.bank.label} subtitle="What changes for a registered institution" icon={Landmark} items={stage.bankNotes} />
-          <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where firms and their counsel get caught" icon={TriangleAlert} items={stage.pitfalls} />
+          <NoteCard id={`${idBase}-${N.it.key}`} title={N.it.label} subtitle="Where law meets the stack" items={stage.itAngle} />
+          <NoteCard id={`${idBase}-${N.bank.key}`} title={N.bank.label} subtitle="What changes for a registered institution" items={stage.bankNotes} />
+          <NoteCard id={`${idBase}-${N.pitfalls.key}`} title={N.pitfalls.label} subtitle="Where firms and their counsel get caught" items={stage.pitfalls} />
         </>
       }
     />

@@ -193,7 +193,7 @@ function DueDiligenceList({
                 {area.tier === 'material' && (
                   <span
                     className={
-                      'rounded-full px-2 py-0.5 text-[13px] font-medium ' +
+                      'rounded-md px-2 py-0.5 text-[13px] font-medium ' +
                       (optional ? 'bg-ink/[0.06] text-muted' : 'bg-rose-50 text-rose-800 dark:bg-rose-400/15 dark:text-rose-200')
                     }
                   >
@@ -310,7 +310,7 @@ export function MaterialityTool({ kit }: { kit: MaterialityKit }) {
             <button
               type="button"
               onClick={() => window.confirm('Clear the answers, the due-diligence ticks and the arrangement name?') && update(EMPTY)}
-              className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs text-ink hover:border-ink/30"
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-md border border-line bg-panel px-3.5 text-xs text-ink hover:border-ink/30"
             >
               <RotateCcw className="h-3.5 w-3.5" aria-hidden /> Start again
             </button>
@@ -372,7 +372,7 @@ export function MaterialityTool({ kit }: { kit: MaterialityKit }) {
                       'text/markdown;charset=utf-8'
                     )
                   }
-                  className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90"
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-md bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90"
                 >
                   <Download className="h-3.5 w-3.5" aria-hidden /> Assessment note (.md)
                 </button>

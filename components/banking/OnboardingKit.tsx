@@ -125,7 +125,7 @@ function StepCard({
                 <span
                   key={o}
                   className={
-                    'rounded-full px-2 py-px text-[13px] ' +
+                    'rounded-md px-2 py-px text-[13px] ' +
                     (i === 0 ? 'bg-ink/[0.09] font-medium text-ink/80' : 'bg-ink/[0.05] font-normal text-muted')
                   }
                   title={i === 0 ? 'Leads' : 'Involved'}
@@ -186,7 +186,7 @@ function StepCard({
                     key={t}
                     type="button"
                     onClick={() => onClause(t)}
-                    className="inline-flex min-h-11 items-center gap-1 rounded-full border border-line bg-paper px-3 text-left text-xs font-medium text-ink transition-colors hover:border-ink/30"
+                    className="inline-flex min-h-11 items-center gap-1 rounded-md border border-line bg-paper px-3 text-left text-xs font-medium text-ink transition-colors hover:border-ink/30"
                   >
                     {terms[t].title}
                     <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden />
@@ -196,7 +196,7 @@ function StepCard({
                   <button
                     type="button"
                     onClick={() => onTab(item.tab!)}
-                    className="inline-flex min-h-11 items-center gap-1 rounded-full border border-phase/50 bg-paper px-3 text-xs font-medium text-ink transition-colors hover:border-phase"
+                    className="inline-flex min-h-11 items-center gap-1 rounded-md border border-phase/50 bg-paper px-3 text-xs font-medium text-ink transition-colors hover:border-phase"
                   >
                     {TOOL_LABEL[item.tab]}
                     <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden />
@@ -229,7 +229,7 @@ function StepCard({
                       />
                       <span
                         className={
-                          'inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
+                          'inline-flex min-h-11 items-center gap-1.5 rounded-md border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
                           (on ? STATUS[s].on : 'border-line bg-panel text-muted hover:text-ink')
                         }
                       >

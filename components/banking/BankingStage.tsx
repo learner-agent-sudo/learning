@@ -1,4 +1,3 @@
-import { Cpu, Smartphone, TriangleAlert } from 'lucide-react';
 import { CAP155_ANATOMY, statuteExtract, type BankingStage as Stage } from '@/lib/banking';
 import { NOTE_CARDS, bankIdBase, bankingOutline } from '@/lib/bankingOutline';
 import { ActAnatomy } from '../ui/ActAnatomy';
@@ -44,19 +43,17 @@ export function BankingTabs({ stage, ctx }: { stage: Stage; ctx: TabContext }) {
       }}
       notes={
         <>
-          <NoteCard id={`${idBase}-${NOTE_CARDS.it.key}`} title={NOTE_CARDS.it.label} subtitle="Where law meets the stack" icon={Cpu} items={stage.itAngle} />
+          <NoteCard id={`${idBase}-${NOTE_CARDS.it.key}`} title={NOTE_CARDS.it.label} subtitle="Where law meets the stack" items={stage.itAngle} />
           <NoteCard
             id={`${idBase}-${NOTE_CARDS.vb.key}`}
             title={NOTE_CARDS.vb.label}
             subtitle="What changes for a bank without branches"
-            icon={Smartphone}
             items={stage.virtualBankNotes}
           />
           <NoteCard
             id={`${idBase}-${NOTE_CARDS.pitfalls.key}`}
             title={NOTE_CARDS.pitfalls.label}
             subtitle="Where banks and their counsel get caught"
-            icon={TriangleAlert}
             items={stage.pitfalls}
           />
         </>

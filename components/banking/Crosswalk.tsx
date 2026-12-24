@@ -82,7 +82,7 @@ export function Crosswalk({ data, titles }: { data: Data; titles: Record<string,
         {shown.map((r, i) => (
           <li key={`${r.hk ?? ''}-${r.term ?? ''}-${i}`} className="px-4 py-3">
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
-              <span className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[13px] font-medium ring-1 ${CHANGE[r.change].chip}`} title={CHANGE[r.change].title}>
+              <span className={`inline-flex items-center gap-1 rounded-md px-2 py-px text-[13px] font-medium ring-1 ${CHANGE[r.change].chip}`} title={CHANGE[r.change].title}>
                 <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${CHANGE[r.change].dot}`} />
                 {CHANGE[r.change].label}
               </span>

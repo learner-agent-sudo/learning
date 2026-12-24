@@ -30,7 +30,7 @@ export function StatuteText({ extract, open }: { extract: StatuteExtract; open?:
           <span className="font-semibold">
             {extract.capTitle}, {extract.label}
           </span>
-          {extract.heading && <span className="text-muted"> — {extract.heading}</span>}
+          {extract.heading && <span className="text-muted">: {extract.heading}</span>}
           {extract.part && <div className="mt-0.5 text-muted">{extract.part}</div>}
         </div>
         {/* Phones: the opened text simply runs on, with no scroll box inside the page. Wider

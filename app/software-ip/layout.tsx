@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Open Source & Software IP — Learning',
+  title: 'Open source and software IP | Learning portal',
   description:
     'US copyright, patents, trade secrets, trademarks and open source licences for counsel at a bank or fintech, with a licence finder and checklists.',
 };

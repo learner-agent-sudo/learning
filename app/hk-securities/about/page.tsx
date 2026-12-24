@@ -1,36 +1,33 @@
 import { CAP571_ANATOMY } from '@/lib/securities';
 import { AboutShell } from '@/components/ui/AboutShell';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 
 export const metadata = {
-  title: 'About — HK Securities Regulation',
+  title: 'Sources and method: Hong Kong securities regulation',
 };
 
 export default function HkSecuritiesAboutPage() {
   return (
     <AboutShell
-      backHref="/hk-securities/"
-      backLabel="Back to securities"
-      kicker="HK securities regulation"
-      title="Sources & method"
-      tone={TONES.plum}
+      course={COURSES.hkSecurities}
+      title="Sources and method"
     >
         <p>
-          A sixteen-stage path through the Securities and Futures Ordinance (Cap. 571), written for the same reader as
-          the banking volume: an experienced lawyer with an IT background who is counsel to a Hong Kong{' '}
+          A sixteen-chapter path through the Securities and Futures Ordinance (Cap. 571), written for the same reader as
+          the banking course: an experienced lawyer with an IT background who is counsel to a Hong Kong{' '}
           <strong>digital bank</strong>. A bank cannot hold an SFC licence; it deals in and advises on securities as a{' '}
-          <strong>registered institution</strong>, with the HKMA as its day-to-day supervisor. The stages explain the
+          <strong>registered institution</strong>, with the HKMA as its day-to-day supervisor. The chapters explain the
           regime as it applies to every intermediary, and each adds notes on what changes when the firm is a bank.
         </p>
         <p>
-          Stages 3 to 6, <em>The virtual bank&apos;s route</em>, start from the bank&apos;s product decisions: what the
+          Chapters 3 to 6, <em>The virtual bank&apos;s route</em>, start from the bank&apos;s product decisions: what the
           SFC&apos;s role is when a virtual bank adds share trading, wealth management or crypto trading to its app, and
-          where the HKMA, the Insurance Authority and the MPFA come in. Each ends with links to the stages that cover
+          where the HKMA, the Insurance Authority and the MPFA come in. Each ends with links to the chapters that cover
           its points in depth.
         </p>
         <p>
-          Abbreviations are explained where they appear, so a stage can be read on its own and in any order. The first
-          use in each bullet has a dotted underline; tap or hover it for the full name. Each stage also lists its
+          Abbreviations are explained where they appear, so a chapter can be read on its own and in any order. The first
+          use in each bullet has a dotted underline; tap or hover it for the full name. Each chapter also lists its
           abbreviations under its title.
         </p>
 
@@ -54,7 +51,7 @@ export default function HkSecuritiesAboutPage() {
             information and stock market listing) and, for prospectuses, the Companies (Winding Up and Miscellaneous
             Provisions) Ordinance (Cap. 32). Intellectual property rights in the legislation belong to the Government of
             the HKSAR; it is reproduced here under the DATA.GOV.HK terms with attribution. The extracts are not verified
-            copies under the Legislation Publication Ordinance (Cap. 614) — use HKeL for the authoritative text.
+            copies under the Legislation Publication Ordinance (Cap. 614), so use HKeL for the authoritative text.
             {CAP571_ANATOMY && ` Securities and Futures Ordinance version shown: as at ${CAP571_ANATOMY.versionDate}.`}
           </li>
           <li>
@@ -66,32 +63,32 @@ export default function HkSecuritiesAboutPage() {
 
         <h2>Method</h2>
         <p>
-          Each stage was drafted from the official text of the Ordinance and its rules and from published SFC, HKMA and
+          Each chapter was drafted from the official text of the Ordinance and its rules and from published SFC, HKMA and
           HKEX material, then reviewed against the statute text section by section. An independent adversarial
           fact-check then tested every section number, date, threshold and penalty, and an editorial pass corrected or
           removed anything the checks could not support. Every statute citation is also matched automatically against
           the official text: a citation that does not resolve to a provision in force fails the build.
         </p>
         <p>
-          SFC, HKMA and HKEX websites could not be opened directly while the stages were written (October 2026).
+          SFC, HKMA and HKEX websites could not be opened directly while the chapters were written (October 2026).
           Statements about codes, guidelines and circulars were therefore checked through search results showing the
           official title and date, cross-checked against practitioners&apos; summaries. Where a document&apos;s own text
-          could not be read, the stage says what it is reported to require and gives no more detail than those sources
+          could not be read, the chapter says what it is reported to require and gives no more detail than those sources
           confirm; its card is marked{' '}
-          <span className="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">verify</span>.
-          Dates of the virtual-asset circulars match the banking volume&apos;s Digital assets stage.
+          <span className="rounded-md bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">verify</span>.
+          Dates of the virtual-asset circulars match the banking course&apos;s Digital assets chapter.
         </p>
         <p>
-          The notes follow the banking volume&apos;s format: one step to a screen, the short version first, small diagrams that restate figures in the notes, and a concept map per stage (boxes joined by arrows
+          The notes follow the banking course&apos;s format: one topic to a screen, the short version first, small diagrams that restate figures in the notes, and a concept map per chapter (boxes joined by arrows
           that name the relationship). A map simplifies; the notes and the sources behind them govern. Dashed boxes mark
           something proposed or not binding.
         </p>
         <p>
-          Stages 4 (share trading) and 5 (wealth management) gained a <strong>Launch kit</strong> in November 2026,
+          Chapters 4 (share trading) and 5 (wealth management) gained a <strong>Launch kit</strong> in November 2026,
           written for Legal at a digital bank adding these services to its app: the legal route from the business
           decision to go-live, Legal&apos;s workplan by workstream, and 24 activity cards, each giving the route, what the
           rules require, the gates to confirm before launch, the traps and the sources with their legal force. Low-cost
-          drafting agents wrote the kits from this volume&apos;s fact-checked stages and the official statute text;
+          drafting agents wrote the kits from this course&apos;s fact-checked chapters and the official statute text;
           separate checkers then tested every statement, a critic looked for contradictions and gaps across both kits,
           and each finding was reviewed against the sources before it was accepted or rejected. Statements resting on
           circulars or guidelines whose text could not be opened here say so (&ldquo;reported; check&rdquo;). The

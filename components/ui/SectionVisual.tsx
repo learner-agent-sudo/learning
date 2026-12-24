@@ -68,7 +68,7 @@ function Stack({ items }: { items: VisualItem[] }) {
             <span className={it.soft ? 'text-ink' : 'font-semibold'}>{it.label}</span>
             {it.note && <span className="block text-[14px] text-ink">{it.note}</span>}
           </span>
-          {it.value && <span className="text-[18px] font-bold text-phase">{it.value}</span>}
+          {it.value && <span className="text-[18px] font-semibold text-phase">{it.value}</span>}
         </li>
       ))}
     </ol>
@@ -82,7 +82,7 @@ function Compare({ items }: { items: VisualItem[] }) {
       {items.map((it) => (
         <li key={it.label} className="rounded-xl bg-paper px-3.5 py-3">
           <p className="text-[14px] font-semibold text-phase">{it.label}</p>
-          {it.value && <p className="mt-1 text-[20px] font-bold leading-tight">{it.value}</p>}
+          {it.value && <p className="mt-1 text-[20px] font-semibold leading-tight">{it.value}</p>}
           {it.note && <p className="mt-1 text-[15px] leading-snug text-muted">{it.note}</p>}
         </li>
       ))}
@@ -128,7 +128,7 @@ function Timeline({ items }: { items: VisualItem[] }) {
             <Clock className="h-3.5 w-3.5" aria-hidden />
           </span>
           <div className="min-w-0 sm:mt-2">
-            <p className="text-[20px] font-bold leading-tight text-phase">{it.value}</p>
+            <p className="text-[20px] font-semibold leading-tight text-phase">{it.value}</p>
             <p className="text-[15px] font-semibold leading-snug">{it.label}</p>
             {it.note && <p className="text-[14px] leading-snug text-muted">{it.note}</p>}
           </div>

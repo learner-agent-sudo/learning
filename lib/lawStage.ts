@@ -34,7 +34,7 @@ export function lawStage(s: LawStage, idBase: string, tools: VolumeTab[] = [], e
     steps: stageSteps(idBase, s),
     extra,
     tabs: [
-      { id: 'essentials', label: 'Read' },
+      { id: 'essentials', label: 'Topics' },
       { id: 'provisions', label: 'Law', count: s.provisions.length },
       ...tools,
       { id: 'checklist', label: 'Checklist', count: s.checklist.length },

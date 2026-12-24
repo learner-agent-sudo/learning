@@ -35,7 +35,7 @@ export function ActAnatomy({ anatomy, name }: { anatomy: CapAnatomy | null; name
         <ul className="mt-1.5 space-y-1 text-sm">
           {anatomy.schedules.map((s) => (
             <li key={s.num}>
-              <span className="font-mono text-xs font-medium text-phase">{s.num}</span> — {s.heading}
+              <span className="font-mono text-xs font-medium text-phase">{s.num}</span>: {s.heading}
             </li>
           ))}
         </ul>

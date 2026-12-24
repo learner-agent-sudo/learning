@@ -5,7 +5,6 @@ import type { DeeperLink } from '@/components/ui/GoDeeper';
 import type { SectionVisualData } from '@/components/ui/SectionVisual';
 import type { ActivityKit } from './banking';
 import type { CapAnatomy, Provision, StatuteExtract } from './statute';
-import { TONES, type Tone } from './theme';
 
 export type InsurancePhase = 'orientation' | 'bank' | 'entry' | 'business' | 'oversight';
 
@@ -44,13 +43,13 @@ export const CAP41_ANATOMY = extractsJson.anatomy as CapAnatomy | null;
 const BY_ID = Object.fromEntries(INSURANCE_STAGES.map((s) => [s.id, s]));
 
 const VOLUME_OF = (href: string) =>
-  href.startsWith('/hk-banking') ? 'Banking volume' : href.startsWith('/hk-securities') ? 'Securities volume' : 'Elsewhere';
+  href.startsWith('/hk-banking') ? 'Banking course' : href.startsWith('/hk-securities') ? 'Securities course' : 'Elsewhere';
 
 /** A stage's related links, resolved to titles and hrefs. */
 export function deeperLinks(stage: InsuranceStage): DeeperLink[] {
   return (stage.related ?? []).flatMap((r) => {
     const target = r.stage ? BY_ID[r.stage] : undefined;
-    if (target) return [{ href: `#${target.id}`, title: target.title, where: `Stage ${target.index}`, why: r.why }];
+    if (target) return [{ href: `#${target.id}`, title: target.title, where: `Chapter ${target.index}`, why: r.why }];
     if (r.href && r.label) return [{ href: r.href, title: r.label, where: VOLUME_OF(r.href), why: r.why }];
     return [];
   });
@@ -69,12 +68,12 @@ export function defineInsuranceTerm(term: string): string | undefined {
   return TERMS[term.toLowerCase()];
 }
 
-export const INSURANCE_PHASES: Record<InsurancePhase, { label: string; tone: Tone }> = {
-  orientation: { label: 'Orientation', tone: TONES.blue },
-  bank: { label: "The digital bank's route", tone: TONES.teal },
-  entry: { label: 'Insurers & licences', tone: TONES.violet },
-  business: { label: 'Selling the business', tone: TONES.green },
-  oversight: { label: 'Oversight & redress', tone: TONES.brick },
+export const INSURANCE_PHASES: Record<InsurancePhase, { label: string }> = {
+  orientation: { label: 'Orientation' },
+  bank: { label: "The digital bank's route" },
+  entry: { label: 'Insurers & licences' },
+  business: { label: 'Selling the business' },
+  oversight: { label: 'Oversight & redress' },
 };
 
 // Tabs of a stage view, in order; the first is the default (no hash suffix).

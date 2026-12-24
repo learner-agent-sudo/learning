@@ -80,7 +80,7 @@ export function swUnits(stage: SwStage): SeenUnit[] {
   const s = stage.id;
   const units: SeenUnit[] = [
     makeUnit(headUnitId(s), s, 'essentials', 'Summary', [stage.oneLiner]),
-    makeUnit(`${b}-key`, s, 'essentials', 'In 30 seconds', stage.keyPoints),
+    makeUnit(`${b}-key`, s, 'essentials', 'The short version', stage.keyPoints),
     ...stage.deepDive.map((d, i) =>
       makeUnit(`${b}-s${i + 1}`, s, 'essentials', `§${i + 1} ${d.heading}`, [d.heading, d.lede, ...d.points, d.takeaway])
     ),

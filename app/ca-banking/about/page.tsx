@@ -1,39 +1,36 @@
 import { BANK_ACT_ANATOMY } from '@/lib/caBanking';
 import { AboutShell } from '@/components/ui/AboutShell';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 
 export const metadata = {
-  title: 'About — Canadian Banking Regulation',
+  title: 'Sources and method: Canadian banking regulation',
 };
 
 export default function CaBankingAboutPage() {
   return (
     <AboutShell
-      backHref="/ca-banking/"
-      backLabel="Back to Canadian banking"
-      kicker="Canadian banking regulation"
-      title="Sources & method"
-      tone={TONES.brick}
+      course={COURSES.caBanking}
+      title="Sources and method"
     >
       <p>
-        A fourteen-stage path through the federal rules for a bank in Canada, written for the reader of the Hong Kong
-        volumes: an experienced lawyer with an IT background who is counsel to a <strong>digital bank</strong>. Canada
+        A fourteen-chapter path through the federal rules for a bank in Canada, written for the reader of the Hong Kong
+        courses: an experienced lawyer with an IT background who is counsel to a <strong>digital bank</strong>. Canada
         has no separate licence for one: a digital bank is a bank under the Bank Act, supervised by OSFI, that serves
         its customers mainly through an app.
       </p>
       <p>
-        The weight is on <strong>vendors and third parties</strong>. Stages 5 to 8 cover OSFI&apos;s third-party risk
+        The weight is on <strong>vendors and third parties</strong>. Chapters 5 to 8 cover OSFI&apos;s third-party risk
         guideline (B-10), technology, cyber and operational resilience, data and records, and partners who deal with
-        customers for the bank. Stage 5 carries the <strong>vendor-contract kit</strong>: each clause a vendor, cloud,
+        customers for the bank. Chapter 5 carries the <strong>vendor-contract kit</strong>: each clause a vendor, cloud,
         group or partner agreement needs in Canada, with its sources and their legal force, a negotiation playbook
         with model wording, a banking addendum builder and a SaaS terms matrix. It opens with a crosswalk from the
         Hong Kong kit: which HKMA-driven clauses Canada still needs, which it puts in statute, which it softens or
         drops, and what it adds. The <strong>Risk &amp; criticality</strong> tab screens one arrangement under B-10,
-        and stage 6&apos;s <strong>Incidents</strong> tab sets out who must be told, by when, when a critical vendor
+        and chapter 6&apos;s <strong>Incidents</strong> tab sets out who must be told, by when, when a critical vendor
         has an incident.
       </p>
       <p>
-        Stage 5 also has a <strong>New IT vendor</strong> tab: counsel&apos;s checklist for taking on an IT vendor, from
+        Chapter 5 also has a <strong>New IT vendor</strong> tab: counsel&apos;s checklist for taking on an IT vendor, from
         intake to exit, in nine phases. A profile of the deal (what the vendor provides; personal information, Quebec,
         offshore, critical, related party, standard terms and so on) narrows it to the steps that apply. Each step says
         what to do, who owns it, what goes on the file and why, with the legal force of each source, and links to the
@@ -43,7 +40,7 @@ export default function CaBankingAboutPage() {
         leading contract cases. Progress and notes stay in the browser and download as a checklist or a tracker.
       </p>
       <p>
-        Stage 12, <strong>Advertising &amp; promotion</strong>, covers what counsel checks before the bank&apos;s
+        Chapter 12, <strong>Advertising &amp; promotion</strong>, covers what counsel checks before the bank&apos;s
         ads, messages, offers and partner content go out: the Bank Act&apos;s advertising standard and the
         disclosures a rate, payment or fee brings in, the Competition Act&apos;s deceptive-marketing rules, the
         anti-spam and telemarketing rules, the CDIC by-law, the limits on bank names and insurance promotion, and
@@ -52,7 +49,7 @@ export default function CaBankingAboutPage() {
         makes it, with model wording where it helps.
       </p>
       <p>
-        Abbreviations are explained where they appear, so a stage can be read on its own and in any order. The first
+        Abbreviations are explained where they appear, so a chapter can be read on its own and in any order. The first
         use in each bullet has a dotted underline; tap or hover it for the full name.
       </p>
 
@@ -91,14 +88,14 @@ export default function CaBankingAboutPage() {
       <p>
         Low-cost research agents read the primary pages of OSFI&apos;s guidelines and advisories, the FCAC, OPC,
         FINTRAC, CDIC, Bank of Canada and Payments Canada material, and wrote reading notes with each paragraph
-        number. Drafting agents then wrote each stage and each part of the vendor kit from those notes and the
+        number. Drafting agents then wrote each chapter and each part of the vendor kit from those notes and the
         official statute text, separate checkers tested every section number, date, threshold and claim about who a
-        rule binds, and a critic looked for contradictions and gaps across the volume. Each finding was reviewed
+        rule binds, and a critic looked for contradictions and gaps across the course. Each finding was reviewed
         against the sources before it was accepted or rejected. Every statute citation is also matched automatically
         against the official text: a citation that does not resolve to a provision in force fails the build.
       </p>
       <p>
-        The stages carry a <em>Fact-check pending</em> badge until an independent review of their guidance
+        The chapters carry a <em>Fact-check pending</em> badge until an independent review of their guidance
         references is complete.
       </p>
 

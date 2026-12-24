@@ -23,7 +23,7 @@ export function essentialsSections(
   extra: OutlineSection[] = []
 ): OutlineSection[] {
   return [
-    { id: `${idBase}-key`, label: 'In 30 seconds' },
+    { id: `${idBase}-key`, label: 'The short version' },
     ...(stage.conceptMap ? [{ id: `${idBase}-map`, label: 'How it fits together' }] : []),
     ...stage.deepDive.map((d, i) => ({ id: sectionId(idBase, i), label: d.heading, mark: `§${i + 1}` })),
     ...extra,

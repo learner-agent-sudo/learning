@@ -96,7 +96,7 @@ export function GlossaryTooltip({ term, children, definition: given, quiet }: Pr
         className={
           quiet
             ? 'text-left underline decoration-ink/35 decoration-dotted decoration-[1.5px] underline-offset-[3px] hover:decoration-module'
-            : 'text-left font-medium text-ink underline [strong_&]:font-semibold [h3_&]:font-bold decoration-module/50 decoration-dotted decoration-[1.5px] underline-offset-[3px] hover:decoration-module'
+            : 'text-left font-medium text-ink underline [strong_&]:font-semibold [h3_&]:font-semibold decoration-module/50 decoration-dotted decoration-[1.5px] underline-offset-[3px] hover:decoration-module'
         }
       >
         {children ?? term}

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'HK Banking Regulation — Learning',
+  title: 'Hong Kong banking regulation | Learning portal',
   description:
     'The Hong Kong Banking Ordinance and HKMA rulebook, for counsel at a digital bank.',
 };

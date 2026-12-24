@@ -2,7 +2,7 @@
 
 import { CAP571_ANATOMY, SECURITIES_PHASES, SECURITIES_STAGES, SECURITIES_TABS, defineSecuritiesTerm } from '@/lib/securities';
 import { SecuritiesAfter, SecuritiesBefore, SecuritiesTabs } from '@/components/securities/SecuritiesStage';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 import { securitiesVolumeStage } from '@/lib/securitiesOutline';
 import { REGULATION_ABBR } from '@/lib/abbreviations';
 import { AbbrProvider } from '@/components/AbbrContext';
@@ -21,21 +21,16 @@ export default function HkSecuritiesPage() {
     <GlossaryProvider value={defineSecuritiesTerm}>
       <AbbrProvider value={REGULATION_ABBR}>
         <Volume
-          module="hk-securities"
-          title="HK securities regulation"
-          name="HK securities"
-          scope="Hong Kong. Securities and Futures Ordinance (Cap. 571). SFC."
+          course={COURSES.hkSecurities}
           standfirst={
             <>
               The SFO from the seat of counsel at a <em>bank registered with the SFC</em>: what the law says, how the SFC and the
               HKMA apply it, and what you do about it.
             </>
           }
-          tone={TONES.plum}
           groups={GROUPS}
           stages={STAGES}
           tabIds={TABS}
-          aboutHref="/hk-securities/about/"
           footer={
             <>
               Study material, not legal advice.

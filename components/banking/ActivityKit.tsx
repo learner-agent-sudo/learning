@@ -161,11 +161,11 @@ function ActivityCard({
             {plain(act.route)}
           </span>
           <span className="mt-1.5 flex flex-wrap gap-1">
-            <span className="rounded-full bg-ink/[0.06] px-2 py-px text-[13px] font-normal text-muted">
+            <span className="rounded-md bg-ink/[0.06] px-2 py-px text-[13px] font-normal text-muted">
               {GROUP_LABEL[act.group]}
             </span>
             {act.regulators.map((r) => (
-              <span key={r} className="rounded-full border border-line px-2 py-px text-[13px] font-normal text-muted">
+              <span key={r} className="rounded-md border border-line px-2 py-px text-[13px] font-normal text-muted">
                 {r}
               </span>
             ))}
@@ -309,7 +309,7 @@ export function ActivityKit({
                 type="button"
                 onClick={exportMd}
                 disabled={shown.length === 0}
-                className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90 disabled:opacity-50"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-md bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90 disabled:opacity-50"
               >
                 <Download className="h-3.5 w-3.5" aria-hidden /> Launch notes (.md)
               </button>
@@ -317,7 +317,7 @@ export function ActivityKit({
                 <button
                   type="button"
                   onClick={clear}
-                  className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs text-ink hover:border-ink/30"
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-md border border-line bg-panel px-3.5 text-xs text-ink hover:border-ink/30"
                 >
                   <RotateCcw className="h-3.5 w-3.5" aria-hidden /> Clear ticks
                 </button>

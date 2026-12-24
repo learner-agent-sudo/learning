@@ -198,7 +198,7 @@ export function Addendum({
           <button
             type="button"
             onClick={() => download(`banking-addendum-${today()}.md`, text(), 'text/markdown;charset=utf-8')}
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90"
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-md bg-ink px-3.5 text-xs font-medium text-paper hover:bg-ink/90"
           >
             <Download className="h-3.5 w-3.5" aria-hidden /> Draft addendum (.md)
           </button>

@@ -2,7 +2,7 @@
 
 import { CAP41_ANATOMY, INSURANCE_PHASES, INSURANCE_STAGES, INSURANCE_TABS, defineInsuranceTerm } from '@/lib/insurance';
 import { InsuranceAfter, InsuranceBefore, InsuranceTabs } from '@/components/insurance/InsuranceStage';
-import { TONES } from '@/lib/theme';
+import { COURSES } from '@/lib/courses';
 import { insuranceVolumeStage } from '@/lib/insuranceOutline';
 import { REGULATION_ABBR } from '@/lib/abbreviations';
 import { AbbrProvider } from '@/components/AbbrContext';
@@ -21,21 +21,16 @@ export default function HkInsurancePage() {
     <GlossaryProvider value={defineInsuranceTerm}>
       <AbbrProvider value={REGULATION_ABBR}>
         <Volume
-          module="hk-insurance"
-          title="HK insurance regulation"
-          name="HK insurance"
-          scope="Hong Kong. Insurance Ordinance (Cap. 41). IA."
+          course={COURSES.hkInsurance}
           standfirst={
             <>
               The Insurance Ordinance from the seat of counsel at a <em>digital bank that wants to sell insurance in its app</em>:
               how the IA regulates insurers and intermediaries, where the HKMA comes in, and what the bank must do before launch.
             </>
           }
-          tone={TONES.bronze}
           groups={GROUPS}
           stages={STAGES}
           tabIds={TABS}
-          aboutHref="/hk-insurance/about/"
           footer={
             <>
               Study material, not legal advice.

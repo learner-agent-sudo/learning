@@ -6,7 +6,7 @@ import type { Provision, ProvisionKind, StatuteExtract } from '@/lib/statute';
 import { KIND, ProvisionCard } from './ProvisionCard';
 
 export const CHIP =
-  'inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 px-3.5 text-[15px] font-medium focus-visible:outline-offset-1';
+  'inline-flex min-h-11 items-center gap-1.5 rounded-xl border px-3.5 text-[15px] font-medium focus-visible:outline-offset-1';
 
 interface Props {
   provisions: Provision[];

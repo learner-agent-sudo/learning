@@ -21,12 +21,12 @@ interface Props {
   idOf?: (p: Provision) => string;
   checklistId?: string;
   notes: React.ReactNode;
-  // Tabs only some stages have, by tab id.
+  // Tabs only some chapters have, by tab id.
   tools?: Partial<Record<string, () => React.ReactNode>>;
   sections: OutlineSection[];
 }
 
-/** Everything in a law stage beside its steps. */
+/** Everything in a law chapter beside its topics. */
 export function ReferenceTabs({ ctx, stage, module, volume, lookup, provisionNote, idOf, checklistId, notes, tools, sections }: Props) {
   const { tab, ticks, onToggle } = ctx;
   return (
@@ -44,7 +44,7 @@ export function ReferenceTabs({ ctx, stage, module, volume, lookup, provisionNot
           />
         </div>
       )}
-      {tab === 'notes' && <div className="grid gap-5">{notes}</div>}
+      {tab === 'notes' && <div className="grid gap-12">{notes}</div>}
       {tab === 'glossary' && (
         <>
           <GlossaryGrid terms={stage.glossary} />

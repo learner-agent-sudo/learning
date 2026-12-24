@@ -5,7 +5,6 @@ import type { DeeperLink } from '@/components/ui/GoDeeper';
 import type { SectionVisualData } from '@/components/ui/SectionVisual';
 import type { ActivityKit } from './banking';
 import type { CapAnatomy, Provision, StatuteExtract } from './statute';
-import { TONES, type Tone } from './theme';
 
 export type SecuritiesPhase = 'orientation' | 'bank' | 'entry' | 'business' | 'markets' | 'oversight';
 
@@ -49,8 +48,8 @@ const BY_ID = Object.fromEntries(SECURITIES_STAGES.map((s) => [s.id, s]));
 export function deeperLinks(stage: SecuritiesStage): DeeperLink[] {
   return (stage.related ?? []).flatMap((r) => {
     const target = r.stage ? BY_ID[r.stage] : undefined;
-    if (target) return [{ href: `#${target.id}`, title: target.title, where: `Stage ${target.index}`, why: r.why }];
-    if (r.href && r.label) return [{ href: r.href, title: r.label, where: 'Banking volume', why: r.why }];
+    if (target) return [{ href: `#${target.id}`, title: target.title, where: `Chapter ${target.index}`, why: r.why }];
+    if (r.href && r.label) return [{ href: r.href, title: r.label, where: 'Banking course', why: r.why }];
     return [];
   });
 }
@@ -68,13 +67,13 @@ export function defineSecuritiesTerm(term: string): string | undefined {
   return TERMS[term.toLowerCase()];
 }
 
-export const SECURITIES_PHASES: Record<SecuritiesPhase, { label: string; tone: Tone }> = {
-  orientation: { label: 'Orientation', tone: TONES.blue },
-  bank: { label: "The virtual bank's route", tone: TONES.teal },
-  entry: { label: 'Getting licensed', tone: TONES.violet },
-  business: { label: 'Doing the business', tone: TONES.green },
-  markets: { label: 'Markets & listed companies', tone: TONES.amber },
-  oversight: { label: 'Oversight & redress', tone: TONES.brick },
+export const SECURITIES_PHASES: Record<SecuritiesPhase, { label: string }> = {
+  orientation: { label: 'Orientation' },
+  bank: { label: "The virtual bank's route" },
+  entry: { label: 'Getting licensed' },
+  business: { label: 'Doing the business' },
+  markets: { label: 'Markets & listed companies' },
+  oversight: { label: 'Oversight & redress' },
 };
 
 // Tabs of a stage view, in order; the first is the default (no hash suffix).

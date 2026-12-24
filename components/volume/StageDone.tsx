@@ -1,10 +1,9 @@
 'use client';
 
 import { useState } from 'react';
-import { Check } from 'lucide-react';
 import { nextStep, tally, type StepsApi } from '@/lib/steps';
 import { RichText } from '../RichText';
-import { ActionBar, PRIMARY, SECONDARY } from './StepView';
+import { ActionBar, PRIMARY, READER_TITLE, SECONDARY } from './StepView';
 import type { VolumeStage } from './types';
 
 interface Props {
@@ -21,7 +20,9 @@ interface Props {
   onStage: (id: string) => void;
 }
 
-/** The end of a stage: what to remember, something to do, and the way on. */
+const HEAD = 'border-b border-ink pb-2 font-display text-[21px] font-semibold lg:text-[24px]';
+
+/** The end of a chapter: what to remember, something to do, and the way on. */
 export function StageDone({ volume, stage, next, api, totals, ticks, onToggle, onChecklist, onStep, onLine, onStage }: Props) {
   const { read, total } = tally(api.rec, stage.steps);
   const finished = read === total;
@@ -32,31 +33,31 @@ export function StageDone({ volume, stage, next, api, totals, ticks, onToggle, o
 
   return (
     <>
-      <div className="flex flex-col gap-6 pt-2">
-        <header className="flex flex-col gap-3.5">
-          <span
-            className={`flex h-14 w-14 items-center justify-center rounded-full ${finished ? 'bg-phase text-onaccent' : 'border-4 border-off bg-panel'}`}
-            style={finished ? undefined : { background: `conic-gradient(rgb(var(--phase)) ${(read / total) * 100}%, rgb(var(--panel)) 0)` }}
-          >
-            {finished && <Check className="h-8 w-8" strokeWidth={2.4} aria-hidden />}
-          </span>
-          <h1 id="stage-title" tabIndex={-1} className="text-[29px] font-bold leading-[1.14] tracking-[-0.02em] [text-wrap:balance] focus:outline-none lg:text-[40px]">
-            {finished ? `Stage ${stage.index} is read` : `${read} of ${total} steps read in stage ${stage.index}`}
+      <div className="flex flex-col gap-9">
+        <header className="flex flex-col gap-3">
+          <p className="hidden text-[16px] leading-snug text-muted lg:block">
+            Chapter {stage.index}: {stage.title}
+          </p>
+          <h1 id="stage-title" tabIndex={-1} className={READER_TITLE}>
+            {finished ? `Chapter ${stage.index} is read` : `${read} of ${total} topics read in chapter ${stage.index}`}
           </h1>
-          <p className="text-[17px] leading-normal [text-wrap:pretty]">
-            {totals.read} of {totals.total} steps read in {volume}.
-            {finished && next && ` Next time you open the portal, it starts at stage ${next.index}.`}
+          <p className="max-w-[44rem] text-[18px] leading-[1.45] text-ink/85 [text-wrap:pretty] lg:text-[20px]">
+            {totals.read} of {totals.total} topics read in {volume}.
+            {finished && next && ` Next is chapter ${next.index}, ${next.title}.`}
             {missed && ` Still to read: ${missed.title}.`}
           </p>
         </header>
 
         {takeaways.length > 0 && (
-          <section className="rounded-2xl bg-panel px-4 py-[18px]">
-            <h2 className="text-[18px] font-bold">Remember</h2>
-            <ol className="mt-3 list-decimal space-y-2.5 pl-[22px] text-[16px] leading-[1.45]">
+          <section>
+            <h2 className={HEAD}>Remember</h2>
+            <ol>
               {takeaways.map((t, i) => (
-                <li key={i} className="pl-1">
-                  <RichText text={t} />
+                <li key={i} className="grid grid-cols-[2.25rem_minmax(0,1fr)] border-b border-line py-3.5 text-[17px] leading-[1.5] lg:text-[18px]">
+                  <span className="tabular-nums text-muted">{i + 1}</span>
+                  <span className="max-w-[44rem]">
+                    <RichText text={t} />
+                  </span>
                 </li>
               ))}
             </ol>
@@ -64,31 +65,31 @@ export function StageDone({ volume, stage, next, api, totals, ticks, onToggle, o
         )}
 
         {offer.length > 0 && (
-          <section className="flex flex-col gap-2">
-            <h2 className="text-[18px] font-bold">Put it to work</h2>
+          <section>
+            <h2 className={HEAD}>Put it to work</h2>
             {offer.map((i) => (
-              <label key={i} className="flex min-h-12 cursor-pointer items-start gap-3 rounded-xl bg-panel px-3.5 py-3 leading-[1.4]">
+              <label key={i} className="grid cursor-pointer grid-cols-[2.25rem_minmax(0,1fr)] border-b border-line py-3.5 text-[17px] leading-[1.5] lg:text-[18px]">
                 <input
                   type="checkbox"
                   checked={ticks[i] ?? false}
                   onChange={() => onToggle(i)}
-                  className="mt-px h-[22px] w-[22px] shrink-0 accent-[rgb(var(--phase))]"
+                  className="mt-[3px] h-5 w-5 accent-[rgb(var(--phase))]"
                 />
-                <span>
+                <span className="max-w-[44rem]">
                   <RichText text={stage.checklist[i]} />
                 </span>
               </label>
             ))}
-            <button type="button" onClick={onChecklist} className="min-h-11 self-start text-[15px] font-semibold text-phase">
-              The whole checklist, {stage.checklist.length} items
+            <button type="button" onClick={onChecklist} className="mt-1 min-h-11 text-[16px] font-semibold text-phase underline-offset-4 hover:underline">
+              See the whole checklist, {stage.checklist.length} items
             </button>
           </section>
         )}
       </div>
 
       <ActionBar>
-        <button type="button" onClick={onLine} className={`${SECONDARY} shrink-0 px-[18px]`}>
-          All stages
+        <button type="button" onClick={onLine} className={`${SECONDARY} shrink-0`}>
+          All chapters
         </button>
         {missed ? (
           <button type="button" onClick={() => onStep(missed.id)} className={`${PRIMARY} flex-1 lg:flex-none lg:px-8`}>
@@ -96,7 +97,7 @@ export function StageDone({ volume, stage, next, api, totals, ticks, onToggle, o
           </button>
         ) : next ? (
           <button type="button" onClick={() => onStage(next.id)} className={`${PRIMARY} flex-1 lg:flex-none lg:px-8`}>
-            On to stage {next.index}
+            Go to chapter {next.index}
           </button>
         ) : null}
       </ActionBar>

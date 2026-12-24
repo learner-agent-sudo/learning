@@ -28,7 +28,7 @@ export function BulletList({ items, className = '' }: { items: string[]; classNa
     <ul className={'space-y-2.5 ' + className}>
       {items.map((t, i) => (
         <li key={`${i}-${t.slice(0, 24)}`} className="relative pl-5 leading-normal">
-          <span aria-hidden className="absolute left-0.5 top-[0.55em] h-1.5 w-1.5 rounded-full bg-phase" />
+          <span aria-hidden className="absolute left-0 top-[0.72em] h-px w-2.5 bg-muted" />
           <RichText text={t} />
         </li>
       ))}
@@ -40,7 +40,7 @@ export { sectionId };
 
 /**
  * Headed groups of points on one page. With `steps`, each group carries its
- * own reading status and a "Got it" button.
+ * own reading status and a button to mark it.
  */
 export function SectionedPoints({
   sections,
@@ -58,7 +58,7 @@ export function SectionedPoints({
 }) {
   const api = useStepsApi();
   return (
-    <div className="space-y-11">
+    <div className="space-y-14">
       {sections.map((s, i) => {
         const step = api && steps?.[i];
         const fresh = step ? newSentences(api.rec, step) : undefined;
@@ -72,9 +72,9 @@ export function SectionedPoints({
                   <StatusTag rec={api.rec} step={step} ready={api.ready} />
                 </p>
               )}
-              <h3 className="text-[22px] font-bold leading-tight tracking-[-0.01em] [text-wrap:balance]">{s.heading}</h3>
+              <h3 className="font-display text-[23px] font-semibold leading-tight [text-wrap:balance] lg:text-[27px]">{s.heading}</h3>
               {s.lede && (
-                <p className="text-[17px] leading-[1.45] [text-wrap:pretty]">
+                <p className="max-w-[44rem] text-[17px] leading-[1.45] text-ink/85 [text-wrap:pretty] lg:text-[18px]">
                   <RichText text={s.lede} />
                 </p>
               )}
@@ -94,12 +94,12 @@ export function SectionedPoints({
                   }
                 }}
                 className={
-                  'inline-flex min-h-12 items-center gap-2 self-start rounded-xl px-5 text-[16px] font-bold ' +
-                  (status === 'read' ? 'border-2 border-line font-semibold text-muted' : 'bg-phase text-onaccent')
+                  'inline-flex min-h-12 items-center gap-2 self-start rounded-lg px-5 text-[16px] font-semibold ' +
+                  (status === 'read' ? 'border border-off font-semibold text-muted' : 'bg-phase text-onaccent')
                 }
               >
-                {status === 'read' ? <Undo2 className="h-4 w-4" aria-hidden /> : <Check className="h-5 w-5" strokeWidth={2.6} aria-hidden />}
-                {status === 'read' ? 'Mark as not read' : 'Got it'}
+                {status === 'read' ? <Undo2 className="h-4 w-4" aria-hidden /> : <Check className="h-5 w-5" strokeWidth={2.25} aria-hidden />}
+                {status === 'read' ? 'Mark as not read' : 'Mark as read'}
               </button>
             )}
           </section>
@@ -112,7 +112,7 @@ export function SectionedPoints({
 export function SectionTitle({ children, aside }: { children: React.ReactNode; aside?: React.ReactNode }) {
   return (
     <div className="mb-3 flex items-baseline justify-between gap-3">
-      <h2 className="text-[19px] font-bold leading-tight">{children}</h2>
+      <h2 className="font-display text-[21px] font-semibold leading-tight lg:text-[24px]">{children}</h2>
       {aside}
     </div>
   );

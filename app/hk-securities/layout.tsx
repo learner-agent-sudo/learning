@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'HK Securities Regulation — Learning',
+  title: 'Hong Kong securities regulation | Learning portal',
   description:
     'The Hong Kong Securities and Futures Ordinance and SFC rulebook, for counsel at a bank registered with the SFC.',
 };

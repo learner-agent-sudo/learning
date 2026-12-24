@@ -60,7 +60,7 @@ export function SaasMatrix({
                   <RichText text={r.ask} />
                   <span className="mt-1.5 flex flex-wrap gap-1">
                     {r.refs.map((ref) => (
-                      <span key={ref} className="rounded-full bg-ink/[0.06] px-2 py-px font-mono text-[13px] text-muted">
+                      <span key={ref} className="rounded-md bg-ink/[0.06] px-2 py-px font-mono text-[13px] text-muted">
                         {ref}
                       </span>
                     ))}
