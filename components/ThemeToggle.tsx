@@ -56,7 +56,7 @@ export function ThemeToggle({ className = '' }: { className?: string }) {
     <div
       role="radiogroup"
       aria-label="Colour theme"
-      className={`inline-flex items-center rounded-full border border-line bg-panel p-0.5 shadow-card ${className}`}
+      className={`inline-flex items-center rounded-full border border-line bg-panel p-0.5 ${className}`}
     >
       {OPTIONS.map(({ value, label, icon: Icon }) => {
         const on = value === choice;

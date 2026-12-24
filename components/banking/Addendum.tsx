@@ -7,9 +7,9 @@ import { load, save } from '@/lib/useStudyState';
 import { addendumMarkdown, download, plain } from '@/lib/vendorExport';
 import { RichText } from '../RichText';
 import { CARD, CHEVRON, SUMMARY, TITLE } from '../cardStyles';
-import { BulletList } from '../ui/Bullets';
 import { Bracketed, CopyButton, openClause } from './Wording';
 import { useBankingModule } from './ModuleContext';
+import { Points } from '../volume/Points';
 
 export const HOMES: TermHome[] = ['main', 'addendum', 'own'];
 
@@ -84,26 +84,26 @@ export function Addendum({
 
   return (
     <div className="space-y-6">
-      <BulletList items={kit.intro} />
+      <Points points={kit.intro} />
 
       <div className="grid gap-3 md:grid-cols-3">
         {HOMES.map((h) => {
           const list = byHome(h);
           const home = kit.homes[h];
           return (
-            <div key={h} className={`rounded-xl border border-line border-t-4 bg-panel px-4 py-3.5 shadow-card ${HOME_TONE[h].edge}`}>
-              <h3 className="flex items-baseline justify-between gap-2 font-serif text-[1.05rem] font-semibold leading-snug">
+            <div key={h} className={`rounded-xl border border-line border-t-4 bg-panel px-4 py-3.5 ${HOME_TONE[h].edge}`}>
+              <h3 className="flex items-baseline justify-between gap-2 text-[1.05rem] font-semibold leading-snug">
                 {home.label}
                 <span className="font-mono text-xs font-normal text-muted">{list.length}</span>
               </h3>
-              <p className="mt-1 text-[13px] leading-snug text-ink/75">{home.blurb}</p>
+              <p className="mt-1 text-[15px] leading-snug text-ink/75">{home.blurb}</p>
               <ul className="mt-2.5 space-y-0.5">
                 {list.map((t) => (
                   <li key={t.id}>
                     <button
                       type="button"
                       onClick={() => openClause(t.id)}
-                      className="flex min-h-8 w-full items-start gap-1.5 py-1 text-left text-[13px] leading-snug text-accent underline-offset-2 hover:underline"
+                      className="flex min-h-8 w-full items-start gap-1.5 py-1 text-left text-[15px] leading-snug text-accent underline-offset-2 hover:underline"
                     >
                       <ArrowDownRight className="mt-0.5 h-3 w-3 shrink-0" aria-hidden />
                       {t.title}
@@ -136,7 +136,7 @@ export function Addendum({
                   <RichText text={m.why} />
                 </p>
                 <div className="rounded-lg bg-paper px-4 py-3.5 ring-1 ring-line">
-                  <div className="space-y-2.5 font-serif text-[1.02rem] leading-relaxed">
+                  <div className="space-y-2.5 text-[1.02rem] leading-relaxed">
                     {m.model.map((p, i) => (
                       <p key={i}>
                         <Bracketed text={p} />
@@ -155,7 +155,7 @@ export function Addendum({
 
       <div>
         <h3 className="kicker mb-2">If the provider offers its own financial-services addendum</h3>
-        <BulletList items={kit.vendorPaper} />
+        <Points points={kit.vendorPaper} />
       </div>
 
       <div className="rounded-xl border border-phase/25 bg-phase/[0.05] px-4 py-4 sm:px-5">
@@ -189,7 +189,7 @@ export function Addendum({
             ))}
           </div>
         </fieldset>
-        <p className="mt-3 text-[13px] leading-relaxed text-muted">
+        <p className="mt-3 text-[15px] leading-relaxed text-muted">
           {included.length} clauses in this draft. The main agreement is named from &ldquo;Contract under review&rdquo;
           below. Main-agreement points go at the end as drafting notes. The draft is a starting point for markup against
           the provider&apos;s paper, not a finished document.

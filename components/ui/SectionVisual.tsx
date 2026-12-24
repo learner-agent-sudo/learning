@@ -36,7 +36,7 @@ function Layers({ items }: { items: VisualItem[] }) {
       {items.map((it, i) => (
         <li
           key={it.label}
-          className="rounded-lg border border-phase/25 px-3.5 py-2.5"
+          className="rounded-xl px-3.5 py-2.5"
           style={{
             width: `${100 - i * (36 / Math.max(1, items.length - 1))}%`,
             background: `rgb(var(--phase) / ${0.16 - i * 0.035})`,
@@ -44,9 +44,9 @@ function Layers({ items }: { items: VisualItem[] }) {
         >
           <div className="flex flex-wrap items-baseline justify-between gap-x-3">
             <span className="font-semibold leading-snug">{it.label}</span>
-            {it.value && <span className="font-mono text-[11.5px] text-phase">{it.value}</span>}
+            {it.value && <span className="text-[14px] text-phase">{it.value}</span>}
           </div>
-          {it.note && <p className="mt-0.5 text-[13px] leading-snug text-ink/70">{it.note}</p>}
+          {it.note && <p className="mt-0.5 text-[15px] leading-snug text-muted">{it.note}</p>}
         </li>
       ))}
     </ol>
@@ -55,20 +55,20 @@ function Layers({ items }: { items: VisualItem[] }) {
 
 function Stack({ items }: { items: VisualItem[] }) {
   return (
-    <ol className="overflow-hidden rounded-lg border border-phase/30">
+    <ol className="overflow-hidden rounded-xl">
       {items.map((it) => (
         <li
           key={it.label}
           className={
-            'flex flex-wrap items-baseline justify-between gap-x-3 border-b border-phase/15 px-3.5 py-2 last:border-b-0 ' +
+            'flex flex-wrap items-baseline justify-between gap-x-3 border-b-2 border-panel px-3.5 py-2.5 last:border-b-0 ' +
             (it.soft ? 'bg-phase/[0.05]' : 'bg-phase/[0.16]')
           }
         >
           <span className="leading-snug">
-            <span className={it.soft ? 'text-ink/80' : 'font-semibold'}>{it.label}</span>
-            {it.note && <span className="block text-[12.5px] text-ink/80">{it.note}</span>}
+            <span className={it.soft ? 'text-ink' : 'font-semibold'}>{it.label}</span>
+            {it.note && <span className="block text-[14px] text-ink">{it.note}</span>}
           </span>
-          {it.value && <span className="font-serif text-lg font-semibold text-phase">{it.value}</span>}
+          {it.value && <span className="text-[18px] font-bold text-phase">{it.value}</span>}
         </li>
       ))}
     </ol>
@@ -80,10 +80,10 @@ function Compare({ items }: { items: VisualItem[] }) {
   return (
     <ul className={`grid gap-2.5 ${cols}`}>
       {items.map((it) => (
-        <li key={it.label} className="rounded-lg border border-phase/25 bg-panel px-3.5 py-3 shadow-card">
-          <p className="text-[12px] font-semibold uppercase tracking-wide text-phase">{it.label}</p>
-          {it.value && <p className="mt-1 font-serif text-xl font-semibold leading-tight">{it.value}</p>}
-          {it.note && <p className="mt-1 text-[13px] leading-snug text-ink/70">{it.note}</p>}
+        <li key={it.label} className="rounded-xl bg-paper px-3.5 py-3">
+          <p className="text-[14px] font-semibold text-phase">{it.label}</p>
+          {it.value && <p className="mt-1 text-[20px] font-bold leading-tight">{it.value}</p>}
+          {it.note && <p className="mt-1 text-[15px] leading-snug text-muted">{it.note}</p>}
         </li>
       ))}
     </ul>
@@ -98,7 +98,7 @@ function Steps({ items }: { items: VisualItem[] }) {
       {items.map((it, i) => (
         <li key={it.label} className="flex items-stretch gap-2 sm:flex-col sm:gap-0">
           <div className="flex items-center sm:pr-2">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-phase font-mono text-[11px] font-medium text-onaccent">
+            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-phase text-[13.5px] font-medium text-onaccent">
               {i + 1}
             </span>
             {i < items.length - 1 && !(wrap && i % 3 === 2) && (
@@ -109,8 +109,8 @@ function Steps({ items }: { items: VisualItem[] }) {
           </div>
           <div className="min-w-0 flex-1 pb-1 sm:pr-4 sm:pt-2">
             <p className="font-semibold leading-snug">{it.label}</p>
-            {it.value && <p className="font-mono text-[11.5px] text-phase">{it.value}</p>}
-            {it.note && <p className="mt-0.5 text-[13px] leading-snug text-ink/70">{it.note}</p>}
+            {it.value && <p className="text-[14px] text-phase">{it.value}</p>}
+            {it.note && <p className="mt-0.5 text-[15px] leading-snug text-muted">{it.note}</p>}
           </div>
         </li>
       ))}
@@ -128,9 +128,9 @@ function Timeline({ items }: { items: VisualItem[] }) {
             <Clock className="h-3.5 w-3.5" aria-hidden />
           </span>
           <div className="min-w-0 sm:mt-2">
-            <p className="font-serif text-xl font-semibold leading-tight text-phase">{it.value}</p>
-            <p className="text-[13px] font-semibold leading-snug">{it.label}</p>
-            {it.note && <p className="text-[12.5px] leading-snug text-ink/70">{it.note}</p>}
+            <p className="text-[20px] font-bold leading-tight text-phase">{it.value}</p>
+            <p className="text-[15px] font-semibold leading-snug">{it.label}</p>
+            {it.note && <p className="text-[14px] leading-snug text-muted">{it.note}</p>}
           </div>
         </li>
       ))}
@@ -157,9 +157,9 @@ export function SectionVisual({ visual }: { visual: SectionVisualData }) {
       <Timeline items={visual.items} />
     );
   return (
-    <figure className="my-4 rounded-xl border border-line bg-paper/60 p-3.5 sm:p-4">
+    <figure className="my-4 rounded-2xl bg-panel p-3.5 sm:p-5">
       {body}
-      {visual.caption && <figcaption className="mt-3 text-[12.5px] leading-snug text-muted">{visual.caption}</figcaption>}
+      {visual.caption && <figcaption className="mt-3.5 text-[15px] leading-snug text-muted">{visual.caption}</figcaption>}
     </figure>
   );
 }

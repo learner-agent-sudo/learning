@@ -18,7 +18,7 @@ export function DealTypeSelector({ dealType, onChange }: Props) {
     <div
       role="radiogroup"
       aria-label="Deal type"
-      className="inline-flex rounded-full border border-line bg-panel p-1 text-sm shadow-card"
+      className="inline-flex rounded-full border border-line bg-panel p-1 text-sm"
     >
       {OPTIONS.map((opt) => {
         const active = opt.value === dealType;
@@ -42,7 +42,7 @@ export function DealTypeSelector({ dealType, onChange }: Props) {
             }
           >
             {opt.label}
-            {opt.disabled && <span className="ml-1 text-[10px] uppercase tracking-wide">soon</span>}
+            {opt.disabled && <span className="ml-1 text-[13px]">soon</span>}
           </button>
         );
       })}

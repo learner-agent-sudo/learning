@@ -5,36 +5,37 @@
 /* Theme colours as RGB channels (see tailwind.config.ts). */
 :root {
   color-scheme: light;
-  --ink: 28 31 38;
-  --muted: 93 99 112;
-  --paper: 245 241 232;
-  --panel: 255 253 248;
-  --line: 227 220 204;
-  --accent: 140 47 29;
+  --ink: 19 26 38;
+  --muted: 86 96 114;
+  --paper: 239 242 246;
+  --panel: 255 255 255;
+  --line: 217 223 231;
+  --off: 203 210 220;
+  --accent: 35 70 140;
   --on-accent: 255 255 255;
-  /* Defaults; modules, stages and volumes override these. */
-  --module: 140 47 29;
-  --phase: 140 47 29;
-  --vol: 140 47 29;
+  /* Defaults; volumes override these. */
+  --module: 35 70 140;
+  --phase: 35 70 140;
+  --vol: 35 70 140;
 }
 
 .dark {
   color-scheme: dark;
-  --ink: 233 229 220;
-  --muted: 163 167 178;
-  --paper: 22 24 29;
-  --panel: 31 34 41;
-  --line: 58 62 72;
-  --accent: 240 145 120;
-  --on-accent: 22 24 29;
-  --module: 240 145 120;
-  --phase: 240 145 120;
-  --vol: 240 145 120;
+  --ink: 238 241 245;
+  --muted: 169 179 194;
+  --paper: 16 21 30;
+  --panel: 27 35 48;
+  --line: 49 59 75;
+  --off: 65 76 94;
+  --accent: 147 180 238;
+  --on-accent: 23 17 12;
+  --module: 147 180 238;
+  --phase: 147 180 238;
+  --vol: 147 180 238;
 }
 
-/* Module, stage and volume colours are set inline with a light value and a
-   lighter `-d` twin for dark mode; !important lets the stylesheet beat the
-   inline light value. */
+/* Volume colours are set inline with a light value and a lighter `-d` twin
+   for dark mode; !important lets the stylesheet beat the inline light value. */
 .dark [style*='--module-d'] {
   --module: var(--module-d) !important;
 }
@@ -47,55 +48,36 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  /* Keep focused or scrolled-to content clear of the sticky stage strip and
-     tab bar (57px strip + about 60px tabs below lg; tabs only above). */
-  scroll-padding-top: 7.5rem;
+  /* Keep focused content clear of the bar at the top of a stage. */
+  scroll-padding-top: 4.75rem;
+  scroll-padding-bottom: 6.5rem;
 }
 
 @media (min-width: 1024px) {
   html {
-    scroll-padding-top: 4.5rem;
-  }
-}
-
-/* Phones and tablets: the stage strip and tab bar slide away while the
-   reader scrolls down and come back on any scroll up (useAutoHideChrome).
-   The floating contents button goes with them, so it never sits on the
-   lines being read, but stays while it has keyboard focus. */
-@media (max-width: 1023.98px) {
-  .chrome-strip,
-  .chrome-tabs {
-    transition: transform 0.25s ease;
-  }
-  html[data-chrome='hidden'] .chrome-strip {
-    transform: translateY(-100%);
-  }
-  html[data-chrome='hidden'] .chrome-tabs {
-    transform: translateY(calc(-100% - 57px));
-  }
-  html[data-chrome='hidden'] .chrome-fab:not(:focus-visible) {
-    transform: translateY(calc(100% + 1rem + env(safe-area-inset-bottom)));
+    scroll-padding-top: 2rem;
+    scroll-padding-bottom: 2rem;
   }
 }
 
 body {
   @apply bg-paper font-sans text-ink antialiased;
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
-/* Faint paper grain behind everything. */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0.5;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.2 0 0 0 0 0.15 0 0 0 0 0.1 0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+/* The page is built without knowing what this browser has read. When it has
+   something to show, the head script sets data-wait and the page stays blank
+   for the instant until the record is in, so it never flashes "not started".
+   The animation is a fallback in case the scripts do not load. */
+html[data-wait] [data-boot] {
+  animation: boot 0s linear 3s forwards;
+  visibility: hidden;
 }
-
-.dark body::before {
-  opacity: 0.25;
+@keyframes boot {
+  to {
+    visibility: visible;
+  }
 }
 
 ::selection {
@@ -103,26 +85,38 @@ body::before {
 }
 
 :focus-visible {
-  outline: 2px solid rgb(var(--module));
+  outline: 3px solid rgb(var(--module));
   outline-offset: 2px;
   border-radius: 4px;
 }
 
 @layer components {
-  /* Small uppercase label used above sections. */
+  /* Small label above a title. */
   .kicker {
-    @apply font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-muted;
+    @apply text-[15px] font-medium text-muted;
+  }
+  /* A wash of the volume's colour over a card. */
+  .tint {
+    background: linear-gradient(rgb(var(--phase) / 0.12), rgb(var(--phase) / 0.12)) rgb(var(--panel));
+  }
+  /* The highlighter: only ever for text that changed since it was read. */
+  .changed {
+    background: #ffe27a;
+    color: #131a26;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  mark.changed {
+    padding: 2px 3px;
+  }
+  .changed :is(button, strong) {
+    color: inherit;
   }
   .no-scrollbar {
     scrollbar-width: none;
   }
   .no-scrollbar::-webkit-scrollbar {
     display: none;
-  }
-  /* Outlined display numerals: the stroke takes the text colour. */
-  .numeral-outline {
-    -webkit-text-fill-color: transparent;
-    -webkit-text-stroke: 1.5px currentColor;
   }
 }
 

@@ -25,16 +25,16 @@ export function AbbrKey({ stage, className = '' }: { stage: unknown; className?:
         <ChevronRight className="h-3.5 w-3.5 shrink-0 transition-transform group-open:rotate-90" aria-hidden />
         <span>
           Abbreviations used here
-          <span className="ml-1.5 font-mono text-[12px] text-ink/70">
+          <span className="ml-1.5 font-mono text-[14px] text-ink/70">
             {found.slice(0, PREVIEW).join(', ')}
             {more > 0 && ` +${more}`}
           </span>
         </span>
       </summary>
-      <dl className="mt-2 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-xl border border-line bg-panel px-4 py-3 text-[14px] leading-snug shadow-card">
+      <dl className="mt-2 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-2xl bg-panel px-4 py-3 text-[15px] leading-snug">
         {sorted.map((a) => (
           <div key={a} className="contents">
-            <dt className="font-mono text-[13px] font-semibold text-ink">{a}</dt>
+            <dt className="font-mono text-[15px] font-semibold text-ink">{a}</dt>
             <dd className="text-ink/75">{dict[a]}</dd>
           </div>
         ))}

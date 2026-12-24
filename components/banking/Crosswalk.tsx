@@ -5,8 +5,8 @@ import { ArrowRight } from 'lucide-react';
 import type { Crosswalk as Data, CrosswalkChange } from '@/lib/banking';
 import { RichText } from '../RichText';
 import { chipClass } from '../cardStyles';
-import { BulletList } from '../ui/Bullets';
 import { openClause } from './Wording';
+import { Points } from '../volume/Points';
 
 export const CHANGE: Record<CrosswalkChange, { label: string; title: string; chip: string; dot: string }> = {
   stronger: {
@@ -56,7 +56,7 @@ export function Crosswalk({ data, titles }: { data: Data; titles: Record<string,
   const count = (c: CrosswalkChange) => data.rows.filter((r) => r.change === c).length;
   return (
     <div>
-      <BulletList items={data.intro} className="mb-4" />
+      <Points points={data.intro} className="mb-4" />
       <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Show clauses whose treatment is">
         <button type="button" onClick={() => setOnly('any')} aria-pressed={only === 'any'} className={chipClass(only === 'any')}>
           All <span className="font-mono tabular-nums">{data.rows.length}</span>
@@ -78,11 +78,11 @@ export function Crosswalk({ data, titles }: { data: Data; titles: Record<string,
           )
         )}
       </div>
-      <ul className="divide-y divide-line/80 overflow-hidden rounded-xl border border-line bg-panel shadow-card">
+      <ul className="divide-y divide-line/80 overflow-hidden rounded-2xl bg-panel">
         {shown.map((r, i) => (
           <li key={`${r.hk ?? ''}-${r.term ?? ''}-${i}`} className="px-4 py-3">
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
-              <span className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[10.5px] font-medium ring-1 ${CHANGE[r.change].chip}`} title={CHANGE[r.change].title}>
+              <span className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[13px] font-medium ring-1 ${CHANGE[r.change].chip}`} title={CHANGE[r.change].title}>
                 <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${CHANGE[r.change].dot}`} />
                 {CHANGE[r.change].label}
               </span>
@@ -109,7 +109,7 @@ export function Crosswalk({ data, titles }: { data: Data; titles: Record<string,
                 <span className="text-sm text-muted">No clause in this kit</span>
               )}
             </div>
-            <p className="mt-1.5 text-[13.5px] leading-relaxed text-ink/80">
+            <p className="mt-1.5 text-[15px] leading-relaxed text-ink/80">
               <RichText text={r.note} />
             </p>
           </li>

@@ -39,7 +39,7 @@ export function StatuteText({ extract, open }: { extract: StatuteExtract; open?:
           role="region"
           aria-label={`${extract.label}: ${what}`}
           tabIndex={0}
-          className="whitespace-pre-wrap px-3.5 py-3 font-serif text-[15px] leading-relaxed text-ink/90 focus-visible:outline-offset-[-2px] sm:max-h-96 sm:overflow-auto"
+          className="whitespace-pre-wrap px-3.5 py-3 text-[15px] leading-relaxed text-ink/90 focus-visible:outline-offset-[-2px] sm:max-h-96 sm:overflow-auto"
         >
           {extract.text}
           {extract.truncated && (
@@ -48,7 +48,7 @@ export function StatuteText({ extract, open }: { extract: StatuteExtract; open?:
             </span>
           )}
         </div>
-        <div className="border-t border-line px-3.5 py-2 text-[11px] text-muted">
+        <div className="border-t border-line px-3.5 py-2 text-[13.5px] text-muted">
           {licence
             ? `${extract.source} · the copy that ships with the component is the one that governs`
             : extract.source

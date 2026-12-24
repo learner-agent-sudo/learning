@@ -24,7 +24,7 @@ export function Figure({ figure }: { figure: FigureData }) {
   const close = () => dialog.current?.close();
 
   return (
-    <figure className="my-4 overflow-hidden rounded-xl border border-line bg-paper/60">
+    <figure className="my-4 overflow-hidden rounded-2xl bg-panel">
       <button
         type="button"
         onClick={() => dialog.current?.showModal()}
@@ -45,14 +45,14 @@ export function Figure({ figure }: { figure: FigureData }) {
         {/* Top right: the margin the illustrations leave clear of their content. */}
         <span
           aria-hidden
-          className="absolute right-2 top-2 inline-flex items-center gap-1.5 rounded-full bg-black/60 p-1.5 text-[11.5px] font-medium text-white/90 transition-colors group-hover:bg-black/80 group-hover:text-white sm:px-2.5 sm:py-1"
+          className="absolute right-2 top-2 inline-flex items-center gap-1.5 rounded-full bg-black/60 p-1.5 text-[14px] font-medium text-white/90 transition-colors group-hover:bg-black/80 group-hover:text-white sm:px-2.5 sm:py-1"
         >
           <Maximize2 className="h-3.5 w-3.5" />
           <span className="hidden sm:inline">Enlarge</span>
         </span>
       </button>
       {figure.caption && (
-        <figcaption className="px-3.5 py-3 text-[12.5px] leading-snug text-muted sm:px-4">
+        <figcaption className="px-3.5 py-3 text-[15px] leading-snug text-muted sm:px-4">
           <RichText text={figure.caption} />
         </figcaption>
       )}

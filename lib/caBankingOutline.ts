@@ -2,6 +2,8 @@ import type { CaBankingStage } from './caBanking';
 import { BANK_SECTION, onboardPhaseId } from './bankingOutline';
 import { essentialsSections, noteSections, tab, type OutlineTab } from './outline';
 import { kitLabels } from './onboardingExport';
+import { lawStage } from './lawStage';
+import type { VolumeStage } from '@/components/volume/types';
 
 export const CA_NOTE_CARDS = {
   it: { key: 'it', label: 'The IT angle' },
@@ -81,3 +83,13 @@ export function caOutline(stage: CaBankingStage): OutlineTab[] {
     tab('glossary', 'Glossary'),
   ];
 }
+
+/** The stage in the shape the reader uses. */
+export const caVolumeStage = (s: CaBankingStage): VolumeStage =>
+  lawStage(s, caIdBase(s.id), [
+    ...(s.reviewKit ? [{ id: 'review', label: 'Ad review' }] : []),
+    ...(s.onboardingKit ? [{ id: 'onboarding', label: 'New IT vendor' }] : []),
+    ...(s.vendorKit ? [{ id: 'vendors', label: 'Vendors', count: s.vendorKit.terms.length }] : []),
+    ...(s.materialityKit ? [{ id: 'materiality', label: 'Risk and criticality' }] : []),
+    ...(s.incidentKit ? [{ id: 'incidents', label: 'Incidents' }] : []),
+  ]);

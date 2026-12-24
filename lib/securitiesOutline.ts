@@ -1,5 +1,7 @@
 import { deeperLinks, type SecuritiesStage } from './securities';
 import { essentialsSections, noteSections, tab, type OutlineTab } from './outline';
+import { lawStage } from './lawStage';
+import type { VolumeStage } from '@/components/volume/types';
 
 export const SEC_NOTE_CARDS = {
   it: { key: 'it', label: 'The IT angle' },
@@ -42,3 +44,7 @@ export function securitiesOutline(stage: SecuritiesStage): OutlineTab[] {
     tab('glossary', 'Glossary'),
   ];
 }
+
+/** The stage in the shape the reader uses. */
+export const securitiesVolumeStage = (s: SecuritiesStage): VolumeStage =>
+  lawStage(s, secIdBase(s.id), s.activityKit ? [{ id: 'launch', label: 'Launch kit', count: s.activityKit.activities.length }] : []);

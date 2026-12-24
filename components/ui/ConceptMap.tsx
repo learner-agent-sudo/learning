@@ -19,7 +19,7 @@ function HeadRight({ className = '' }: { className?: string }) {
 /** The relationship, written on its arrow. */
 function Rel({ text }: { text: string }) {
   return (
-    <span className="relative z-10 inline-block rounded-md border border-phase/25 bg-panel px-1.5 py-0.5 text-center text-[11.5px] font-medium leading-snug text-phase">
+    <span className="relative z-10 inline-block rounded-md bg-panel px-1.5 py-0.5 text-center text-[14px] font-medium leading-snug text-phase">
       {text}
     </span>
   );
@@ -27,15 +27,15 @@ function Rel({ text }: { text: string }) {
 
 function Box({ item, centre, left, className = '' }: { item: VisualItem; centre?: boolean; left?: boolean; className?: string }) {
   const tone = centre
-    ? 'border-phase bg-phase text-onaccent shadow-card'
+    ? 'border-phase bg-phase text-onaccent'
     : item.soft
-      ? 'border-dashed border-phase/50 bg-paper'
-      : 'border-phase/35 bg-panel shadow-card';
+      ? 'border-dashed border-phase/60 bg-panel'
+      : 'border-paper bg-paper';
   return (
-    <div className={`min-w-0 rounded-lg border px-2.5 py-2 leading-snug sm:px-3 ${tone} ${left ? 'text-left' : 'text-center'} ${className}`}>
-      <p className="hyphens-auto text-[14px] font-semibold [overflow-wrap:break-word]">{item.label}</p>
-      {item.value && <p className={'mt-0.5 font-mono text-[11px] ' + (centre ? 'text-onaccent' : 'text-phase')}>{item.value}</p>}
-      {item.note && <p className={'mt-0.5 text-[12.5px] ' + (centre ? 'text-onaccent' : 'text-ink/70')}>{item.note}</p>}
+    <div className={`min-w-0 rounded-xl border px-2.5 py-2.5 leading-snug sm:px-3 ${tone} ${left ? 'text-left' : 'text-center'} ${className}`}>
+      <p className="hyphens-auto text-[15px] font-semibold [overflow-wrap:break-word]">{item.label}</p>
+      {item.value && <p className={'mt-0.5 text-[14px] font-medium ' + (centre ? 'text-onaccent' : 'text-phase')}>{item.value}</p>}
+      {item.note && <p className={'mt-0.5 text-[14px] ' + (centre ? 'text-onaccent' : 'text-muted')}>{item.note}</p>}
     </div>
   );
 }
@@ -132,7 +132,7 @@ function OutList({ items, shared, className = '' }: { items: VisualItem[]; share
         return (
           <li
             key={it.label}
-            className={`relative pl-5 pt-3 sm:grid sm:items-center sm:py-1.5 sm:pl-0 ${rel ? 'sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)]' : 'sm:grid-cols-[2.5rem_minmax(0,1fr)]'}`}
+            className={`relative pl-6 pt-3 sm:grid sm:items-center sm:py-1.5 sm:pl-0 ${rel ? 'sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)]' : 'sm:grid-cols-[2.5rem_minmax(0,1fr)]'}`}
           >
             <span className={`absolute left-0 top-0 w-px ${LINE} ${i === n - 1 ? (rel ? 'h-5' : 'h-[30px]') + ' sm:bottom-1/2 sm:h-auto' : 'bottom-0'}`} />
             {/* Phone: stub and arrowhead pointing at the relationship */}
@@ -144,7 +144,7 @@ function OutList({ items, shared, className = '' }: { items: VisualItem[]; share
               <HeadRight className="absolute right-0 top-1/2 -translate-y-1/2" />
               {rel && <span className="relative ml-4 mr-4"><Rel text={rel} /></span>}
             </span>
-            {rel && <p className="mb-1 text-[11.5px] font-medium leading-snug text-phase sm:hidden">{rel}</p>}
+            {rel && <p className="mb-1 text-[14px] font-medium leading-snug text-phase sm:hidden">{rel}</p>}
             <Box item={it} left />
           </li>
         );
@@ -219,9 +219,9 @@ export function HubMap({ visual }: { visual: SectionVisualData }) {
 /** A relationship shared by every box in a list, written at the top of its spine. */
 function OutTrunkNote({ rel }: { rel: string }) {
   return (
-    <div className="relative ml-4 pl-5 pt-2">
+    <div className="relative ml-4 pl-6 pt-2">
       <span className={`absolute bottom-0 left-0 top-0 w-px ${LINE}`} />
-      <p className="text-[11.5px] font-medium leading-snug text-phase">{rel}</p>
+      <p className="text-[14px] font-medium leading-snug text-phase">{rel}</p>
     </div>
   );
 }
@@ -257,7 +257,7 @@ export function FlowMap({ visual }: { visual: SectionVisualData }) {
                   <Trunk rel={it.rel} head />
                 </div>
                 <div className={`w-full flex-col items-stretch px-1 ${hOnly}`}>
-                  {it.rel && <p className="mb-1 text-center text-[11.5px] font-medium leading-snug text-phase">{it.rel}</p>}
+                  {it.rel && <p className="mb-1 text-center text-[14px] font-medium leading-snug text-phase">{it.rel}</p>}
                   <div className="flex items-center">
                     <span className={`h-px flex-1 ${LINE}`} />
                     <HeadRight />

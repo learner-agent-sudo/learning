@@ -129,7 +129,7 @@ export function StrengthLegend({ sources, more = [] }: { sources: ContractSource
   ];
   return (
     <div className="mb-4">
-      <ul className="flex flex-wrap gap-x-3 gap-y-1 text-[11.5px] text-muted" aria-label="Source strength">
+      <ul className="flex flex-wrap gap-x-3 gap-y-1 text-[14px] text-muted" aria-label="Source strength">
         {used.map((s) => (
           <li key={s} className="inline-flex items-center gap-1.5" title={STRENGTH[s].title}>
             <span className={`h-2 w-2 rounded-full ${STRENGTH[s].bar}`} aria-hidden />
@@ -138,11 +138,11 @@ export function StrengthLegend({ sources, more = [] }: { sources: ContractSource
         ))}
       </ul>
       <details className="group/key">
-        <summary className="inline-flex min-h-9 cursor-pointer list-none items-center gap-1 text-xs font-medium text-ink/80 underline decoration-ink/30 underline-offset-2 hover:text-ink [&::-webkit-details-marker]:hidden">
+        <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 text-xs font-medium text-ink/80 underline decoration-ink/30 underline-offset-2 hover:text-ink [&::-webkit-details-marker]:hidden">
           <span className="group-open/key:hidden">What the labels mean</span>
           <span className="hidden group-open/key:inline">Hide the key</span>
         </summary>
-        <div className="mt-1 space-y-3 rounded-lg border border-line bg-panel px-3.5 py-3 text-[13px] leading-snug">
+        <div className="mt-1 space-y-3 rounded-lg border border-line bg-panel px-3.5 py-3 text-[15px] leading-snug">
           {groups.map((g) => (
             <div key={g.title}>
               <p className="kicker mb-1.5">{g.title}</p>
@@ -195,8 +195,8 @@ export function SourceList({ sources }: { sources: ContractSource[] }) {
         <li key={`${s.label}-${s.ref}`} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm">
           <StrengthPill strength={s.strength} />
           <span className="font-medium">{s.label}</span>
-          <span className="font-mono text-[12px] text-muted">{s.ref}</span>
-          {s.note && <span className="w-full text-[13px] text-ink/70">{s.note}</span>}
+          <span className="font-mono text-[14px] text-muted">{s.ref}</span>
+          {s.note && <span className="w-full text-[15px] text-ink/70">{s.note}</span>}
           {s.url && (
             <a
               href={s.url}

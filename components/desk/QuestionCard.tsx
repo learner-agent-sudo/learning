@@ -27,7 +27,7 @@ export function unitHref(u: SeenUnit): string {
 }
 
 const BTN =
-  'inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3.5 text-[13px] transition-colors focus-visible:outline-offset-1';
+  'inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3.5 text-[15px] transition-colors focus-visible:outline-offset-1';
 const OFF = 'border-line bg-panel text-ink hover:border-ink/30';
 const ON = 'border-ink bg-ink text-paper';
 
@@ -40,7 +40,7 @@ function Seconds({ raws }: { raws: string[] }) {
 
 function Source({ line }: { line: ResolvedLine }) {
   return (
-    <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-[11.5px] text-muted">
+    <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-[14px] text-muted">
       <span>
         {String(line.stage.index).padStart(2, '0')} {line.stage.title} · {line.unit.label}
         {line.stage.review === 'draft' && <span className="ml-1.5 text-amber-800 dark:text-amber-300">· fact-check pending</span>}
@@ -62,7 +62,7 @@ function Lines({ lines, show, upTo }: { lines: ResolvedLine[]; show: Show; upTo:
           {show === 'cues' ? (
             <p className="mt-1 leading-relaxed">
               {cueOf(l.raw)}
-              {citesOf(l.raw).length > 0 && <span className="ml-2 font-mono text-[12px] text-muted">{citesOf(l.raw).join(' · ')}</span>}
+              {citesOf(l.raw).length > 0 && <span className="ml-2 font-mono text-[14px] text-muted">{citesOf(l.raw).join(' · ')}</span>}
             </p>
           ) : (
             <>
@@ -84,7 +84,7 @@ function AlsoCovered({ lines, rec }: { lines: ResolvedLine[]; rec: SeenRecord })
   const units = Array.from(new Map(unseen.map((l) => [l.unit.id, l])).values());
   if (!units.length) return null;
   return (
-    <p className="mt-3 text-[12.5px] text-muted">
+    <p className="mt-3 text-[14px] text-muted">
       Also covered in:{' '}
       {units.map((l, i) => (
         <span key={l.unit.id}>
@@ -139,7 +139,7 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
     });
 
   return (
-    <article id={q.id} className="scroll-mt-24 rounded-xl border border-line bg-panel shadow-card">
+    <article id={q.id} className="scroll-mt-24 rounded-2xl bg-panel">
       <h3>
         <button
           type="button"
@@ -149,9 +149,9 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
         >
           <MessageSquareText className="mt-1 h-4 w-4 shrink-0 text-module" aria-hidden />
           <span className="min-w-0 flex-1">
-            <span className="block font-serif text-[1.1rem] font-semibold leading-snug">{q.ask}</span>
+            <span className="block text-[18px] font-bold leading-snug">{q.ask}</span>
             {stageOf && (
-              <span className="mt-1 block text-[12px] text-muted">
+              <span className="mt-1 block text-[14px] text-muted">
                 {String(stageOf.index).padStart(2, '0')} {stageOf.title}
                 {q.hk && ' · Hong Kong'}
                 {pinned && ' · pinned'}
@@ -175,7 +175,7 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
             </span>
           </div>
 
-          <p className="mt-3 text-[13px] text-muted">Answer it in your head or out loud, then look.</p>
+          <p className="mt-3 text-[15px] text-muted">Answer it in your head or out loud, then look.</p>
           <div className="mt-2 flex flex-wrap gap-1.5" role="group" aria-label="How much to show">
             {q.choices && (
               <button type="button" aria-pressed={choicesOpen} onClick={() => setChoicesOpen((c) => !c)} className={`${BTN} ${choicesOpen ? ON : OFF}`}>
@@ -211,7 +211,7 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
 
           {q.choices && choicesOpen && (
             <fieldset className="mt-4 rounded-lg border border-dashed border-line px-3.5 py-3">
-              <legend className="px-1 text-[13px] font-medium">{q.choices.prompt}</legend>
+              <legend className="px-1 text-[15px] font-medium">{q.choices.prompt}</legend>
               <div className="mt-1 grid gap-2">
                 {q.choices.options.map((o, i) => {
                   const r = o.pin ? resolvePin(o.pin) : null;
@@ -221,12 +221,12 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
                         type="button"
                         aria-pressed={picked.has(i)}
                         onClick={() => pick(i)}
-                        className={`w-full rounded-lg border px-3 py-2 text-left text-[14px] transition-colors ${picked.has(i) ? 'border-ink bg-ink/[0.06]' : 'border-line hover:border-ink/30'}`}
+                        className={`w-full rounded-lg border px-3 py-2 text-left text-[15px] transition-colors ${picked.has(i) ? 'border-ink bg-ink/[0.06]' : 'border-line hover:border-ink/30'}`}
                       >
                         {o.label}
                       </button>
                       {answered && (
-                        <div className="mt-1 pl-3 text-[13px] leading-relaxed text-ink/80">
+                        <div className="mt-1 pl-3 text-[15px] leading-relaxed text-ink/80">
                           <span className="font-medium">{o.in ? 'Part of the answer.' : 'Not the pick.'}</span>{' '}
                           {r && isSeen(rec, r.unit) ? (
                             <RichText text={r.raw} />
@@ -241,7 +241,7 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
                   );
                 })}
               </div>
-              {!answered && <p className="mt-2 text-[12px] text-muted">Pick, then open the whole answer to see why.</p>}
+              {!answered && <p className="mt-2 text-[14px] text-muted">Pick, then open the whole answer to see why.</p>}
             </fieldset>
           )}
 
@@ -280,7 +280,7 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
           )}
 
           <div className="mt-5">
-            <label htmlFor={`${q.id}-words`} className="text-[13px] font-medium">
+            <label htmlFor={`${q.id}-words`} className="text-[15px] font-medium">
               How I would say it
             </label>
             <textarea
@@ -291,7 +291,7 @@ export function QuestionCard({ q, rec, words, onWords, pinned, onPin, defaultOpe
               onBlur={() => draft !== words && onWords(draft)}
               rows={3}
               placeholder="Your own words: kept in this browser, in your backup and in your downloads."
-              className="mt-1.5 w-full rounded-lg border border-line bg-paper px-3 py-2 text-[14.5px] leading-relaxed focus:border-ink/40"
+              className="mt-1.5 w-full rounded-lg border border-line bg-paper px-3 py-2 text-[16px] leading-relaxed focus:border-ink/40"
             />
             <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2">
               <Seconds raws={draft.trim() ? [draft] : []} />

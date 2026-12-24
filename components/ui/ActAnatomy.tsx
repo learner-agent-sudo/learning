@@ -11,7 +11,7 @@ export function ActAnatomy({ anatomy, name }: { anatomy: CapAnatomy | null; name
         <ChevronRight className={CHEVRON} aria-hidden />
         <span className={TITLE}>
           Anatomy of the {name}
-          <span className="mt-1 block font-mono text-[11.5px] font-normal text-muted">
+          <span className="mt-1 block font-mono text-[14px] font-normal text-muted">
             {anatomy.parts.length} Parts · {anatomy.schedules.length} Schedules · as at {anatomy.versionDate}
           </span>
         </span>
@@ -25,7 +25,7 @@ export function ActAnatomy({ anatomy, name }: { anatomy: CapAnatomy | null; name
                 <tr key={p.num} className="border-t border-line/70 align-top">
                   <td className="whitespace-nowrap py-1.5 pr-3 font-mono text-xs font-medium text-phase">{p.num}</td>
                   <td className="py-1.5 pr-3">{p.heading}</td>
-                  <td className="whitespace-nowrap py-1.5 font-mono text-[11px] text-muted">{p.range}</td>
+                  <td className="whitespace-nowrap py-1.5 font-mono text-[13.5px] text-muted">{p.range}</td>
                 </tr>
               ))}
             </tbody>

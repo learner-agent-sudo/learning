@@ -1,5 +1,7 @@
 import type { BankingStage } from './banking';
 import { essentialsSections, noteSections, tab, type OutlineTab } from './outline';
+import { lawStage } from './lawStage';
+import type { VolumeStage } from '@/components/volume/types';
 
 // Section anchors inside the banking tools; the components use the same ids.
 export const BANK_SECTION = {
@@ -93,3 +95,12 @@ export function bankingOutline(stage: BankingStage): OutlineTab[] {
     tab('glossary', 'Glossary'),
   ];
 }
+
+/** The stage in the shape the reader uses. */
+export const bankingVolumeStage = (s: BankingStage): VolumeStage =>
+  lawStage(s, bankIdBase(s.id), [
+    ...(s.vendorKit ? [{ id: 'vendors', label: 'Vendors', count: s.vendorKit.terms.length }] : []),
+    ...(s.materialityKit ? [{ id: 'materiality', label: 'Materiality' }] : []),
+    ...(s.incidentKit ? [{ id: 'incidents', label: 'Incidents' }] : []),
+    ...(s.activityKit ? [{ id: 'activities', label: 'Activities', count: s.activityKit.activities.length }] : []),
+  ]);

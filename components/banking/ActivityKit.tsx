@@ -12,6 +12,7 @@ import { BulletList, SectionedPoints, SectionTitle } from '../ui/Bullets';
 import { SectionVisual } from '../ui/SectionVisual';
 import { ViewTabs } from '../ui/ViewTabs';
 import { SourceList, StrengthLegend, useStrengths } from './Sources';
+import { Points } from '../volume/Points';
 
 const REGIME: Record<Regime, { pill: string; dot: string; title: string }> = {
   'in-force': {
@@ -65,7 +66,7 @@ function RulesView({ act }: { act: Activity }) {
         <RichText text={act.summary} />
       </p>
       <div className="rounded-lg bg-phase/[0.06] px-3.5 py-3 ring-1 ring-phase/15">
-        <h4 className="mb-1.5 font-mono text-[10.5px] font-medium uppercase tracking-[0.12em] text-phase">
+        <h4 className="mb-1.5 font-mono text-[13px] font-medium text-phase">
           Can the bank do it?
         </h4>
         <p className="leading-relaxed">
@@ -156,15 +157,15 @@ function ActivityCard({
         <ChevronRight className={CHEVRON} aria-hidden />
         <span className={`${TITLE} min-w-0`}>
           {act.title}
-          <span className="mt-1 line-clamp-2 text-[13px] font-normal leading-snug text-ink/65 group-open:hidden">
+          <span className="mt-1 line-clamp-2 text-[15px] font-normal leading-snug text-ink/65 group-open:hidden">
             {plain(act.route)}
           </span>
           <span className="mt-1.5 flex flex-wrap gap-1">
-            <span className="rounded-full bg-ink/[0.06] px-2 py-px text-[10.5px] font-normal text-muted">
+            <span className="rounded-full bg-ink/[0.06] px-2 py-px text-[13px] font-normal text-muted">
               {GROUP_LABEL[act.group]}
             </span>
             {act.regulators.map((r) => (
-              <span key={r} className="rounded-full border border-line px-2 py-px text-[10.5px] font-normal text-muted">
+              <span key={r} className="rounded-full border border-line px-2 py-px text-[13px] font-normal text-muted">
                 {r}
               </span>
             ))}
@@ -176,7 +177,7 @@ function ActivityCard({
             {REGIME_LABEL[act.regime]}
           </span>
           {done > 0 && (
-            <span className="font-mono text-[11px] text-muted" title="Launch gates confirmed">
+            <span className="font-mono text-[13.5px] text-muted" title="Launch gates confirmed">
               {done}/{act.gates.length} gates
             </span>
           )}
@@ -257,7 +258,7 @@ export function ActivityKit({
   return (
     <div className="space-y-10">
       <section id={ids.route}>
-        <BulletList items={kit.intro} />
+        <Points points={kit.intro} />
         {routeTitle && (
           <div className="mt-8">
             <SectionTitle>{routeTitle}</SectionTitle>
@@ -288,7 +289,7 @@ export function ActivityKit({
           live, and the sources with their legal force. Ticks stay in this browser and go into the launch notes.
         </p>
 
-        <div className="mb-4 rounded-xl border border-line bg-panel px-4 py-3.5 shadow-card">
+        <div className="mb-4 rounded-2xl bg-panel px-4 py-3.5">
           <div className="flex flex-wrap items-end gap-3">
             <label className="min-w-[14rem] flex-1">
               <span className="kicker mb-1.5 block">Find an activity</span>

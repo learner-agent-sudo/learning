@@ -25,6 +25,7 @@ import { Bracketed, CopyButton, SHOW_ALL_CLAUSES, openClause } from './Wording';
 import { Crosswalk } from './Crosswalk';
 import { useBankingModule } from './ModuleContext';
 import { SourceList, StrengthLegend, useStrengths } from './Sources';
+import { Points } from '../volume/Points';
 
 // How hard to hold the line in negotiation.
 export const STANCE: Record<Stance, { chip: string; dot: string; title: string }> = {
@@ -128,7 +129,7 @@ function Positions({ pb }: { pb: ClausePlaybook }) {
     <div className="divide-y divide-line/80 rounded-lg border border-line">
       {rows.map((r) => (
         <div key={r.label} className="grid gap-x-4 gap-y-1.5 px-3.5 py-3 sm:grid-cols-[6.5rem_minmax(0,1fr)]">
-          <h5 className={`pt-0.5 font-mono text-[10.5px] font-medium uppercase tracking-[0.12em] ${r.tone}`}>{r.label}</h5>
+          <h5 className={`pt-0.5 font-mono text-[13px] font-medium ${r.tone}`}>{r.label}</h5>
           <BulletList items={r.items} />
         </div>
       ))}
@@ -141,7 +142,7 @@ function PlaybookView({ term, pb }: { term: ContractTerm; pb: ClausePlaybook }) 
   return (
     <div className="space-y-5">
       <p className={`flex flex-wrap items-baseline gap-x-2 gap-y-1 rounded-lg px-3.5 py-2.5 text-sm leading-relaxed ring-1 ${st.chip}`}>
-        <span className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.12em]">{STANCE_LABEL[pb.stance]}</span>
+        <span className="font-mono text-[13px] font-semibold">{STANCE_LABEL[pb.stance]}</span>
         <span className="text-ink/85">
           <RichText text={pb.why} />
         </span>
@@ -154,14 +155,14 @@ function PlaybookView({ term, pb }: { term: ContractTerm; pb: ClausePlaybook }) 
           </h4>
           <CopyButton text={modelText(term)} label="Copy clause" />
         </div>
-        <div className="space-y-2.5 font-serif text-[1.02rem] leading-relaxed">
+        <div className="space-y-2.5 text-[1.02rem] leading-relaxed">
           {pb.model.map((m, i) => (
             <p key={i}>
               <Bracketed text={m} />
             </p>
           ))}
         </div>
-        <p className="mt-3 text-[12px] text-muted">
+        <p className="mt-3 text-[14px] text-muted">
           Bracketed text marks a choice or an illustrative figure. Defined terms are listed above the clauses.
         </p>
       </div>
@@ -172,12 +173,12 @@ function PlaybookView({ term, pb }: { term: ContractTerm; pb: ClausePlaybook }) 
         <dl className="space-y-3">
           {pb.pushback.map((p) => (
             <div key={p.says} className="rounded-lg border border-line px-3.5 py-2.5">
-              <dt className="text-sm italic text-ink/80">
-                <span className="mr-1.5 font-mono text-[10.5px] not-italic uppercase tracking-[0.12em] text-muted">Vendor</span>
+              <dt className="text-[16px]">
+                <span className="mr-1.5 font-mono text-[13px] not-italic text-muted">Vendor</span>
                 <RichText text={p.says} />
               </dt>
               <dd className="mt-1.5 leading-relaxed">
-                <span className="mr-1.5 font-mono text-[10.5px] uppercase tracking-[0.12em] text-phase">Reply</span>
+                <span className="mr-1.5 font-mono text-[13px] text-phase">Reply</span>
                 <RichText text={p.reply} />
               </dd>
             </div>
@@ -186,7 +187,7 @@ function PlaybookView({ term, pb }: { term: ContractTerm; pb: ClausePlaybook }) 
       </Block>
       {term.drafting && term.drafting.length > 0 && (
         <div className="rounded-lg bg-phase/[0.06] px-3.5 py-3 ring-1 ring-phase/15">
-          <h4 className="mb-2 flex items-center gap-1.5 font-mono text-[10.5px] font-medium uppercase tracking-[0.12em] text-phase">
+          <h4 className="mb-2 flex items-center gap-1.5 font-mono text-[13px] font-medium text-phase">
             <PenLine className="h-3.5 w-3.5" aria-hidden /> More drafting notes
           </h4>
           <BulletList items={term.drafting} />
@@ -226,7 +227,7 @@ function RequireView({ term, homes }: { term: ContractTerm; homes: Homes }) {
       </Block>
       {!term.playbook && term.drafting && term.drafting.length > 0 && (
         <div className="rounded-lg bg-phase/[0.06] px-3.5 py-3 ring-1 ring-phase/15">
-          <h4 className="mb-2 flex items-center gap-1.5 font-mono text-[10.5px] font-medium uppercase tracking-[0.12em] text-phase">
+          <h4 className="mb-2 flex items-center gap-1.5 font-mono text-[13px] font-medium text-phase">
             <PenLine className="h-3.5 w-3.5" aria-hidden /> Drafting and negotiation
           </h4>
           <BulletList items={term.drafting} />
@@ -279,7 +280,7 @@ function ReviewBar({
                 />
                 <span
                   className={
-                    'inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
+                    'inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
                     (on ? STATUS[s].on : 'border-line bg-panel text-muted hover:text-ink')
                   }
                 >
@@ -332,13 +333,13 @@ function TermCard({
         <ChevronRight className={CHEVRON} aria-hidden />
         <span className={`${TITLE} min-w-0`}>
           {term.title}
-          <span className="mt-1 line-clamp-2 text-[13px] font-normal leading-snug text-ink/65 group-open:hidden">
+          <span className="mt-1 line-clamp-2 text-[15px] font-normal leading-snug text-ink/65 group-open:hidden">
             {term.summary}
           </span>
           <span className="mt-1.5 flex flex-wrap gap-1">
             {pb && (
               <span
-                className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[10.5px] font-medium ring-1 ${STANCE[pb.stance].chip}`}
+                className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[13px] font-medium ring-1 ${STANCE[pb.stance].chip}`}
                 title={stanceTitle(pb.stance)}
               >
                 <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${STANCE[pb.stance].dot}`} />
@@ -347,7 +348,7 @@ function TermCard({
             )}
             {term.home && homes && (
               <span
-                className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[10.5px] font-medium ring-1 ${HOME_TONE[term.home].chip}`}
+                className={`inline-flex items-center gap-1 rounded-full px-2 py-px text-[13px] font-medium ring-1 ${HOME_TONE[term.home].chip}`}
                 title={`Sits in: ${homes[term.home].label}`}
               >
                 <Layers className="h-2.5 w-2.5" aria-hidden />
@@ -355,7 +356,7 @@ function TermCard({
               </span>
             )}
             {term.appliesTo.map((a) => (
-              <span key={a} className="rounded-full bg-ink/[0.06] px-2 py-px text-[10.5px] font-normal text-muted">
+              <span key={a} className="rounded-full bg-ink/[0.06] px-2 py-px text-[13px] font-normal text-muted">
                 {applies[a] ?? a}
               </span>
             ))}
@@ -390,11 +391,11 @@ function PlaybookGuide({ kit, stanceTitle }: { kit: KitPlaybook; stanceTitle: (s
   return (
     <div className="mb-5 rounded-xl border border-phase/25 bg-phase/[0.05] px-4 py-4 sm:px-5">
       <h3 className="kicker text-phase">Using the playbook</h3>
-      <BulletList items={kit.intro} className="mt-3" />
+      <Points points={kit.intro} className="mt-3" />
       <ul className="mt-4 grid gap-2 sm:grid-cols-3" aria-label="Stances">
         {STANCES.map((s) => (
-          <li key={s} className={`rounded-lg px-3 py-2 text-[13px] leading-snug ring-1 ${STANCE[s].chip}`}>
-            <span className="mb-0.5 flex items-center gap-1.5 font-mono text-[10.5px] font-semibold uppercase tracking-[0.12em]">
+          <li key={s} className={`rounded-lg px-3 py-2 text-[15px] leading-snug ring-1 ${STANCE[s].chip}`}>
+            <span className="mb-0.5 flex items-center gap-1.5 font-mono text-[13px] font-semibold">
               <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${STANCE[s].dot}`} />
               {STANCE_LABEL[s]}
             </span>
@@ -408,7 +409,7 @@ function PlaybookGuide({ kit, stanceTitle }: { kit: KitPlaybook; stanceTitle: (s
             <ChevronRight className="h-3.5 w-3.5 transition-transform group-open/d:rotate-90" aria-hidden />
             Who approves a deviation
           </summary>
-          <BulletList items={kit.escalation} className="mt-3" />
+          <Points points={kit.escalation} className="mt-3" />
         </details>
         <details className="group/e w-full">
           <summary className={INNER_DISCLOSURE}>
@@ -418,7 +419,7 @@ function PlaybookGuide({ kit, stanceTitle }: { kit: KitPlaybook; stanceTitle: (s
           <dl className="mt-3 grid gap-x-4 gap-y-2 text-sm sm:grid-cols-[9rem_minmax(0,1fr)]">
             {kit.definitions.map((d) => (
               <div key={d.term} className="contents">
-                <dt className="font-serif font-semibold">&lsquo;{d.term}&rsquo;</dt>
+                <dt className="font-semibold">&lsquo;{d.term}&rsquo;</dt>
                 <dd className="leading-relaxed text-ink/85">
                   <RichText text={d.meaning} />
                 </dd>
@@ -547,7 +548,7 @@ export function VendorKit({ kit, stageId }: { kit: Kit; stageId: string }) {
             <Recent recent={kit.recent} stageId={stageId} />
           </div>
         )}
-        <BulletList items={kit.intro} />
+        <Points points={kit.intro} />
         <SectionVisual visual={kit.lifecycle} />
       </section>
 
@@ -612,7 +613,7 @@ export function VendorKit({ kit, stageId }: { kit: Kit; stageId: string }) {
           stay in this browser and go into the downloads.
         </p>
 
-        <div className="mb-4 rounded-xl border border-line bg-panel px-4 py-3.5 shadow-card">
+        <div className="mb-4 rounded-2xl bg-panel px-4 py-3.5">
           <div className="flex flex-wrap items-end gap-3">
             <label className="min-w-[14rem] flex-1">
               <span className="kicker mb-1.5 block">Contract under review</span>

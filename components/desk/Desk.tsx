@@ -35,7 +35,7 @@ type Words = Record<string, { text: string; at: number }>;
 type Order = 'stage' | 'recent' | 'oldest';
 
 const BTN =
-  'inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-[13px] text-ink transition-colors hover:border-ink/30 focus-visible:outline-offset-1';
+  'inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-[15px] text-ink transition-colors hover:border-ink/30 focus-visible:outline-offset-1';
 const STAGE_INDEX = Object.fromEntries(SW_STAGES.map((s) => [s.id, s.index]));
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -217,28 +217,28 @@ export function Desk() {
     <GlossaryProvider value={defineSwTerm}>
       <AbbrProvider value={SW_ABBR}>
         <div style={toneVars('--module', TONES.amber)}>
-          <main className="mx-auto max-w-3xl px-4 pb-16 pt-6 sm:px-6 sm:pt-8">
+          <main className="mx-auto max-w-2xl px-5 pb-16 pt-4 lg:pt-8">
             <div className="flex items-center justify-between gap-4">
-              <Link href="/software-ip/" className="inline-flex min-h-10 items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink">
+              <Link href="/software-ip/" className="inline-flex min-h-11 items-center gap-2 font-semibold">
                 <ArrowLeft className="h-4 w-4" aria-hidden />
                 Open source &amp; software IP
               </Link>
               <ThemeToggle />
             </div>
-            <p className="kicker mt-10 text-module">Open source &amp; software IP</p>
-            <h1 className="mt-2 font-serif text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">The Desk</h1>
-            <p className="mt-4 text-[1.05rem] leading-relaxed text-ink/80">
+            <p className="kicker mt-6">Open source &amp; software IP</p>
+            <h1 className="mt-1 text-[32px] font-bold leading-[1.12] tracking-[-0.02em] lg:text-[44px]">The Desk</h1>
+            <p className="mt-3 text-[17px] leading-normal">
               Questions an interview panel might put to counsel at a bank or fintech, answered in the site&apos;s own
               sentences, from what you have read. A question appears once you have read the sections that answer it.
               Nothing is scored, timed or due.
             </p>
-            <p className="mt-3 rounded-lg bg-amber-50/80 px-3.5 py-2.5 text-[13px] leading-relaxed text-amber-950 ring-1 ring-amber-200/70 dark:bg-amber-400/10 dark:text-amber-100 dark:ring-amber-300/20">
-              This volume&apos;s stages are still marked <em>Fact-check pending</em>. Before you rely on a point in an
+            <p className="mt-4 rounded-2xl bg-panel px-4 py-3.5 text-[15px] leading-normal">
+              This volume&apos;s stages are still marked <strong>Fact-check pending</strong>. Before you rely on a point in an
               interview, open it with &ldquo;Show me in the text&rdquo; and check its source.
             </p>
 
-            <div className="mt-8 grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto_auto]">
-              <label className="relative block">
+            <div className="mt-6 grid grid-cols-2 gap-2.5">
+              <label className="relative col-span-2 block">
                 <span className="sr-only">Find where I read it</span>
                 <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" aria-hidden />
                 <input
@@ -246,20 +246,20 @@ export function Desk() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Find where I read it, e.g. patent grant"
-                  className="min-h-11 w-full rounded-full border border-line bg-panel pl-9 pr-4 text-[14.5px]"
+                  className="min-h-12 w-full rounded-xl border-2 border-line bg-panel pl-9 pr-4 text-[16px]"
                 />
               </label>
-              <label className="flex items-center gap-2 text-[13px] text-muted">
-                <span className="sr-only sm:not-sr-only">Order</span>
-                <select value={order} onChange={(e) => setOrder(e.target.value as Order)} className="min-h-11 rounded-full border border-line bg-panel px-3 text-[13.5px] text-ink">
+              <label className="col-span-2 block">
+                <span className="sr-only">Order</span>
+                <select value={order} onChange={(e) => setOrder(e.target.value as Order)} className="min-h-12 w-full min-w-0 rounded-xl border-2 border-line bg-panel px-3 text-[16px] text-ink">
                   <option value="stage">In stage order</option>
                   <option value="recent">Read most recently first</option>
                   <option value="oldest">Read longest ago first</option>
                 </select>
               </label>
-              <label className="flex items-center gap-2 text-[13px] text-muted">
+              <label className="block min-w-0">
                 <span className="sr-only">Stage</span>
-                <select value={stage} onChange={(e) => setStage(e.target.value)} className="min-h-11 max-w-full rounded-full border border-line bg-panel px-3 text-[13.5px] text-ink">
+                <select value={stage} onChange={(e) => setStage(e.target.value)} className="min-h-12 w-full min-w-0 rounded-xl border-2 border-line bg-panel px-3 text-[16px] text-ink">
                   <option value="all">All stages</option>
                   {SW_STAGES.map((s) => (
                     <option key={s.id} value={s.id}>
@@ -268,10 +268,10 @@ export function Desk() {
                   ))}
                 </select>
               </label>
-              <label className="flex items-center gap-2 text-[13px] text-muted">
+              <label className="block min-w-0">
                 <span className="sr-only">Law</span>
-                <select value={law} onChange={(e) => setLaw(e.target.value as 'all' | 'us' | 'hk')} className="min-h-11 rounded-full border border-line bg-panel px-3 text-[13.5px] text-ink">
-                  <option value="all">US and Hong Kong</option>
+                <select value={law} onChange={(e) => setLaw(e.target.value as 'all' | 'us' | 'hk')} className="min-h-12 w-full min-w-0 rounded-xl border-2 border-line bg-panel px-3 text-[16px] text-ink">
+                  <option value="all">US and HK</option>
                   <option value="us">US law questions</option>
                   <option value="hk">Hong Kong questions</option>
                 </select>
@@ -279,10 +279,10 @@ export function Desk() {
             </div>
 
             {found && (
-              <section aria-label="Where you read it" className="mt-6 rounded-xl border border-line bg-panel px-4 py-4 sm:px-5">
+              <section aria-label="Where you read it" className="mt-6 rounded-2xl bg-panel px-4 py-4">
                 <h2 className="kicker">Where you read it</h2>
                 {found.units.length === 0 && found.questions.length === 0 && (
-                  <p className="mt-2 text-[14px] text-muted">Nothing you have read matches. Only what you have read is searched.</p>
+                  <p className="mt-2 text-[15px] text-muted">Nothing you have read matches. Only what you have read is searched.</p>
                 )}
                 <ul className="mt-2 divide-y divide-line">
                   {found.questions.map((q) => (
@@ -290,7 +290,7 @@ export function Desk() {
                       <a href={`#${q.id}`} onClick={() => setHashId(q.id)} className="font-medium underline-offset-4 hover:underline">
                         {q.ask}
                       </a>
-                      <span className="ml-2 text-[12px] text-muted">question</span>
+                      <span className="ml-2 text-[14px] text-muted">question</span>
                     </li>
                   ))}
                   {found.units.map((u) => {
@@ -300,7 +300,7 @@ export function Desk() {
                         <Link href={unitHref(u)} className="font-medium underline-offset-4 hover:underline">
                           {String(s.index).padStart(2, '0')} {s.title} · {u.label}
                         </Link>
-                        <p className="mt-0.5 text-[13.5px] leading-relaxed text-ink/75">{snippet(u.text, tokens[0])}</p>
+                        <p className="mt-0.5 text-[15px] leading-relaxed text-ink/75">{snippet(u.text, tokens[0])}</p>
                       </li>
                     );
                   })}
@@ -310,7 +310,7 @@ export function Desk() {
 
             <section aria-label="Questions" className="mt-8">
               {ready.length === 0 ? (
-                <div className="rounded-xl border border-dashed border-line px-5 py-6 text-[14.5px] leading-relaxed text-ink/80">
+                <div className="rounded-xl border border-dashed border-line px-5 py-6 text-[16px] leading-relaxed text-ink/80">
                   <p>
                     The Desk fills as you read. A question appears once you have read the sections that answer it, on
                     this device. If you have already read this volume, or read it on another device, say so under{' '}
@@ -347,9 +347,9 @@ export function Desk() {
             )}
 
             <section id="read" aria-labelledby="read-title" className="mt-12 scroll-mt-6 border-t border-line pt-6">
-              <h2 id="read-title" className="font-serif text-2xl font-semibold">What you have read</h2>
-              <p className="mt-2 text-[14px] leading-relaxed text-ink/80">
-                This browser notes a section once it has been on screen long enough to skim, and a provision once its
+              <h2 id="read-title" className="text-[22px] font-bold leading-tight">What you have read</h2>
+              <p className="mt-2 text-[15px] leading-relaxed text-ink/80">
+                This browser notes a step once you tap &ldquo;Got it&rdquo; or it has been on screen long enough to skim, and a provision once its
                 card has been open. The Desk uses only these. A section that changes on the site counts as unread
                 again. {anyRead && `Last noted ${dayToDate(lastDay)}.`}
               </p>
@@ -388,7 +388,7 @@ export function Desk() {
                       <Link href={`/software-ip/#${s.id}`} className="font-medium underline-offset-4 hover:underline">
                         {String(s.index).padStart(2, '0')} {s.title}
                       </Link>
-                      <span className="flex gap-3 text-[12.5px]">
+                      <span className="flex gap-3 text-[14px]">
                         <button type="button" onClick={() => markSeen(SW_MODULE, swUnits(s))} className="min-h-8 text-muted underline-offset-4 hover:text-ink hover:underline">
                           Count as read
                         </button>
@@ -400,7 +400,7 @@ export function Desk() {
                       </span>
                     </div>
                     {read.length > 0 && (
-                      <p className="mt-1 text-[12.5px] leading-relaxed text-muted">{read.map((u) => u.label).join(' · ')}</p>
+                      <p className="mt-1 text-[14px] leading-relaxed text-muted">{read.map((u) => u.label).join(' · ')}</p>
                     )}
                   </li>
                 ))}
@@ -408,8 +408,8 @@ export function Desk() {
             </section>
 
             <section aria-labelledby="settings-title" className="mt-10 border-t border-line pt-6">
-              <h2 id="settings-title" className="font-serif text-2xl font-semibold">While you read</h2>
-              <label className="mt-3 flex items-start gap-3 text-[14.5px] leading-relaxed">
+              <h2 id="settings-title" className="text-[22px] font-bold leading-tight">While you read</h2>
+              <label className="mt-3 flex items-start gap-3 text-[16px] leading-relaxed">
                 <input type="checkbox" checked={settings.reading} onChange={(e) => setSetting({ reading: e.target.checked })} className="mt-1 h-4 w-4" />
                 <span>
                   Show a colleague&apos;s question just above the section that answers it. It asks nothing of you, and
@@ -419,8 +419,8 @@ export function Desk() {
             </section>
 
             <section aria-labelledby="backup-title" className="mt-10 border-t border-line pt-6">
-              <h2 id="backup-title" className="font-serif text-2xl font-semibold">Phone and desktop</h2>
-              <p className="mt-2 text-[14px] leading-relaxed text-ink/80">
+              <h2 id="backup-title" className="text-[22px] font-bold leading-tight">Phone and desktop</h2>
+              <p className="mt-2 text-[15px] leading-relaxed text-ink/80">
                 What you have read, your words and your pins stay in this browser. To move them to another device,
                 download a backup here and restore it there; the two are merged. Safari can clear a site&apos;s stored
                 data after seven days without a visit, so keep the file, or add the site to your home screen.
@@ -444,7 +444,7 @@ export function Desk() {
                   }}
                 />
               </div>
-              <p role="status" className="mt-2 text-[13px] text-muted">
+              <p role="status" className="mt-2 text-[15px] text-muted">
                 {message}
               </p>
             </section>

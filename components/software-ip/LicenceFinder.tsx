@@ -11,15 +11,10 @@ import { chipClass, PILL_BASE } from '../cardStyles';
 import { SectionTitle } from '../ui/Bullets';
 import { StatuteText } from '../ui/StatuteText';
 import { SourceList, StrengthLegend } from '../banking/Sources';
+import { FINDER_SECTION } from '@/lib/finderSections';
+import { Points } from '../volume/Points';
 
 const KEY = 'software-ip:finder:v1';
-
-export const FINDER_SECTION = {
-  pick: 'finder-pick',
-  duties: 'finder-duties',
-  combine: 'finder-combine',
-  table: 'finder-table',
-} as const;
 
 interface Saved {
   licence: string;
@@ -130,13 +125,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
 
   return (
     <div className="space-y-10">
-      <div className="space-y-2 text-[15px] leading-relaxed text-ink/85">
-        {kit.intro.map((p, i) => (
-          <p key={i}>
-            <RichText text={p} />
-          </p>
-        ))}
-      </div>
+      <Points points={kit.intro} />
 
       <section id={FINDER_SECTION.pick} aria-labelledby="finder-pick-title">
         <SectionTitle>
@@ -148,7 +137,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
               <p className="kicker mb-1.5" title={f.blurb}>
                 {f.label}
               </p>
-              <p className="mb-2 text-[13px] text-muted">{f.blurb}</p>
+              <p className="mb-2 text-[15px] text-muted">{f.blurb}</p>
               <div className="flex flex-wrap gap-1.5" role="group" aria-label={f.label}>
                 {f.licences.map((x) => (
                   <button
@@ -186,7 +175,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
               );
             })}
           </div>
-          <p className="mt-2 text-[13px] text-muted" aria-live="polite">
+          <p className="mt-2 text-[15px] text-muted" aria-live="polite">
             {state.uses.length
               ? `Showing what ${l.id} asks for when the bank does: ${state.uses.map(useLabel).join(', ').toLowerCase()}.`
               : 'No use chosen: every duty in the licence is shown, with the uses that set it off.'}
@@ -201,7 +190,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
               <button
                 type="button"
                 onClick={() => download(`licence-notes-${l.id.toLowerCase()}.md`, notes(kit, l, state.uses), 'text/markdown;charset=utf-8')}
-                className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs font-medium text-ink hover:border-ink/30"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs font-medium text-ink hover:border-ink/30"
               >
                 <Download className="h-3.5 w-3.5" aria-hidden /> Notes (.md)
               </button>
@@ -209,7 +198,7 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
                 <button
                   type="button"
                   onClick={() => update({ uses: [] })}
-                  className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs font-medium text-muted hover:text-ink"
+                  className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-panel px-3.5 text-xs font-medium text-muted hover:text-ink"
                 >
                   <RotateCcw className="h-3.5 w-3.5" aria-hidden /> Clear uses
                 </button>
@@ -219,9 +208,9 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
         >
           <span id="finder-duties-title">2. What {l.id} asks of the bank</span>
         </SectionTitle>
-        <div className="rounded-xl border border-line bg-panel p-4 shadow-card sm:p-5">
+        <div className="rounded-2xl bg-panel p-4 sm:p-5">
           <div className="flex flex-wrap items-baseline gap-2">
-            <h3 className="font-serif text-xl font-semibold leading-tight">{l.name}</h3>
+            <h3 className="text-xl font-semibold leading-tight">{l.name}</h3>
             <span className={`${PILL_BASE} bg-ink/5 text-ink/70`}>{familyLabel(l.family)}</span>
             <span className={`${PILL_BASE} ${l.osi ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-400/15 dark:text-emerald-200' : 'bg-amber-50 text-amber-800 dark:bg-amber-400/15 dark:text-amber-200'}`}>
               {l.osi ? 'OSI approved' : 'Not OSI approved'}
@@ -275,10 +264,10 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
               <h4 className="kicker mb-2 mt-5 flex items-center gap-1.5">
                 <TriangleAlert className="h-3.5 w-3.5" aria-hidden /> Watch for
               </h4>
-              <ul className="space-y-1.5 text-[14.5px] leading-relaxed text-ink/85">
+              <ul className="space-y-1.5 text-[16px] leading-relaxed text-ink/85">
                 {l.watch.map((w, i) => (
                   <li key={i} className="relative pl-4">
-                    <span className="absolute left-0 top-[0.6em] h-1.5 w-1.5 rotate-45 bg-phase" aria-hidden />
+                    <span className="absolute left-0 top-[0.6em] h-1.5 w-1.5 rounded-full bg-phase" aria-hidden />
                     <RichText text={w} />
                   </li>
                 ))}
@@ -333,9 +322,9 @@ export function LicenceFinder({ kit }: { kit: LicenceKit }) {
                 onClick={() => update({ a: c.a, b: c.b })}
                 className="flex w-full flex-wrap items-center gap-x-2 gap-y-1 px-4 py-2.5 text-left text-sm hover:bg-ink/[0.025]"
               >
-                <span className="font-mono text-[12.5px]">{c.a}</span>
+                <span className="font-mono text-[14px]">{c.a}</span>
                 <ArrowRight className="h-3.5 w-3.5 text-muted" aria-hidden />
-                <span className="font-mono text-[12.5px]">{c.b}</span>
+                <span className="font-mono text-[14px]">{c.b}</span>
                 <span className={`${PILL_BASE} ml-auto ${VERDICT[c.verdict].tone}`}>{VERDICT[c.verdict].label}</span>
               </button>
             </li>

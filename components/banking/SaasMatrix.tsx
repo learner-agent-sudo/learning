@@ -4,8 +4,8 @@ import { ArrowDownRight, ChevronRight, ShieldAlert } from 'lucide-react';
 import type { SaasMatrix as Matrix } from '@/lib/banking';
 import { plain } from '@/lib/vendorExport';
 import { RichText } from '../RichText';
-import { BulletList } from '../ui/Bullets';
 import { Bracketed, CopyButton, openClause } from './Wording';
+import { Points } from '../volume/Points';
 
 const CELL = 'align-top px-3 py-3 max-md:block max-md:w-auto max-md:px-0 max-md:py-1.5';
 // On phones each row becomes a card and each cell is labelled.
@@ -23,8 +23,8 @@ export function SaasMatrix({
 }) {
   return (
     <div>
-      <BulletList items={matrix.intro} className="mb-4" />
-      <div className="overflow-hidden rounded-xl border border-line bg-panel shadow-card max-md:border-0 max-md:bg-transparent max-md:shadow-none">
+      <Points points={matrix.intro} className="mb-4" />
+      <div className="overflow-hidden rounded-2xl bg-panel max-md:border-0 max-md:bg-transparent max-md:shadow-none">
         <table className="w-full border-collapse text-left text-sm leading-relaxed max-md:block">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-paper/60 max-md:hidden">
@@ -40,9 +40,9 @@ export function SaasMatrix({
             {matrix.rows.map((r) => (
               <tr
                 key={r.term}
-                className="border-b border-line/70 last:border-b-0 max-md:block max-md:rounded-xl max-md:border max-md:border-line max-md:bg-panel max-md:px-4 max-md:py-3 max-md:shadow-card"
+                className="border-b border-line/70 last:border-b-0 max-md:block max-md:rounded-2xl max-md:bg-panel max-md:px-4 max-md:py-3 max-md:"
               >
-                <th scope="row" className={`${CELL} w-[17%] font-serif text-[15px] font-semibold leading-snug`}>
+                <th scope="row" className={`${CELL} w-[17%] text-[15px] font-semibold leading-snug`}>
                   {r.saasTerm}
                   <button
                     type="button"
@@ -60,14 +60,14 @@ export function SaasMatrix({
                   <RichText text={r.ask} />
                   <span className="mt-1.5 flex flex-wrap gap-1">
                     {r.refs.map((ref) => (
-                      <span key={ref} className="rounded-full bg-ink/[0.06] px-2 py-px font-mono text-[10.5px] text-muted">
+                      <span key={ref} className="rounded-full bg-ink/[0.06] px-2 py-px font-mono text-[13px] text-muted">
                         {ref}
                       </span>
                     ))}
                   </span>
                 </td>
                 <td data-label="Where to land" className={LABELLED}>
-                  <p className="flex gap-1.5 text-[13px] leading-snug">
+                  <p className="flex gap-1.5 text-[15px] leading-snug">
                     <ShieldAlert className="mt-0.5 h-3.5 w-3.5 shrink-0 text-rose-600 dark:text-rose-300" aria-hidden />
                     <span>
                       <span className="font-semibold">Hold the line: </span>
@@ -79,7 +79,7 @@ export function SaasMatrix({
                       <ChevronRight className="h-3.5 w-3.5 transition-transform group-open/c:rotate-90" aria-hidden />
                       Compromise wording
                     </summary>
-                    <div className="mt-2 space-y-1.5 rounded-lg bg-paper/70 px-3 py-2.5 font-serif text-[14.5px] leading-relaxed ring-1 ring-line">
+                    <div className="mt-2 space-y-1.5 rounded-lg bg-paper/70 px-3 py-2.5 text-[16px] leading-relaxed ring-1 ring-line">
                       {r.compromise.map((c) => (
                         <p key={c.slice(0, 16)}>
                           <Bracketed text={c} />

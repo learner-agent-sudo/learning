@@ -19,6 +19,7 @@ import { SectionVisual } from '../ui/SectionVisual';
 import { useBankingModule } from './ModuleContext';
 import { SourceList, StrengthLegend, useStrengths } from './Sources';
 import { openClause } from './Wording';
+import { Points } from '../volume/Points';
 
 const EMPTY: OnboardingState = { deal: '', picks: [], showAll: false, items: {} };
 
@@ -117,14 +118,14 @@ function StepCard({
           <span aria-hidden className={`${EDGE} ${top.bar}`} />
           <ChevronRight className={CHEVRON} aria-hidden />
           <span className={`${TITLE} min-w-0 ${done ? 'text-ink/60' : ''}`}>
-            <span className="mr-1.5 font-mono text-[11px] font-normal text-muted">{n}</span>
+            <span className="mr-1.5 font-mono text-[13.5px] font-normal text-muted">{n}</span>
             {item.title}
             <span className="mt-1.5 flex flex-wrap gap-1">
               {item.owner.map((o, i) => (
                 <span
                   key={o}
                   className={
-                    'rounded-full px-2 py-px text-[10.5px] ' +
+                    'rounded-full px-2 py-px text-[13px] ' +
                     (i === 0 ? 'bg-ink/[0.09] font-medium text-ink/80' : 'bg-ink/[0.05] font-normal text-muted')
                   }
                   title={i === 0 ? 'Leads' : 'Involved'}
@@ -185,7 +186,7 @@ function StepCard({
                     key={t}
                     type="button"
                     onClick={() => onClause(t)}
-                    className="inline-flex min-h-9 items-center gap-1 rounded-full border border-line bg-paper px-3 text-left text-xs font-medium text-ink transition-colors hover:border-ink/30"
+                    className="inline-flex min-h-11 items-center gap-1 rounded-full border border-line bg-paper px-3 text-left text-xs font-medium text-ink transition-colors hover:border-ink/30"
                   >
                     {terms[t].title}
                     <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden />
@@ -195,7 +196,7 @@ function StepCard({
                   <button
                     type="button"
                     onClick={() => onTab(item.tab!)}
-                    className="inline-flex min-h-9 items-center gap-1 rounded-full border border-phase/50 bg-paper px-3 text-xs font-medium text-ink transition-colors hover:border-phase"
+                    className="inline-flex min-h-11 items-center gap-1 rounded-full border border-phase/50 bg-paper px-3 text-xs font-medium text-ink transition-colors hover:border-phase"
                   >
                     {TOOL_LABEL[item.tab]}
                     <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden />
@@ -228,7 +229,7 @@ function StepCard({
                       />
                       <span
                         className={
-                          'inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
+                          'inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-phase peer-focus-visible:ring-offset-1 ' +
                           (on ? STATUS[s].on : 'border-line bg-panel text-muted hover:text-ink')
                         }
                       >
@@ -346,7 +347,7 @@ export function OnboardingKit({
   return (
     <div className="space-y-10">
       <section>
-        <BulletList items={kit.intro} />
+        <Points points={kit.intro} />
       </section>
 
       <section id={BANK_SECTION.onboardProfile} aria-labelledby="onboard-profile-title">
@@ -366,7 +367,7 @@ export function OnboardingKit({
         {kit.profile.map((g) => (
           <fieldset key={g.id} className="mt-5">
             <legend className="text-sm font-medium">{g.label}</legend>
-            {g.help && <p className="mt-0.5 text-[13px] text-ink/65">{g.help}</p>}
+            {g.help && <p className="mt-0.5 text-[15px] text-ink/65">{g.help}</p>}
             <div className="mt-2 flex flex-wrap gap-1.5">
               {g.options.map((o) => {
                 const on = state.picks.includes(o.id);
@@ -403,7 +404,7 @@ export function OnboardingKit({
             </span>
           </p>
           {state.picks.length > 0 && (
-            <label className="mt-2 inline-flex min-h-9 cursor-pointer items-center gap-2 text-[13px] text-ink/80">
+            <label className="mt-2 inline-flex min-h-11 cursor-pointer items-center gap-2 text-[15px] text-ink/80">
               <input
                 type="checkbox"
                 checked={state.showAll}
@@ -468,7 +469,7 @@ export function OnboardingKit({
               <SectionTitle
                 aside={
                   items.length > 0 && (
-                    <span className="font-mono text-[11px] tabular-nums text-muted">
+                    <span className="font-mono text-[13.5px] tabular-nums text-muted">
                       {phaseDone}/{items.length}
                     </span>
                   )
@@ -504,7 +505,7 @@ export function OnboardingKit({
         })}
       </div>
 
-      {kit.caveat && <p className="border-t border-line pt-4 text-[13px] leading-relaxed text-muted">{kit.caveat}</p>}
+      {kit.caveat && <p className="border-t border-line pt-4 text-[15px] leading-relaxed text-muted">{kit.caveat}</p>}
     </div>
   );
 }

@@ -96,7 +96,7 @@ export function GlossaryTooltip({ term, children, definition: given, quiet }: Pr
         className={
           quiet
             ? 'text-left underline decoration-ink/35 decoration-dotted decoration-[1.5px] underline-offset-[3px] hover:decoration-module'
-            : 'text-left font-medium text-ink underline [strong_&]:font-semibold decoration-module/50 decoration-dotted decoration-[1.5px] underline-offset-[3px] hover:decoration-module'
+            : 'text-left font-medium text-ink underline [strong_&]:font-semibold [h3_&]:font-bold decoration-module/50 decoration-dotted decoration-[1.5px] underline-offset-[3px] hover:decoration-module'
         }
       >
         {children ?? term}
@@ -111,7 +111,7 @@ export function GlossaryTooltip({ term, children, definition: given, quiet }: Pr
             className="fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 block animate-fade"
           >
             <span className="block rounded-xl border border-line bg-panel px-4 pb-3 pt-3.5 text-[15px] font-normal leading-relaxed text-ink shadow-lift">
-              <span className="block font-serif text-lg font-semibold leading-tight">{term}</span>
+              <span className="block text-lg font-semibold leading-tight">{term}</span>
               <span className="mt-1.5 block text-ink/80">{definition}</span>
               <span className="mt-2 block text-xs text-muted">Tap anywhere to close</span>
             </span>
@@ -130,8 +130,8 @@ export function GlossaryTooltip({ term, children, definition: given, quiet }: Pr
             (place.above ? 'bottom-full pb-1.5' : 'top-full pt-1.5')
           }
         >
-          <span className="block rounded-lg border border-line bg-panel p-3 text-[13px] font-normal leading-snug text-ink shadow-lift">
-            <span className="block font-serif text-base font-semibold leading-tight">{term}</span>
+          <span className="block rounded-lg border border-line bg-panel p-3 text-[15px] font-normal leading-snug text-ink shadow-lift">
+            <span className="block text-base font-semibold leading-tight">{term}</span>
             <span className="mt-1 block text-muted">{definition}</span>
           </span>
         </span>

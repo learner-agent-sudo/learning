@@ -1,16 +1,7 @@
-import { ChevronRight } from 'lucide-react';
+import { ChevronDown, ChevronRight } from 'lucide-react';
 import { ClauseRef } from '@/lib/workflow';
 import { getClause, getCuadByCategory } from '@/lib/clauses';
-import {
-  BODY,
-  CARD,
-  CHEVRON,
-  EDGE,
-  INNER_DISCLOSURE,
-  PILL_BASE,
-  SUMMARY,
-  TITLE,
-} from './cardStyles';
+import { ARROW, BODY, CARD, INNER_DISCLOSURE, SUMMARY, TITLE } from './cardStyles';
 
 interface Props {
   clause: ClauseRef;
@@ -24,19 +15,17 @@ export function ClauseCard({ clause, defaultOpen = false }: Props) {
     return (
       <details id={`clause-${clause.id}`} className={CARD} open={defaultOpen}>
         <summary className={SUMMARY}>
-          <span aria-hidden className={`${EDGE} bg-blue-500`} />
-          <ChevronRight className={CHEVRON} aria-hidden />
           <span className={TITLE}>{clause.category}</span>
           {empty && (
-            <span className="shrink-0 text-[10px] italic text-muted">
+            <span className="shrink-0 text-[15px] text-muted">
               no data
             </span>
           )}
-          <ProvenancePill provenance="cuad" />
+          <ChevronDown className={ARROW} aria-hidden />
         </summary>
         <div className={BODY}>
           {empty ? (
-            <p className="text-xs italic text-muted">
+            <p className="text-[15px] text-muted">
               CUAD excerpt not loaded for this category.
             </p>
           ) : (
@@ -45,10 +34,10 @@ export function ClauseCard({ clause, defaultOpen = false }: Props) {
                 const hasContext = !!(ex.context_before || ex.context_after);
                 return (
                   <li key={ex.id} className="text-sm">
-                    <div className="truncate text-xs text-muted sm:whitespace-normal sm:text-[11px] sm:uppercase sm:tracking-wide">
+                    <div className="truncate text-xs text-muted sm:whitespace-normal sm:text-[13.5px]">
                       {ex.contract_type ?? 'Contract'} · {ex.contract_title}
                     </div>
-                    <blockquote className="mt-1.5 border-l-2 border-blue-200 pl-3 font-serif dark:border-blue-400/40 text-[15px] leading-relaxed text-ink/90">
+                    <blockquote className="mt-1.5 border-l-2 border-phase/40 pl-3 text-[16px] leading-relaxed">
                       {ex.excerpt}
                     </blockquote>
                     {hasContext && (
@@ -92,49 +81,27 @@ export function ClauseCard({ clause, defaultOpen = false }: Props) {
   return (
     <details id={`clause-${clause.id}`} className={CARD} open={defaultOpen}>
       <summary className={SUMMARY}>
-        <span aria-hidden className={`${EDGE} bg-amber-500`} />
-        <ChevronRight className={CHEVRON} aria-hidden />
         <span className={`${TITLE} min-w-0`}>
           {gf.category}
-          <span className="mt-1 line-clamp-2 text-[13px] font-normal leading-snug text-ink/65 group-open:hidden">
+          <span className="mt-1 line-clamp-2 text-[16px] font-normal leading-snug group-open:hidden">
             {gf.description}
           </span>
         </span>
-        <ProvenancePill provenance="hand-authored" />
+          <ChevronDown className={ARROW} aria-hidden />
       </summary>
       <div className={BODY}>
-        <p className="text-sm leading-relaxed text-muted">{gf.description}</p>
+        <p className="text-[17px] leading-[1.5]">{gf.description}</p>
         <details className="group/sd">
           <summary className={INNER_DISCLOSURE + ' list-none'}>
             <ChevronRight className="h-3.5 w-3.5 transition group-open/sd:rotate-90" aria-hidden />
             <span className="group-open/sd:hidden">Sample drafting</span>
             <span className="hidden group-open/sd:inline">Hide sample</span>
           </summary>
-          <blockquote className="mt-2 border-l-2 border-amber-200 pl-3 font-serif dark:border-amber-400/40 text-[15px] leading-relaxed text-ink/90">
+          <blockquote className="mt-2 border-l-2 border-phase/40 pl-3 text-[16px] leading-relaxed">
             {gf.example_text}
           </blockquote>
         </details>
       </div>
     </details>
-  );
-}
-
-function ProvenancePill({ provenance }: { provenance: 'cuad' | 'hand-authored' }) {
-  const isCuad = provenance === 'cuad';
-  return (
-    <span
-      className={
-        PILL_BASE +
-        ' ' +
-        (isCuad ? 'bg-blue-50 text-blue-700 dark:bg-blue-400/15 dark:text-blue-200' : 'bg-amber-50 text-amber-800 dark:bg-amber-400/15 dark:text-amber-200')
-      }
-      title={
-        isCuad
-          ? 'Excerpt drawn from the CUAD dataset (Atticus Project, CC BY 4.0).'
-          : 'Hand-authored illustrative drafting — not legal advice.'
-      }
-    >
-      {isCuad ? 'CUAD' : 'Hand'}
-    </span>
   );
 }

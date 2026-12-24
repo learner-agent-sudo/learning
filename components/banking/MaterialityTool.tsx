@@ -13,6 +13,7 @@ import { SourceList } from './Sources';
 import { Bracketed, CopyButton } from './Wording';
 import { BANK_SECTION } from '@/lib/bankingOutline';
 import { useBankingModule } from './ModuleContext';
+import { Points } from '../volume/Points';
 
 type Answer = 'yes' | 'no' | 'unsure';
 interface Saved {
@@ -118,7 +119,7 @@ function QuestionRow({
   step?: string;
 }) {
   return (
-    <fieldset className="rounded-xl border border-line bg-panel px-4 py-3.5 shadow-card">
+    <fieldset className="rounded-2xl bg-panel px-4 py-3.5">
       <legend className="sr-only">{q.ask}</legend>
       <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
         <div className="min-w-0 flex-1 basis-64">
@@ -126,7 +127,7 @@ function QuestionRow({
           <p className="font-medium leading-snug" aria-hidden>
             {q.ask}
           </p>
-          <span className="mt-1 inline-block font-mono text-[11.5px] text-muted">{q.ref}</span>
+          <span className="mt-1 inline-block font-mono text-[14px] text-muted">{q.ref}</span>
         </div>
         <div className="flex shrink-0 gap-1.5" role="group" aria-label={q.ask}>
           {options.map((o) => (
@@ -186,27 +187,27 @@ function DueDiligenceList({
               <ChevronRight className={CHEVRON} aria-hidden />
               <span className={`${TITLE} min-w-0`}>
                 {area.title}
-                <span className="mt-1 block font-mono text-[11.5px] font-normal text-muted">{area.ref}</span>
+                <span className="mt-1 block font-mono text-[14px] font-normal text-muted">{area.ref}</span>
               </span>
               <span className="flex shrink-0 flex-col items-end gap-1.5">
                 {area.tier === 'material' && (
                   <span
                     className={
-                      'rounded-full px-2 py-0.5 text-[10.5px] font-medium ' +
+                      'rounded-full px-2 py-0.5 text-[13px] font-medium ' +
                       (optional ? 'bg-ink/[0.06] text-muted' : 'bg-rose-50 text-rose-800 dark:bg-rose-400/15 dark:text-rose-200')
                     }
                   >
                     Material
                   </span>
                 )}
-                <span className="font-mono text-[11px] tabular-nums text-muted">
+                <span className="font-mono text-[13.5px] tabular-nums text-muted">
                   {done}/{area.checks.length}
                 </span>
               </span>
             </summary>
             <div className={`${BODY} space-y-4`}>
               {optional && (
-                <p className="text-[13px] text-ink/70">
+                <p className="text-[15px] text-ink/70">
                   For material arrangements and critical services; on the answers above it is optional.
                 </p>
               )}
@@ -287,7 +288,7 @@ export function MaterialityTool({ kit }: { kit: MaterialityKit }) {
   return (
     <div className="space-y-10">
       <section>
-        <BulletList items={kit.intro} />
+        <Points points={kit.intro} />
       </section>
 
       <section id={BANK_SECTION.matAssess} aria-labelledby="materiality-questions">
@@ -341,7 +342,7 @@ export function MaterialityTool({ kit }: { kit: MaterialityKit }) {
           {result && outcome ? (
             <div className={`rounded-xl border px-4 py-4 sm:px-5 ${TONE[result.id]}`}>
               <p className="kicker mb-1">Result{result.complete ? '' : ' so far'}</p>
-              <h4 className="font-serif text-xl font-semibold leading-snug">{outcome.label}</h4>
+              <h4 className="text-xl font-semibold leading-snug">{outcome.label}</h4>
               <p className="mt-2 leading-relaxed">
                 <RichText text={outcome.verdict} />
               </p>
@@ -390,7 +391,7 @@ export function MaterialityTool({ kit }: { kit: MaterialityKit }) {
           <SectionTitle>
             <span id="due-diligence">Due diligence before signing</span>
           </SectionTitle>
-          <BulletList items={kit.dueDiligence.intro} className="mb-4" />
+          <Points points={kit.dueDiligence.intro} className="mb-4" />
           <DueDiligenceList
             dd={kit.dueDiligence}
             ticks={saved.dd}
@@ -403,7 +404,7 @@ export function MaterialityTool({ kit }: { kit: MaterialityKit }) {
       <section id={BANK_SECTION.matFriction}>
         <SectionTitle>Why procurement feels the friction</SectionTitle>
         <SectionVisual visual={kit.friction} />
-        <BulletList items={kit.frictionPoints} className="mt-4" />
+        <Points points={kit.frictionPoints} className="mt-4" />
       </section>
 
       <section id={BANK_SECTION.matCondition}>
@@ -413,7 +414,7 @@ export function MaterialityTool({ kit }: { kit: MaterialityKit }) {
           figures are in brackets.
           {!showCondition && result ? ' On your answers it is not needed, but it does no harm.' : ''}
         </p>
-        <div className="space-y-2 rounded-xl border border-line bg-panel px-4 py-3.5 font-serif text-[15px] leading-relaxed shadow-card">
+        <div className="space-y-2 rounded-2xl bg-panel px-4 py-3.5 text-[15px] leading-relaxed">
           {kit.condition.map((c) => (
             <p key={c.slice(0, 12)}>
               <Bracketed text={c} />

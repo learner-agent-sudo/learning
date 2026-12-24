@@ -1,6 +1,12 @@
+'use client';
+
 import { sectionId } from '@/lib/outline';
-import { CornerDownRight } from 'lucide-react';
+import { newSentences, statusOf, type Step } from '@/lib/steps';
+import { Check, Undo2 } from 'lucide-react';
 import { RichText } from '../RichText';
+import { Points, Remember } from '../volume/Points';
+import { StatusTag } from '../volume/StatusTag';
+import { useStepsApi } from '../volume/StepsContext';
 import { Figure, type FigureData } from './Figure';
 import { SectionVisual, type SectionVisualData } from './SectionVisual';
 
@@ -16,13 +22,13 @@ export interface PointSection {
   visual?: SectionVisualData;
 }
 
-/** Bullets with a small diamond marker in the stage colour. */
+/** Plain bullets, for the tools. */
 export function BulletList({ items, className = '' }: { items: string[]; className?: string }) {
   return (
     <ul className={'space-y-2.5 ' + className}>
       {items.map((t, i) => (
-        <li key={`${i}-${t.slice(0, 24)}`} className="relative pl-5 leading-relaxed">
-          <span aria-hidden className="absolute left-0.5 top-[0.6em] h-1.5 w-1.5 rotate-45 bg-phase/80" />
+        <li key={`${i}-${t.slice(0, 24)}`} className="relative pl-5 leading-normal">
+          <span aria-hidden className="absolute left-0.5 top-[0.55em] h-1.5 w-1.5 rounded-full bg-phase" />
           <RichText text={t} />
         </li>
       ))}
@@ -30,83 +36,83 @@ export function BulletList({ items, className = '' }: { items: string[]; classNa
   );
 }
 
-/** The short version of a stage: numbered points on a tinted card. */
-export function KeyPoints({ title, points, id }: { title: string; points: string[]; id?: string }) {
-  // No overflow clipping here: glossary pop-ups must be able to spill out.
-  return (
-    <section id={id} className="relative rounded-xl border border-phase/25 bg-phase/[0.06] px-5 py-5 sm:px-6">
-      <span aria-hidden className="absolute inset-y-0 left-0 w-1 rounded-l-xl bg-phase" />
-      <h3 className="kicker text-phase">{title}</h3>
-      <ol className="mt-3 space-y-3">
-        {points.map((t, i) => (
-          <li key={`${i}-${t.slice(0, 24)}`} className="flex gap-3.5 leading-relaxed">
-            <span className="mt-[3px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-phase font-mono text-[10.5px] font-medium text-onaccent">
-              {i + 1}
-            </span>
-            <span className="min-w-0">
-              <RichText text={t} />
-            </span>
-          </li>
-        ))}
-      </ol>
-    </section>
-  );
-}
-
-// Section anchors for the "On this page" list: §1 is index 0.
 export { sectionId };
 
-/** Headed groups of bullets, numbered like the sections of a note. */
+/**
+ * Headed groups of points on one page. With `steps`, each group carries its
+ * own reading status and a "Got it" button.
+ */
 export function SectionedPoints({
   sections,
   idPrefix,
+  steps,
   before,
+  onMark,
 }: {
   sections: PointSection[];
   idPrefix?: string;
+  steps?: Step[];
   // Shown at the top of a section, above its heading (index from 0).
   before?: (i: number) => React.ReactNode;
+  onMark?: (stepId: string) => void;
 }) {
+  const api = useStepsApi();
   return (
-    <div className="space-y-9">
-      {sections.map((s, i) => (
-        <section key={s.heading} id={idPrefix && sectionId(idPrefix, i)} className="grid gap-x-5 sm:grid-cols-[2.25rem_minmax(0,1fr)]">
-          <span aria-hidden className="hidden pt-1 font-mono text-xs text-phase sm:block">
-            §{i + 1}
-          </span>
-          <div className="min-w-0">
+    <div className="space-y-11">
+      {sections.map((s, i) => {
+        const step = api && steps?.[i];
+        const fresh = step ? newSentences(api.rec, step) : undefined;
+        const status = step ? statusOf(api.rec, step) : undefined;
+        return (
+          <section key={s.heading} id={steps?.[i]?.id ?? (idPrefix && sectionId(idPrefix, i))} className="flex flex-col gap-4">
             {before?.(i)}
-            <h4 className="font-serif text-[1.35rem] font-semibold leading-tight">{s.heading}</h4>
-            {s.lede && (
-              <p className="mt-1.5 font-serif text-[1.075rem] italic leading-snug text-ink/75">
-                <RichText text={s.lede} />
-              </p>
-            )}
+            <div className="flex flex-col gap-2">
+              {step && (
+                <p>
+                  <StatusTag rec={api.rec} step={step} ready={api.ready} />
+                </p>
+              )}
+              <h3 className="text-[22px] font-bold leading-tight tracking-[-0.01em] [text-wrap:balance]">{s.heading}</h3>
+              {s.lede && (
+                <p className="text-[17px] leading-[1.45] [text-wrap:pretty]">
+                  <RichText text={s.lede} />
+                </p>
+              )}
+            </div>
             {s.figure && <Figure figure={s.figure} />}
             {s.visual && <SectionVisual visual={s.visual} />}
-            <BulletList items={s.points} className="mt-3" />
-            {s.takeaway && (
-              <div className="mt-4 flex gap-3 rounded-lg border-l-[3px] border-phase bg-phase/[0.07] px-3.5 py-2.5">
-                <CornerDownRight className="mt-0.5 h-4 w-4 shrink-0 text-phase" aria-hidden />
-                <p className="leading-relaxed">
-                  <span className="mr-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-phase">
-                    Bottom line
-                  </span>
-                  <RichText text={s.takeaway} />
-                </p>
-              </div>
+            <Points points={s.points} fresh={fresh} />
+            {s.takeaway && <Remember text={s.takeaway} fresh={fresh} />}
+            {step && (
+              <button
+                type="button"
+                onClick={() => {
+                  if (status === 'read') api.unmark(step.id);
+                  else {
+                    api.mark([step]);
+                    onMark?.(step.id);
+                  }
+                }}
+                className={
+                  'inline-flex min-h-12 items-center gap-2 self-start rounded-xl px-5 text-[16px] font-bold ' +
+                  (status === 'read' ? 'border-2 border-line font-semibold text-muted' : 'bg-phase text-onaccent')
+                }
+              >
+                {status === 'read' ? <Undo2 className="h-4 w-4" aria-hidden /> : <Check className="h-5 w-5" strokeWidth={2.6} aria-hidden />}
+                {status === 'read' ? 'Mark as not read' : 'Got it'}
+              </button>
             )}
-          </div>
-        </section>
-      ))}
+          </section>
+        );
+      })}
     </div>
   );
 }
 
 export function SectionTitle({ children, aside }: { children: React.ReactNode; aside?: React.ReactNode }) {
   return (
-    <div className="mb-4 flex items-baseline justify-between gap-3 border-b border-line pb-2">
-      <h3 className="kicker">{children}</h3>
+    <div className="mb-3 flex items-baseline justify-between gap-3">
+      <h2 className="text-[19px] font-bold leading-tight">{children}</h2>
       {aside}
     </div>
   );

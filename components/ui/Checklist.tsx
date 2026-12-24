@@ -96,14 +96,14 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
           <button
             type="button"
             onClick={exportMd}
-            className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-line bg-panel px-3 text-xs font-medium text-ink hover:border-ink/30"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 border-line px-3 text-[15px] font-medium text-ink"
           >
             <Download className="h-3.5 w-3.5" aria-hidden /> Markdown
           </button>
           <button
             type="button"
             onClick={exportCsv}
-            className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-line bg-panel px-3 text-xs font-medium text-ink hover:border-ink/30"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 border-line px-3 text-[15px] font-medium text-ink"
           >
             <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden /> Spreadsheet
           </button>
@@ -120,14 +120,14 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
             <li
               key={`${i}-${item.slice(0, 24)}`}
               className={
-                'rounded-xl border transition-colors ' +
-                (on ? 'border-phase/30 bg-phase/[0.05]' : 'border-line bg-panel shadow-card hover:border-ink/25')
+                'rounded-2xl ' +
+                (on ? 'tint' : 'bg-panel')
               }
             >
               <div className="flex items-start">
                 <label
                   className={
-                    'flex min-w-0 flex-1 cursor-pointer items-start gap-3.5 rounded-xl px-4 py-3 leading-relaxed has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-phase ' +
+                    'flex min-w-0 flex-1 cursor-pointer items-start gap-3.5 rounded-xl px-4 py-3 leading-normal has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-phase ' +
                     (on ? 'text-ink/70' : '')
                   }
                 >
@@ -153,7 +153,7 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
                     aria-controls={noteId}
                     title={note ? 'Edit the note' : 'Add a note: owner, evidence, date'}
                     className={
-                      'mr-1.5 mt-1.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-ink/[0.06] ' +
+                      'mr-0.5 mt-0.5 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-ink/[0.06] ' +
                       (note || open ? 'text-phase' : 'text-muted')
                     }
                   >
@@ -178,7 +178,7 @@ export function Checklist({ items, ticks, onToggle, notesKey, title = 'Checklist
                 </div>
               )}
               {notesKey && !open && note.trim() && (
-                <p id={noteId} className="whitespace-pre-wrap px-4 pb-3 pl-[3.25rem] text-[13px] leading-snug text-ink/70">
+                <p id={noteId} className="whitespace-pre-wrap px-4 pb-3 pl-[3.25rem] text-[15px] leading-snug text-ink/70">
                   {note}
                 </p>
               )}

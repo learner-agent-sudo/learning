@@ -18,7 +18,7 @@ export function ReadingAsk({ q, deskHref }: { q: DeskQuestion; deskHref: string 
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="mb-3 inline-flex min-h-9 items-center gap-1.5 text-xs text-muted underline-offset-4 hover:text-ink hover:underline"
+        className="mb-3 inline-flex min-h-11 items-center gap-1.5 text-xs text-muted underline-offset-4 hover:text-ink hover:underline"
       >
         <MessageSquareText className="h-3.5 w-3.5" aria-hidden /> {q.colleague.role}&rsquo;s question
       </button>
@@ -27,7 +27,7 @@ export function ReadingAsk({ q, deskHref }: { q: DeskQuestion; deskHref: string 
   return (
     <aside
       aria-label={`${q.colleague.role} asks`}
-      className="mb-4 rounded-lg border border-dashed border-phase/40 bg-phase/[0.04] px-3.5 py-3 text-[14.5px] leading-relaxed"
+      className="mb-4 rounded-lg border border-dashed border-phase/40 bg-phase/[0.04] px-3.5 py-3 text-[16px] leading-relaxed"
     >
       <p className="flex gap-2.5">
         <MessageSquareText className="mt-1 h-4 w-4 shrink-0 text-phase" aria-hidden />

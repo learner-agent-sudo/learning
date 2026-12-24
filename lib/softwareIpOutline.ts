@@ -3,7 +3,10 @@ import { PLACES } from './softwareIp';
 import { BANK_SECTION, onboardPhaseId } from './bankingOutline';
 import { essentialsSections, sectionId, tab, type OutlineTab } from './outline';
 import { kitLabels } from './onboardingExport';
-import { FINDER_SECTION } from '@/components/software-ip/LicenceFinder';
+import { FINDER_SECTION } from './finderSections';
+import { lawStage } from './lawStage';
+import { tabStep, tabSteps, type Step } from './stepBuild';
+import type { VolumeStage } from '@/components/volume/types';
 
 export const SW_NOTE_CARDS = {
   eng: { key: 'engineering', label: 'The engineering angle' },
@@ -80,3 +83,25 @@ export function swOutline(stage: SwStage): OutlineTab[] {
     tab('glossary', 'Glossary'),
   ];
 }
+
+/** The Hong Kong tab's blocks, each marked as read on its own. */
+function hkSteps(stage: SwStage): Step[] | undefined {
+  const hk = stage.hongKong;
+  if (!hk) return undefined;
+  return [
+    tabStep(`${swIdBase(stage.id)}-${SW_HK.key.key}`, 'hongkong', SW_HK.key.label, hk.summary, hk.keyPoints),
+    ...tabSteps(swHkPrefix(stage.id), 'hongkong', hk.sections),
+  ];
+}
+
+export const swVolumeStage = (s: SwStage): VolumeStage =>
+  lawStage(
+    s,
+    swIdBase(s.id),
+    [
+      ...(s.hongKong ? [{ id: 'hongkong', label: 'Hong Kong' }] : []),
+      ...(s.licenceKit ? [{ id: 'finder', label: 'Licence finder', count: s.licenceKit.licences.length }] : []),
+      ...(s.reviewKit ? [{ id: 'review', label: reviewTabLabel(s) }] : []),
+    ],
+    hkSteps(s)
+  );

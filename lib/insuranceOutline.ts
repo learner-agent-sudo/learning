@@ -1,5 +1,7 @@
 import { deeperLinks, type InsuranceStage } from './insurance';
 import { essentialsSections, noteSections, tab, type OutlineTab } from './outline';
+import { lawStage } from './lawStage';
+import type { VolumeStage } from '@/components/volume/types';
 
 export const INS_NOTE_CARDS = {
   it: { key: 'it', label: 'The IT angle' },
@@ -42,3 +44,7 @@ export function insuranceOutline(stage: InsuranceStage): OutlineTab[] {
     tab('glossary', 'Glossary'),
   ];
 }
+
+/** The stage in the shape the reader uses. */
+export const insuranceVolumeStage = (s: InsuranceStage): VolumeStage =>
+  lawStage(s, insIdBase(s.id), s.activityKit ? [{ id: 'launch', label: 'Launch kit', count: s.activityKit.activities.length }] : []);

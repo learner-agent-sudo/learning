@@ -7,10 +7,11 @@ import { load, save } from '@/lib/useStudyState';
 import { download, plain } from '@/lib/vendorExport';
 import { RichText } from '../RichText';
 import { CARD, chipClass } from '../cardStyles';
-import { BulletList, SectionTitle } from '../ui/Bullets';
+import { SectionTitle } from '../ui/Bullets';
 import { SourceList, StrengthPill, useStrengths } from './Sources';
 import { BANK_SECTION } from '@/lib/bankingOutline';
 import { useBankingModule } from './ModuleContext';
+import { Points } from '../volume/Points';
 
 type Answers = Record<string, boolean>;
 
@@ -84,7 +85,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
   return (
     <div className="space-y-10">
       <section>
-        <BulletList items={kit.intro} />
+        <Points points={kit.intro} />
       </section>
 
       <section id={BANK_SECTION.incScenario} aria-labelledby="incident-scenario">
@@ -93,7 +94,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
         </SectionTitle>
         <ol className="space-y-2.5">
           {asked.map((q, i) => (
-            <li key={q.id} className={'rounded-xl border border-line bg-panel px-4 py-3 shadow-card ' + (q.dependsOn ? 'ml-4 sm:ml-6' : '')}>
+            <li key={q.id} className={'rounded-2xl bg-panel px-4 py-3 ' + (q.dependsOn ? 'ml-4 sm:ml-6' : '')}>
               <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
                 <p className="min-w-0 flex-1 basis-60 font-medium leading-snug">
                   <span className="mr-1.5 font-mono text-xs text-muted">{q.dependsOn ? '↳' : `${i + 1}.`}</span>
@@ -107,7 +108,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
                   ))}
                 </div>
               </div>
-              <p className="mt-1.5 text-[13px] leading-snug text-ink/70">
+              <p className="mt-1.5 text-[15px] leading-snug text-ink/70">
                 <RichText text={q.help} />
               </p>
             </li>
@@ -120,12 +121,12 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
           <span id="incident-clocks">The clocks</span>
         </SectionTitle>
         <p className="sr-only">The call sheet below lists the same deadlines in order.</p>
-        <div aria-hidden className="overflow-hidden rounded-xl border border-line bg-panel shadow-card">
+        <div aria-hidden className="overflow-hidden rounded-2xl bg-panel">
           <div className="grid border-b border-line bg-paper/60" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
             {kit.columns.map((c, i) => (
               <div
                 key={c.id}
-                className={'px-1 py-2 text-center font-mono text-[10px] uppercase leading-tight tracking-[0.06em] text-muted sm:text-[11px] ' + (i === 0 ? 'text-phase' : '')}
+                className={'px-1 py-2 text-center font-mono text-[13px] leading-tight text-muted sm:text-[13.5px] ' + (i === 0 ? 'text-phase' : '')}
               >
                 {c.label}
               </div>
@@ -136,7 +137,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
             return (
               <div key={t.id} className="border-b border-line/70 last:border-b-0">
                 <div className="flex items-center justify-between gap-2 px-3 pt-2.5">
-                  <span className="text-[13px] font-semibold leading-snug">{t.who}</span>
+                  <span className="text-[15px] font-semibold leading-snug">{t.who}</span>
                   <span className={`h-2 w-2 shrink-0 rounded-full ${STRENGTH[t.strength].bar}`} title={STRENGTH[t.strength].label} />
                 </div>
                 <div className="relative grid pb-3 pt-1.5" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
@@ -149,7 +150,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
                           <>
                             <span className={`relative mt-[5px] h-3 w-3 rounded-full ring-2 ring-panel ${STRENGTH[t.strength].bar}`} />
                             {here.map((m) => (
-                              <span key={m.label} className="mt-1 text-[10px] leading-tight text-ink/80 sm:text-[11px]">
+                              <span key={m.label} className="mt-1 text-[13px] leading-tight text-ink/80 sm:text-[13.5px]">
                                 {m.label}
                               </span>
                             ))}
@@ -182,7 +183,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
             <button
               type="button"
               onClick={() => download(`incident-call-sheet-${today()}.md`, callSheet(kit, answers, order), 'text/markdown;charset=utf-8')}
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-line bg-panel px-3 text-xs font-medium text-ink hover:border-ink/30"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line bg-panel px-3 text-xs font-medium text-ink hover:border-ink/30"
             >
               <Download className="h-3.5 w-3.5" aria-hidden /> Call sheet (.md)
             </button>
@@ -200,14 +201,14 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
                 </h4>
                 <span className="flex gap-1.5">
                   {t.verify && (
-                    <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">
+                    <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[13px] font-medium text-amber-900 dark:bg-amber-400/15 dark:text-amber-200">
                       verify
                     </span>
                   )}
                   <StrengthPill strength={t.strength} />
                 </span>
               </div>
-              <p className="mt-1 font-serif text-[17px] font-semibold leading-snug text-phase">{t.when}</p>
+              <p className="mt-1 text-[17px] font-semibold leading-snug text-phase">{t.when}</p>
               <p className="mt-2 leading-relaxed">
                 <RichText text={t.what} />
               </p>
@@ -231,7 +232,7 @@ export function IncidentClocks({ kit }: { kit: IncidentKit }) {
 
       <section id={BANK_SECTION.incPlan}>
         <SectionTitle>Points to settle in the incident plan</SectionTitle>
-        <BulletList items={kit.notes} />
+        <Points points={kit.notes} />
       </section>
 
       <p className="rounded-lg border border-line px-4 py-3 text-xs leading-relaxed text-muted">

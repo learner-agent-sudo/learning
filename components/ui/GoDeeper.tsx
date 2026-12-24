@@ -24,9 +24,9 @@ export function GoDeeper({ links, id }: { links: DeeperLink[]; id?: string }) {
             <li key={l.href}>
               <Anchor
                 href={l.href}
-                className="group flex h-full flex-col rounded-xl border border-line bg-panel px-4 py-3 shadow-card transition-colors hover:border-phase/50"
+                className="group flex h-full flex-col rounded-2xl bg-panel px-4 py-3.5"
               >
-                <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-phase">{l.where}</span>
+                <span className="text-[15px] font-medium text-phase">{l.where}</span>
                 <span className="mt-0.5 flex items-start justify-between gap-2 font-semibold leading-snug">
                   {l.title}
                   <ArrowRight
@@ -34,7 +34,7 @@ export function GoDeeper({ links, id }: { links: DeeperLink[]; id?: string }) {
                     aria-hidden
                   />
                 </span>
-                <span className="mt-1 text-[14px] leading-snug text-ink/75">{l.why}</span>
+                <span className="mt-1 text-[15px] leading-snug text-muted">{l.why}</span>
               </Anchor>
             </li>
           );
